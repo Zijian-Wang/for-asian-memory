@@ -1,0 +1,724 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "project": "For Asian Memory",
+  "license": "CC-BY-4.0",
+  "cases": [
+    {
+      "id": "jacky-liang",
+      "status": "active",
+      "dateRange": "2026-11-25 – Present",
+      "location": {
+        "en": "Brooklyn, New York",
+        "zh": "纽约布鲁克林",
+        "ko": "뉴욕 브루클린"
+      },
+      "title": {
+        "en": "Jie Cai “Jacky” Liang",
+        "zh": "梁杰才 (Jacky Liang) 地铁遇袭案",
+        "ko": "지에 차이 ‘재키’ 량(梁杰才) 지하철 피습 사건"
+      },
+      "subtitle": {
+        "en": "Fatal Brooklyn D-train platform assault · Public record & community response",
+        "zh": "布鲁克林 D 线地铁站致命袭击 · 第三方核验事实与各界发声记录",
+        "ko": "브루클린 D노선 지하철역 치명적 폭행 · 검증된 사실과 각계 발언 기록"
+      },
+      "overview": {
+        "en": "Jie Cai “Jacky” Liang, a 42-year-old Cantonese immigrant chef, husband, and father of an 11-year-old son, was assaulted on November 25, 2026, at Brooklyn’s Fort Hamilton Parkway D-train station and died of his injuries on December 4, 2026. On December 14, a 17-year-old defendant was arraigned on second-degree murder charges and kept in adult Supreme Court, while two younger teens face proceedings in Family Court.",
+        "zh": "42 岁的广东籍移民厨师、丈夫及 11 岁男孩的父亲梁杰才（Jie Cai “Jacky” Liang）于 2026 年 11 月 25 日在布鲁克林 Fort Hamilton Parkway D 线地铁站遇袭重伤，并于 12 月 4 日不幸离世。12 月 14 日，一名 17 岁被告因二级谋杀等罪名过堂并由成人最高法院审理，另外两名未成年嫌疑人的案件则在家庭法院审理。",
+        "ko": "42세 광둥 출신 이민자 요리사이자 남편이자 11세 아들의 아버지인 지에 차이 ‘재키’ 량은 2026년 11월 25일 브루클린 포트 해밀턴 파크웨이 D노선 지하철역에서 폭행을 당한 뒤 12월 4일 숨졌습니다. 12월 14일 17세 피고인이 2급 살인 혐의로 기소되어 성인 법원 재판이 유지되었으며, 다른 미성년 피의자 2명의 사건은 가정법원에서 진행 중입니다."
+      },
+      "supportFund": {
+        "title": {
+          "en": "Verified Family GoFundMe",
+          "zh": "经第三方媒体核验的家属 GoFundMe 筹款",
+          "ko": "제3자 언론 검증 가족 GoFundMe 모금"
+        },
+        "organizer": "Jiming (Jimmy) Wu (cousin)",
+        "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
+        "corroborationName": "Gothamist (2026-12-10)",
+        "corroborationUrl": "https://gothamist.com/news/15-year-old-girl-may-have-started-incident-that-killed-jie-cai-liang-prosecutors-say",
+        "note": {
+          "en": "Independently linked by Gothamist as the official campaign for Liang’s family. Note: an independent billboard campaign exists separately.",
+          "zh": "已由 Gothamist 报道交叉核验为梁杰才家属官方筹款链接（注：时代广场广告牌等其他筹款为独立发起）。",
+          "ko": "Gothamist 보도로 가족 공식 모금 페이지임이 교차 확인되었습니다(타임스스퀘어 전광판 모금은 별도 캠페인)."
+        }
+      },
+      "timeline": [
+        {
+          "date": "2026-11-25",
+          "title": {
+            "en": "Attack on a D train at Fort Hamilton Parkway",
+            "zh": "感恩节前夜在 Fort Hamilton Parkway D 线站台遇袭",
+            "ko": "포트 해밀턴 파크웨이 D노선 역에서 피습"
+          },
+          "fact": {
+            "en": "According to the Brooklyn District Attorney’s Office, at about 9:20 p.m. on Thanksgiving Eve, Liang was accosted on a D train, ran off at Fort Hamilton Parkway station, and was punched and stomped on the platform.",
+            "zh": "据布鲁克林地区检察官办公室通报，感恩节前夜约晚 9 时 20 分，梁杰才在 D 线列车上遭到骚扰，逃下至 Fort Hamilton Parkway 站台后遭殴打和踩踏。",
+            "ko": "브루클린 지방검찰청에 따르면 추수감사절 전날 밤 9시 20분경 량은 D노선 열차에서 시비에 휘말린 뒤 포트 해밀턴 파크웨이 역 승강장으로 달아나다 주먹과 발로 폭행당했습니다."
+          },
+          "sourceName": "Brooklyn District Attorney’s Office",
+          "sourceUrl": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        },
+        {
+          "date": "2026-11-25",
+          "title": {
+            "en": "Hospitalized with severe head injuries; placed on life support",
+            "zh": "头部重伤送医并依靠生命维持系统救治",
+            "ko": "심각한 두부 외상으로 입원 및 생명유지장치 치료"
+          },
+          "fact": {
+            "en": "Liang was taken to Maimonides Medical Center with severe head injuries; on November 26, State Senator Stephen T. Chan’s office stated that he was on life support.",
+            "zh": "梁杰才因头部重伤被送往迈蒙尼德医疗中心（Maimonides Medical Center）抢救；11 月 26 日，纽约州参议员陈学理（Stephen T. Chan）办公室通报他正依靠生命维持系统维持生命。",
+            "ko": "량은 심각한 머리 부상으로 마이모니데스 의료센터로 이송되었으며, 11월 26일 스티븐 T. 찬 뉴욕주 상원의원실은 그가 생명유지장치에 의존하고 있다고 밝혔습니다."
+          },
+          "sourceName": "Gothamist",
+          "sourceUrl": "https://gothamist.com/news/15-year-old-girl-may-have-started-incident-that-killed-jie-cai-liang-prosecutors-say",
+          "archiveUrl": "https://web.archive.org/web/*/https://gothamist.com/news/15-year-old-girl-may-have-started-incident-that-killed-jie-cai-liang-prosecutors-say"
+        },
+        {
+          "date": "2026-11-27",
+          "title": {
+            "en": "Three teen arrests and initial grand-jury indictment (Nov 27 – Dec 4)",
+            "zh": "三名青少年嫌疑人先后被捕及首次大陪审团起诉（11 月 27 日至 12 月 4 日）",
+            "ko": "10대 피의자 3명 체포 및 1차 대배심 기소 (11월 27일~12월 4일)"
+          },
+          "fact": {
+            "en": "Police arrested a 12-year-old on November 27, a 17-year-old on December 1, and a 15-year-old (initially reported as 16) on December 2. On December 4, the Brooklyn DA announced an attempted-murder indictment of the 17-year-old and said it would seek murder charges after the medical examiner’s report.",
+            "zh": "警方先后于 11 月 27 日逮捕一名 12 岁嫌疑人、12 月 1 日逮捕一名 17 岁嫌疑人、12 月 2 日逮捕一名 15 岁嫌疑人（最初通报为 16 岁）。12 月 4 日，布鲁克林检方宣布以二级谋杀未遂起诉该 17 岁被告，并表示将在法医报告出具后升级谋杀指控。",
+            "ko": "경찰은 11월 27일 12세, 12월 1일 17세, 12월 2일 15세(초기 16세로 보도) 피의자를 차례로 체포했습니다. 12월 4일 브루클린 검찰은 17세 피의자를 2급 살인미수 혐의로 기소하고 부검 결과에 따라 살인 혐의로 상향하겠다고 밝혔습니다."
+          },
+          "sourceName": "Office of State Senator Stephen T. Chan",
+          "sourceUrl": "https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort"
+        },
+        {
+          "date": "2026-12-04",
+          "title": {
+            "en": "Death at age 42 and homicide ruling",
+            "zh": "伤重不治离世（享年 42 岁），法医裁定为他杀",
+            "ko": "향년 42세로 사망 및 타살 판정"
+          },
+          "fact": {
+            "en": "Liang’s family announced on December 4 that he had died after being in a coma and that they would donate his organs; the medical examiner subsequently ruled the death a homicide caused by complications of multiple blunt-force injuries to the head.",
+            "zh": "梁杰才家属 12 月 4 日宣布其在昏迷九天后离世并决定捐献器官；法医随后裁定死因为头部多处钝器伤引发的并发症，属他杀。",
+            "ko": "유족은 12월 4일 량이 혼수상태 끝에 사망했으며 장기를 기증하기로 했다고 발표했고, 검시관은 다발성 두부 둔기 외상 합병증에 의한 타살로 판정했습니다."
+          },
+          "sourceName": "CBS New York",
+          "sourceUrl": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/"
+        },
+        {
+          "date": "2026-12-12",
+          "title": {
+            "en": "Thousands join rallies and vigils across New York",
+            "zh": "数千名纽约亚裔民众举行集会与烛光守夜",
+            "ko": "뉴욕 전역에서 수천 명 규모의 추모 집회와 촛불 행진"
+          },
+          "fact": {
+            "en": "Thousands of Asian New Yorkers attended vigils and marches on Saturday, December 12—including a family vigil at Fort Hamilton Parkway station and a Foley Square rally marching to City Hall—carrying signs reading “We are Jacky,” “Justice for Jacky,” and “National Jacky Liang Day.”",
+            "zh": "12 月 12 日（周六），数千名纽约亚裔民众参加多场集会与守夜活动，包括在 Fort Hamilton Parkway 站举行的家属守夜及从福利广场（Foley Square）游行至市政厅的集会，标语写有“We are Jacky”“Justice for Jacky”与“National Jacky Liang Day”。",
+            "ko": "12월 12일 토요일 포트 해밀턴 파크웨이 역 유족 추모식과 폴리 스퀘어에서 시청까지의 행진 등에 수천 명의 아시아계 뉴욕 시민이 모여 ‘We are Jacky’, ‘Justice for Jacky’, ‘National Jacky Liang Day’ 피켓을 들었습니다."
+          },
+          "sourceName": "Gothamist",
+          "sourceUrl": "https://gothamist.com/news/thousands-of-asian-new-yorkers-attend-rallies-and-vigils-for-slain-chef-jie-cai-liang",
+          "archiveUrl": "https://web.archive.org/web/*/https://gothamist.com/news/thousands-of-asian-new-yorkers-attend-rallies-and-vigils-for-slain-chef-jie-cai-liang"
+        },
+        {
+          "date": "2026-12-14",
+          "title": {
+            "en": "Murder arraignment; 17-year-old kept in adult court",
+            "zh": "17 岁被告因谋杀罪过堂，法官裁定维持成人法院审理",
+            "ko": "17세 피고인 살인 혐의 기소 및 성인 법원 재판 유지"
+          },
+          "fact": {
+            "en": "Following upgraded murder charges announced December 7, 17-year-old Naizaya Gaddist was arraigned on December 14 in Brooklyn Supreme Court on two counts of second-degree murder and related charges, held without bail, and kept in adult court with a February 8, 2027 return date; The Guardian reported he pleaded not guilty.",
+            "zh": "继 12 月 7 日指控升级为谋杀罪后，17 岁被告 Naizaya Gaddist 于 12 月 14 日在布鲁克林最高法院就两项二级谋杀及相关罪名过堂，法官裁定不得保释并维持成人法院审理，下次开庭定于 2027 年 2 月 8 日；《卫报》报道其当庭表示不认罪。",
+            "ko": "12월 7일 살인 혐의로 상향된 데 이어 12월 14일 17세 나이재야 개디스트가 브루클린 대법원에서 2급 살인 2건 등의 혐의로 기소되어 보석 없이 구금되고 성인 법원 재판이 유지되었으며, 다음 기일은 2027년 2월 8일로 잡혔습니다. 가디언은 그가 무죄를 주장했다고 보도했습니다."
+          },
+          "sourceName": "Brooklyn District Attorney’s Office",
+          "sourceUrl": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+        }
+      ],
+      "responses": [
+        {
+          "id": "taaf-peng-zhao",
+          "kind": "donation_aid",
+          "date": "2026-12-14",
+          "name": {
+            "en": "Peng Zhao & The Asian American Foundation (TAAF)",
+            "zh": "赵鹏 & 美国亚裔基金会 (TAAF)",
+            "ko": "펑 자오 & 아시아계 미국인 재단 (TAAF)"
+          },
+          "handle": "@taaforg",
+          "role": {
+            "en": "CEO of Citadel Securities & TAAF co-founder · National AAPI foundation",
+            "zh": "城堡证券首席执行官兼 TAAF 联合创始人 · 全美亚裔公益基金会",
+            "ko": "시타델 증권 CEO 겸 TAAF 공동창립자 · 전국 AAPI 재단"
+          },
+          "fact": {
+            "en": "On December 4, TAAF stated it was devastated by Liang’s death and had connected the family with pro bono legal counsel. On December 14, Peng Zhao published an open letter via TAAF reflecting on the immigrant dream he shared with Liang.",
+            "zh": "12 月 4 日，TAAF 发声悼念梁杰才离世，并说明已协助家属对接公益法律援助律师。12 月 14 日，TAAF 联合创始人赵鹏通过基金会发表公开信，追思两人共同的移民美国梦。",
+            "ko": "12월 4일 TAAF는 량의 사망에 깊은 애도를 표하며 유족에게 무료 법률 대리인을 연결했다고 밝혔습니다. 12월 14일에는 펑 자오가 TAAF를 통해 량과 같은 이민자의 꿈을 나눴다는 공개 서한을 발표했습니다."
+          },
+          "primarySource": {
+            "label": "TAAF Open Letter (2026-12-14)",
+            "url": "https://www.taaf.org/blog/an-open-letter-from-peng-zhao-jacky-liang-and-i-came-to-america-with-the-same-dream",
+            "archiveUrl": "https://web.archive.org/web/*/https://www.taaf.org/blog/an-open-letter-from-peng-zhao-jacky-liang-and-i-came-to-america-with-the-same-dream"
+          },
+          "corroboration": {
+            "label": "TAAF statement on X (2026-12-04)",
+            "url": "https://x.com/taaforg/status/2128958397215076633"
+          },
+          "verificationLevel": "two_source"
+        },
+        {
+          "id": "justin-sun",
+          "kind": "x_statement",
+          "date": "2026-12-13",
+          "name": {
+            "en": "Justin Sun",
+            "zh": "孙宇晨 (Justin Sun)",
+            "ko": "저스틴 선 (Justin Sun)"
+          },
+          "handle": "@justinsuntron",
+          "role": {
+            "en": "Entrepreneur · TRON founder",
+            "zh": "企业家 · 波场 (TRON) 创始人",
+            "ko": "기업가 · 트론(TRON) 창립자"
+          },
+          "fact": {
+            "en": "Posted on December 13 UTC (evening of December 12 in New York) in English and Chinese that his team joined the community at Fort Hamilton Parkway station to honor Jacky Liang.",
+            "zh": "于协调世界时 12 月 13 日（纽约时间 12 月 12 日晚）同步发布中英文帖文，表示其团队前往 Fort Hamilton Parkway 地铁站与社区民众一同悼念梁杰才。",
+            "ko": "12월 13일 UTC(뉴욕 시간 12월 12일 저녁) 영어와 중국어로 게시글을 올려 자신의 팀이 포트 해밀턴 파크웨이 역에서 지역사회와 함께 재키 량을 추모했다고 밝혔습니다."
+          },
+          "primarySource": {
+            "label": "X post by @justinsuntron (2026-12-13 UTC)",
+            "url": "https://x.com/justinsuntron/status/2131935921562132673",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/justinsuntron/status/2131935921562132673"
+          },
+          "verificationLevel": "primary_only"
+        },
+        {
+          "id": "grace-meng",
+          "kind": "official",
+          "date": "2026-12-12",
+          "name": {
+            "en": "Rep. Grace Meng",
+            "zh": "孟昭文 (Grace Meng)",
+            "ko": "그레이스 멩 하원의원"
+          },
+          "handle": "@RepGraceMeng",
+          "role": {
+            "en": "U.S. Representative, New York’s 6th District",
+            "zh": "美国国会众议员（纽约州第 6 选区）",
+            "ko": "미국 하원의원 (뉴욕 제6선거구)"
+          },
+          "fact": {
+            "en": "Posted on December 12 that she stood with New Yorkers and community leaders in Flushing on National Jacky Liang Day, and posted again on December 13 regarding a Forest Hills rally.",
+            "zh": "12 月 12 日发帖表示自己在“全国梁杰才日”与纽约民众和社区领袖共同站在法拉盛声援，并于 12 月 13 日再次发文提及森林小丘（Forest Hills）集会。",
+            "ko": "12월 12일 ‘전국 재키 량의 날’에 플러싱에서 뉴욕 시민 및 지역사회 지도자들과 함께했다고 게시했고, 12월 13일 포레스트힐스 집회에 대해서도 추가 글을 올렸습니다."
+          },
+          "primarySource": {
+            "label": "X post by @RepGraceMeng (2026-12-12)",
+            "url": "https://x.com/RepGraceMeng/status/2131888486990901258",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/RepGraceMeng/status/2131888486990901258"
+          },
+          "verificationLevel": "primary_only",
+          "media": {
+            "src": "./media/grace-meng.jpg",
+            "credit": "U.S. House of Representatives",
+            "license": "Public Domain",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grace_Meng_official_photo_(118th_Congress).jpg"
+          }
+        },
+        {
+          "id": "nicole-malliotakis",
+          "kind": "official",
+          "date": "2026-12-12",
+          "name": {
+            "en": "Rep. Nicole Malliotakis",
+            "zh": "妮可·马利奥塔基斯 (Nicole Malliotakis)",
+            "ko": "니콜 말리오타키스 하원의원"
+          },
+          "handle": "@RepNicole",
+          "role": {
+            "en": "U.S. Representative, New York’s 11th District",
+            "zh": "美国国会众议员（纽约州第 11 选区）",
+            "ko": "미국 하원의원 (뉴욕 제11선거구)"
+          },
+          "fact": {
+            "en": "Posted via her congressional office account that she joined Liang’s family and the community to demand stronger laws, accountability, and that youth be taught the value of human life.",
+            "zh": "通过国会办公室账号发文称，她与梁杰才家属及社区民众一同呼吁加强立法、追究责任，并教育青少年尊重人的生命价值。",
+            "ko": "의원실 공식 계정을 통해 량의 유족 및 지역사회와 함께 더 강력한 법률과 책임 추궁, 청소년에게 인간 생명의 가치를 가르칠 것을 요구했다고 밝혔습니다."
+          },
+          "primarySource": {
+            "label": "X post by @RepNicole (2026-12-12)",
+            "url": "https://x.com/RepNicole/status/2131869371450744947",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/RepNicole/status/2131869371450744947"
+          },
+          "verificationLevel": "primary_only",
+          "media": {
+            "src": "./media/nicole-malliotakis.jpg",
+            "credit": "U.S. House of Representatives",
+            "license": "Public Domain",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicole_Malliotakis_117th_Congress_portrait.jpg"
+          }
+        },
+        {
+          "id": "andrew-yang",
+          "kind": "x_statement",
+          "date": "2026-12-12",
+          "name": {
+            "en": "Andrew Yang",
+            "zh": "杨安泽 (Andrew Yang)",
+            "ko": "앤드류 양 (Andrew Yang)"
+          },
+          "handle": "@AndrewYang",
+          "role": {
+            "en": "Former U.S. presidential & NYC mayoral candidate",
+            "zh": "前美国总统及纽约市长参选人",
+            "ko": "전 미국 대통령 및 뉴욕시장 후보"
+          },
+          "fact": {
+            "en": "Published a December 6 newsletter recounting the November 25 assault, the Brooklyn Bridge march, and the family GoFundMe, then posted photos from a Brooklyn vigil on December 12 linking back to that newsletter.",
+            "zh": "于 12 月 6 日发表专栏通讯，回顾 11 月 25 日遇袭经过、布鲁克林大桥游行及家属 GoFundMe 筹款，并于 12 月 12 日发布布鲁克林守夜现场照片并附上该文链接。",
+            "ko": "12월 6일 뉴스레터에서 11월 25일 피습 사건과 브루클린 브리지 행진, 가족 GoFundMe 모금을 정리했으며, 12월 12일 브루클린 추모식 사진과 함께 해당 글을 공유했습니다."
+          },
+          "primarySource": {
+            "label": "X post by @AndrewYang (2026-12-12)",
+            "url": "https://x.com/AndrewYang/status/2131858773333377070",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/AndrewYang/status/2131858773333377070"
+          },
+          "corroboration": {
+            "label": "Andrew Yang Newsletter (2026-12-06)",
+            "url": "https://blog.andrewyang.com/p/jacky-liang"
+          },
+          "verificationLevel": "two_source"
+        },
+        {
+          "id": "changpeng-zhao",
+          "kind": "donation_aid",
+          "date": "2026-12-08",
+          "name": {
+            "en": "Changpeng Zhao (CZ)",
+            "zh": "赵长鹏 (CZ)",
+            "ko": "창펑 자오 (CZ)"
+          },
+          "handle": "@cz_binance",
+          "role": {
+            "en": "Entrepreneur · Binance co-founder",
+            "zh": "企业家 · 币安联合创始人",
+            "ko": "기업가 · 바이낸스 공동창립자"
+          },
+          "fact": {
+            "en": "Posted that he was donating in Liang Jie Cai’s memory to support his wife, 11-year-old son, and 75-year-old mother without stating an amount, adding that he hoped those responsible would be held accountable. Newsweek reported that Elon Musk replied “I will too” on the same thread without specifying an amount.",
+            "zh": "发帖表示将以梁杰才名义捐款，支持其妻子、11 岁儿子及 75 岁母亲，帖文未公开具体金额，并希望肇事者受到追责。《新闻周刊》报道埃隆·马斯克在同帖下回复“I will too”，同样未说明金额。",
+            "ko": "량의 아내와 11세 아들, 75세 어머니를 돕기 위해 량을 기리며 기부하겠다고 밝혔으나 금액은 공개하지 않았고, 가해자들이 책임을 지길 바란다고 적었습니다. 뉴스위크는 같은 글에 일론 머스크가 금액을 밝히지 않은 채 “I will too”라고 답했다고 보도했습니다."
+          },
+          "primarySource": {
+            "label": "X post by @cz_binance (2026-12-08)",
+            "url": "https://x.com/cz_binance/status/2130168915754156081",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/cz_binance/status/2130168915754156081"
+          },
+          "corroboration": {
+            "label": "Newsweek (2026-12)",
+            "url": "https://www.newsweek.com/entertainment/celebrities-donate-nyc-subway-victim-family-12803969"
+          },
+          "verificationLevel": "two_source"
+        },
+        {
+          "id": "tony-moon",
+          "kind": "x_statement",
+          "date": "2026-12-08",
+          "name": {
+            "en": "Tony Moon",
+            "zh": "Tony Moon (@RoofKorean7)",
+            "ko": "토니 문 (@RoofKorean7)"
+          },
+          "handle": "@RoofKorean7",
+          "role": {
+            "en": "Korean-American commentator & author",
+            "zh": "韩裔美国评论人 · 作者",
+            "ko": "한국계 미국인 논평가 · 저자"
+          },
+          "fact": {
+            "en": "Posted an open message to Chinese-speaking users asking whether they wanted him to travel to New York for the December 12 rally “to say a few words,” asking for a plane ticket and a place to stay. He had previously reposted a family GoFundMe on December 2 and later posted on December 10 that he was being prevented from speaking at a Princeton rally.",
+            "zh": "向中文网友发帖询问是否希望其前往纽约参加 12 月 12 日集会“说几句话”，并请求提供机票和住宿。此前他于 12 月 2 日转发过家属 GoFundMe 筹款，后于 12 月 10 日发帖称自己被阻止在普林斯顿集会发言。",
+            "ko": "중국어권 이용자들에게 12월 12일 뉴욕 집회에 가서 “몇 마디 발언”을 하길 원하는지 물으며 항공권과 숙소를 요청하는 공개 글을 올렸습니다. 앞서 12월 2일 가족 GoFundMe를 공유했고, 12월 10일에는 프린스턴 집회 발언이 막혔다고 게시했습니다."
+          },
+          "primarySource": {
+            "label": "X post by @RoofKorean7 (2026-12-08)",
+            "url": "https://x.com/RoofKorean7/status/2130099341440516232",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/RoofKorean7/status/2130099341440516232"
+          },
+          "verificationLevel": "primary_only"
+        },
+        {
+          "id": "united-chinese-americans",
+          "kind": "community_org",
+          "date": "2026-12-07",
+          "name": {
+            "en": "United Chinese Americans (UCA)",
+            "zh": "美国华人联合会 (UCA)",
+            "ko": "미국중국인연합 (UCA)"
+          },
+          "handle": "@ucasocial",
+          "role": {
+            "en": "National Chinese American civic nonprofit",
+            "zh": "全美华人公民非营利组织",
+            "ko": "전국 중국계 미국인 시민 비영리단체"
+          },
+          "fact": {
+            "en": "Posted “This Saturday, join us: National Jacky Liang Day,” mobilizing public participation for the December 12 rallies and vigils held in Liang’s name.",
+            "zh": "发帖呼吁“本周六加入我们：全国梁杰才日（National Jacky Liang Day）”，动员公众参与 12 月 12 日以梁杰才名义举行的多地集会与守夜活动。",
+            "ko": "“이번 토요일 함께해 주세요: 전국 재키 량의 날”이라는 글을 올려 12월 12일 량의 이름으로 열린 집회와 추모 행사 참여를 독려했습니다."
+          },
+          "primarySource": {
+            "label": "X post by @ucasocial (2026-12-07)",
+            "url": "https://x.com/ucasocial/status/2129986495469740535",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/ucasocial/status/2129986495469740535"
+          },
+          "verificationLevel": "primary_only"
+        },
+        {
+          "id": "stop-aapi-hate",
+          "kind": "community_org",
+          "date": "2026-12-07",
+          "name": {
+            "en": "Stop AAPI Hate",
+            "zh": "制止仇恨亚太裔联盟 (Stop AAPI Hate)",
+            "ko": "아시아·태평양계 혐오 중단 연대 (Stop AAPI Hate)"
+          },
+          "handle": "",
+          "role": {
+            "en": "National AAPI civil rights coalition",
+            "zh": "全美亚太裔民权联盟",
+            "ko": "전국 AAPI 시민권 연대"
+          },
+          "fact": {
+            "en": "Issued an official statement mourning Jacky Jie Cai Liang—a 42-year-old father, chef, and immigrant attacked after an 11-hour shift on Thanksgiving Eve—calling for an investigation while noting authorities had not stated a motive.",
+            "zh": "发表正式声明悼念 42 岁的父亲、厨师与移民梁杰才，指出他在感恩节前夜结束 11 小时班次后遇袭身亡，呼吁彻查此案，同时说明执法部门尚未公布作案动机。",
+            "ko": "추수감사절 전날 11시간 근무를 마치고 귀가하던 중 피습돼 숨진 42세 아버지이자 요리사·이민자인 재키 지에 차이 량을 애도하는 공식 성명을 내고, 당국이 아직 동기를 밝히지 않았다고 짚으며 철저한 수사를 촉구했습니다."
+          },
+          "primarySource": {
+            "label": "Stop AAPI Hate Official Statement (2026-12-07)",
+            "url": "https://stopaapihate.org/2026/12/07/a-statement-from-stop-aapi-hate-on-the-killing-of-jacky-jie-cai-liang/",
+            "archiveUrl": "https://web.archive.org/web/*/https://stopaapihate.org/2026/12/07/a-statement-from-stop-aapi-hate-on-the-killing-of-jacky-jie-cai-liang/"
+          },
+          "verificationLevel": "primary_only"
+        },
+        {
+          "id": "susan-zhuang",
+          "kind": "official",
+          "date": "2026-12-06",
+          "name": {
+            "en": "Council Member Susan Zhuang",
+            "zh": "庄文怡 (Susan Zhuang)",
+            "ko": "수전 주앙 뉴욕시의원"
+          },
+          "handle": "@CMSusanZhuang",
+          "role": {
+            "en": "New York City Council Member, District 43 (Brooklyn)",
+            "zh": "纽约市议员（布鲁克林第 43 选区）",
+            "ko": "뉴욕시의원 (브루클린 제43선거구)"
+          },
+          "fact": {
+            "en": "Posted that work for “Liang Jie Cai, our Jacky” was not finished, calling for a full hate-crime investigation, increased subway patrols, and not being “soft on crime.”",
+            "zh": "发帖称为“梁杰才，我们的 Jacky”争取公道的工作尚未结束，呼吁展开全面仇恨犯罪调查、增加地铁警力巡逻，并反对对犯罪姑息。",
+            "ko": "“우리의 재키, 량 지에 차이”를 위한 노력이 끝나지 않았다며 철저한 증오범죄 수사, 지하철 순찰 강화, 범죄에 대한 엄정 대응을 촉구했습니다."
+          },
+          "primarySource": {
+            "label": "X post by @CMSusanZhuang (2026-12-06)",
+            "url": "https://x.com/CMSusanZhuang/status/2129694327370883512",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/CMSusanZhuang/status/2129694327370883512"
+          },
+          "verificationLevel": "primary_only"
+        },
+        {
+          "id": "yuh-line-niou",
+          "kind": "x_statement",
+          "date": "2026-12-06",
+          "name": {
+            "en": "Yuh-Line Niou",
+            "zh": "牛毓琳 (Yuh-Line Niou)",
+            "ko": "유라인 니우 (Yuh-Line Niou)"
+          },
+          "handle": "@yuhline",
+          "role": {
+            "en": "Former New York State Assembly Member",
+            "zh": "前纽约州众议员",
+            "ko": "전 뉴욕주 하원의원"
+          },
+          "fact": {
+            "en": "Posted on December 6 UTC (December 5, 11:35 p.m. ET) mourning Jacky Liang’s death, describing the videos of the assault as horrific, and expressing thoughts for his 11-year-old son and family.",
+            "zh": "于协调世界时 12 月 6 日（美东时间 12 月 5 日晚 11 时 35 分）发帖悼念梁杰才离世，形容袭击视频令人痛心，并向其 11 岁儿子及家属致哀。",
+            "ko": "12월 6일 UTC(미 동부 12월 5일 밤 11시 35분) 재키 량의 사망을 애도하며 폭행 영상이 끔찍하다고 적고, 그의 11세 아들과 가족을 위로했습니다."
+          },
+          "primarySource": {
+            "label": "X post by @yuhline (2026-12-06 UTC)",
+            "url": "https://x.com/yuhline/status/2129434624497520935",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/yuhline/status/2129434624497520935"
+          },
+          "verificationLevel": "primary_only"
+        },
+        {
+          "id": "yvette-clarke",
+          "kind": "official",
+          "date": "2026-12-05",
+          "name": {
+            "en": "Rep. Yvette D. Clarke",
+            "zh": "伊薇特·克拉克 (Yvette D. Clarke)",
+            "ko": "이벳 D. 클라크 하원의원"
+          },
+          "handle": "@RepYvetteClarke",
+          "role": {
+            "en": "U.S. Representative, New York’s 9th District",
+            "zh": "美国国会众议员（纽约州第 9 选区）",
+            "ko": "미국 하원의원 (뉴욕 제9선거구)"
+          },
+          "fact": {
+            "en": "Posted that she mourned neighbor Jie Cai Liang, known as Jacky, and stood with advocates and community leaders demanding justice.",
+            "zh": "发帖哀悼布鲁克林邻居梁杰才（Jacky），并表示与倡导者和社区领袖站在一起要求伸张正义。",
+            "ko": "이웃인 지에 차이 량(재키)을 애도하며 정의를 요구하는 옹호자 및 지역사회 지도자들과 연대한다고 밝혔습니다."
+          },
+          "primarySource": {
+            "label": "X post by @RepYvetteClarke (2026-12-05)",
+            "url": "https://x.com/RepYvetteClarke/status/2129310228638486658",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/RepYvetteClarke/status/2129310228638486658"
+          },
+          "verificationLevel": "primary_only"
+        },
+        {
+          "id": "ritchie-torres",
+          "kind": "official",
+          "date": "2026-12-05",
+          "name": {
+            "en": "Rep. Ritchie Torres",
+            "zh": "里奇·托雷斯 (Ritchie Torres)",
+            "ko": "리치 토레스 하원의원"
+          },
+          "handle": "@RitchieTorres",
+          "role": {
+            "en": "U.S. Representative, New York’s 15th District",
+            "zh": "美国国会众议员（纽约州第 15 选区）",
+            "ko": "미국 하원의원 (뉴욕 제15선거구)"
+          },
+          "fact": {
+            "en": "Posted that Liang, a 42-year-old Chinese immigrant, husband, and father, had died after the Brooklyn assault, and that those responsible must be prosecuted to the fullest extent of the law.",
+            "zh": "发帖称 42 岁的华裔移民、丈夫兼父亲梁杰才在布鲁克林遇袭后离世，肇事者必须依法受到最严厉的起诉。",
+            "ko": "42세 중국계 이민자이자 남편·아버지인 량이 브루클린 폭행 사건 끝에 숨졌으며 가해자들은 법이 허용하는 최대한으로 기소되어야 한다고 밝혔습니다."
+          },
+          "primarySource": {
+            "label": "X post by @RitchieTorres (2026-12-05)",
+            "url": "https://x.com/RitchieTorres/status/2129222738979991568",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/RitchieTorres/status/2129222738979991568"
+          },
+          "verificationLevel": "primary_only",
+          "media": {
+            "src": "./media/ritchie-torres.jpg",
+            "credit": "U.S. House of Representatives",
+            "license": "Public Domain",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ritchie_Torres_official_portrait_117th_Congress.jpg"
+          }
+        },
+        {
+          "id": "daniel-dae-kim",
+          "kind": "x_statement",
+          "date": "2026-12-05",
+          "name": {
+            "en": "Daniel Dae Kim",
+            "zh": "金大贤 (Daniel Dae Kim)",
+            "ko": "대니얼 대 킴 (Daniel Dae Kim)"
+          },
+          "handle": "@danieldaekim",
+          "role": {
+            "en": "Actor, producer & AAPI advocate",
+            "zh": "演员 · 制片人 · 亚裔权益倡导者",
+            "ko": "배우 · 프로듀서 · AAPI 권익 옹호자"
+          },
+          "fact": {
+            "en": "Posted a statement mourning Liang (spelled “Jackie” in the post) as a chef and father who died after a subway beating, asking @nycmayor whether he would “be the change that you have promised,” and using #stopasianhate.",
+            "zh": "发帖悼念在地铁遇袭身亡的厨师兼父亲梁杰才（帖中拼作“Jackie”），直接向纽约市长账号 @nycmayor 发问是否会兑现“带来所承诺改变”的誓言，并附 #stopasianhate 标签。",
+            "ko": "지하철 폭행으로 숨진 요리사이자 아버지인 량(글에서는 ‘Jackie’로 표기)을 애도하며 @nycmayor에게 “약속했던 변화가 되어줄 것인지” 묻고 #stopasianhate 해시태그를 달았습니다."
+          },
+          "primarySource": {
+            "label": "X post by @danieldaekim (2026-12-05)",
+            "url": "https://x.com/danieldaekim/status/2129129611997155797",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/danieldaekim/status/2129129611997155797"
+          },
+          "verificationLevel": "primary_only",
+          "media": {
+            "src": "./media/daniel-dae-kim.jpg",
+            "credit": "Philip Romano",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:DanielDaeKim-byPhilipRomano.jpg"
+          }
+        },
+        {
+          "id": "zohran-mamdani",
+          "kind": "official",
+          "date": "2026-12-05",
+          "name": {
+            "en": "Mayor Zohran Mamdani",
+            "zh": "纽约市长佐兰·马姆达尼 (Zohran Mamdani)",
+            "ko": "조란 맘다니 뉴욕시장"
+          },
+          "handle": "@NYCMayor",
+          "role": {
+            "en": "Mayor of New York City",
+            "zh": "纽约市市长",
+            "ko": "뉴욕시장"
+          },
+          "fact": {
+            "en": "Posted that he had just left Liang’s family’s home to offer condolences, that those responsible must be held fully accountable, and that New Yorkers who take the subway home at night deserve to do so without fear.",
+            "zh": "发帖表示刚离开梁杰才家中慰问家属，强调肇事者必须承担全部法律责任，夜间乘地铁回家的纽约市民理应免于恐惧。",
+            "ko": "량의 유족 자택을 방문해 조의를 표하고 돌아오는 길이라고 밝히며, 가해자들에게 완전한 책임을 물어야 하고 밤에 지하철로 귀가하는 뉴욕 시민은 두려움 없이 이동할 권리가 있다고 적었습니다."
+          },
+          "primarySource": {
+            "label": "X post by @NYCMayor (2026-12-05)",
+            "url": "https://x.com/NYCMayor/status/2129078068656456059",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/NYCMayor/status/2129078068656456059"
+          },
+          "verificationLevel": "primary_only"
+        },
+        {
+          "id": "asian-american-federation",
+          "kind": "community_org",
+          "date": "2026-12-05",
+          "name": {
+            "en": "Asian American Federation (AAF)",
+            "zh": "亚美联盟 (Asian American Federation)",
+            "ko": "아시안 아메리칸 연맹 (AAF)"
+          },
+          "handle": "@AAFederation",
+          "role": {
+            "en": "New York pan-Asian nonprofit umbrella organization",
+            "zh": "纽约泛亚裔非营利联合机构",
+            "ko": "뉴욕 범아시아 비영리 연합단체"
+          },
+          "fact": {
+            "en": "Posted on December 5 UTC (December 4, 11:54 p.m. ET) mourning “Jacky” Jie Cai Liang’s death, later noting on December 7 that it joined thousands of marchers and sharing CEO Catherine Chen’s December 9 Democracy Now interview calling for justice without racial division.",
+            "zh": "于协调世界时 12 月 5 日（美东时间 12 月 4 日晚 11 时 54 分）发帖悼念梁杰才离世，并于 12 月 7 日表示与数千民众同行抗议，12 月 9 日转发首席执行官 Catherine Chen 在 Democracy Now 节目中呼吁在避免族群分裂的同时伸张正义的访谈。",
+            "ko": "12월 5일 UTC(미 동부 12월 4일 밤 11시 54분) ‘재키’ 지에 차이 량의 사망을 애도했으며, 12월 7일 수천 명과 함께 행진했다고 전했고, 12월 9일에는 캐서린 첸 대표가 Democracy Now에서 인종 간 분열 없는 정의를 촉구한 인터뷰를 공유했습니다."
+          },
+          "primarySource": {
+            "label": "X post by @AAFederation (2026-12-05 UTC)",
+            "url": "https://x.com/AAFederation/status/2129076908298314234",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/AAFederation/status/2129076908298314234"
+          },
+          "corroboration": {
+            "label": "AAF Democracy Now appearance on X (2026-12-09)",
+            "url": "https://x.com/AAFederation/status/2130781242152939949"
+          },
+          "verificationLevel": "two_source"
+        },
+        {
+          "id": "hakeem-jeffries",
+          "kind": "official",
+          "date": "2026-12-05",
+          "name": {
+            "en": "Rep. Hakeem Jeffries",
+            "zh": "哈基姆·杰弗里斯 (Hakeem Jeffries)",
+            "ko": "하킴 제프리스 하원의원"
+          },
+          "handle": "@RepJeffries",
+          "role": {
+            "en": "U.S. Representative (Brooklyn) · House Democratic Leader",
+            "zh": "美国国会众议员（布鲁克林）· 众议院民主党领袖",
+            "ko": "미국 하원의원(브루클린) · 하원 민주당 원내대표"
+          },
+          "fact": {
+            "en": "Posted that he was deeply saddened by Liang’s death, that his office was helping the family secure visas, and that the attack must be investigated as a possible hate crime.",
+            "zh": "发帖表示对梁杰才离世深感悲痛，其办公室正协助家属办理来美签证，并要求将该起袭击按潜在仇恨犯罪展开调查。",
+            "ko": "량의 사망에 깊은 애도를 표하며 의원실이 유족의 비자 발급을 돕고 있고, 이번 사건은 증오범죄 가능성을 포함해 수사되어야 한다고 밝혔습니다."
+          },
+          "primarySource": {
+            "label": "X post by @RepJeffries (2026-12-05)",
+            "url": "https://x.com/RepJeffries/status/2129014631012114730",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/RepJeffries/status/2129014631012114730"
+          },
+          "verificationLevel": "primary_only",
+          "media": {
+            "src": "./media/hakeem-jeffries.jpg",
+            "credit": "U.S. House of Representatives",
+            "license": "Public Domain",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakeem_Jeffries_official_photo_(118th_Congress).jpg"
+          }
+        },
+        {
+          "id": "chuck-schumer",
+          "kind": "official",
+          "date": "2026-12-04",
+          "name": {
+            "en": "Sen. Chuck Schumer",
+            "zh": "查克·舒默 (Chuck Schumer)",
+            "ko": "척 슈머 상원의원"
+          },
+          "handle": "@SenSchumer",
+          "role": {
+            "en": "U.S. Senator (New York) · Senate Democratic Leader",
+            "zh": "美国国会参议员（纽约州）· 参议院民主党领袖",
+            "ko": "미국 상원의원(뉴욕) · 상원 민주당 원내대표"
+          },
+          "fact": {
+            "en": "Posted while Liang was still described as hospitalized that he was shocked and saddened by the attack, that his office was working to secure visas for the family, and that he would push for swift justice and full accountability.",
+            "zh": "在梁杰才仍被报道处于住院救治期间发帖称对袭击事件深感震惊和悲痛，其办公室正协助家属申请签证，并将推动迅速伸张正义与全面追责。",
+            "ko": "량이 아직 입원 중으로 알려졌을 당시 피습 사건에 충격과 슬픔을 표하며, 의원실이 유족 비자 발급을 지원하고 신속한 정의 구현과 철저한 책임 추궁을 추진하겠다고 밝혔습니다."
+          },
+          "primarySource": {
+            "label": "X post by @SenSchumer (2026-12-04)",
+            "url": "https://x.com/SenSchumer/status/2128904153137094901",
+            "archiveUrl": "https://web.archive.org/web/*/https://x.com/SenSchumer/status/2128904153137094901"
+          },
+          "verificationLevel": "primary_only",
+          "media": {
+            "src": "./media/chuck-schumer.jpg",
+            "credit": "U.S. Senate",
+            "license": "Public Domain",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chuck_Schumer_official_photo_(118th_Congress).jpg"
+          }
+        },
+        {
+          "id": "stephen-t-chan",
+          "kind": "official",
+          "date": "2026-11-26",
+          "name": {
+            "en": "State Sen. Stephen T. Chan",
+            "zh": "陈学理 (Stephen T. Chan)",
+            "ko": "스티븐 T. 찬 뉴욕주 상원의원"
+          },
+          "handle": "",
+          "role": {
+            "en": "New York State Senator, 17th District (Brooklyn)",
+            "zh": "纽约州参议员（布鲁克林第 17 选区）",
+            "ko": "뉴욕주 상원의원 (브루클린 제17선거구)"
+          },
+          "fact": {
+            "en": "Issued an official Senate statement (edited December 3) detailing the November 25 Fort Hamilton Parkway D-train assault, Liang’s life-support status, the three arrest dates, and a demand for a hate-crime investigation; CNN later quoted Chan at the December 12 station vigil.",
+            "zh": "于 11 月 26 日发布州参议院正式声明（12 月 3 日更新），通报 11 月 25 日 Fort Hamilton Parkway D 线袭击案情、梁杰才生命维持状况及三名嫌疑人被捕日期，并要求按仇恨犯罪调查；CNN 随后在 12 月 12 日地铁站守夜报道中援引了他的发言。",
+            "ko": "11월 26일 주 상원 공식 성명(12월 3일 수정)을 통해 11월 25일 포트 해밀턴 파크웨이 D노선 피습, 생명유지장치 치료 상황, 피의자 3명 체포 일자를 알리고 증오범죄 수사를 촉구했으며, CNN은 12월 12일 역 추모식에서 그의 발언을 인용했습니다."
+          },
+          "primarySource": {
+            "label": "NY State Senate Press Release (2026-11-26, edited 2026-12-03)",
+            "url": "https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort",
+            "archiveUrl": "https://web.archive.org/web/*/https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort"
+          },
+          "corroboration": {
+            "label": "CNN (2026-12-12)",
+            "url": "https://www.cnn.com/2026/12/12/us/jacky-liang-brooklyn-rallies"
+          },
+          "verificationLevel": "two_source"
+        }
+      ]
+    }
+  ]
+}

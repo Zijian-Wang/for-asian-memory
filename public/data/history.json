@@ -1,0 +1,401 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "project": "For Asian Memory",
+  "license": "CC-BY-4.0",
+  "intro": {
+    "eyebrow": {
+      "en": "Historical Record",
+      "zh": "历史档案",
+      "ko": "역사 기록"
+    },
+    "title": {
+      "en": "Foundational History",
+      "zh": "基础历史脉络",
+      "ko": "기초 역사 기록"
+    },
+    "lead": {
+      "en": "Encyclopedic chapters grounded in primary statutes, federal archives, and university research collections documenting Asian American labor, exclusion, and civil liberties.",
+      "zh": "基于原始法规、联邦档案与高校研究馆藏编纂的百科体章节，客观记录亚裔美国人在劳工建设、排斥立法与公民权利方面的关键历史。",
+      "ko": "원문 법령, 연방 기록보관소, 대학 연구 컬렉션을 바탕으로 아시아계 미국인의 노동, 배제 입법, 시민권 역사를 차분히 정리한 백과사전형 장입니다."
+    }
+  },
+  "chapters": [
+    {
+      "id": "transcontinental-railroad",
+      "period": "1863–1869",
+      "title": {
+        "en": "Chinese Laborers and the First Transcontinental Railroad",
+        "zh": "华工与美国第一条横贯大陆铁路",
+        "ko": "중국인 노동자와 미국 최초의 대륙횡단철도"
+      },
+      "subtitle": {
+        "en": "Recruitment, Sierra Nevada construction, the 1867 strike, and archival omission",
+        "zh": "招募规模、内华达山脉凿隧道、1867 年罢工与合拢仪式的缺席",
+        "ko": "모집 과정, 시에라네바다 터널 공사, 1867년 파업, 완공식 기록 누락"
+      },
+      "summary": {
+        "en": "Between 1864 and 1869, the Central Pacific Railroad employed an estimated 12,000 to 15,000 Chinese workers—roughly 80 to 90 percent of its track-laying workforce—to build the western leg of the transcontinental railroad across the Sierra Nevada and the Great Basin.",
+        "zh": "1864 年至 1869 年间，中央太平洋铁路公司雇用了约 1.2 万至 1.5 万名华工，占其筑路劳动力的约 80% 至 90%，承担了横贯大陆铁路西段穿越内华达山脉与大盆地的核心工程。",
+        "ko": "1864년부터 1869년까지 센트럴퍼시픽 철도회사는 약 1만 2,000명에서 1만 5,000명의 중국인 노동자(전체 선로 건설 인력의 약 80~90%)를 고용해 시에라네바다 산맥과 그레이트베이슨을 가로지르는 서부 구간을 건설했습니다."
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Federal Authorization and Workforce Recruitment",
+            "zh": "联邦授权与大规模招募",
+            "ko": "연방 인가와 인력 모집"
+          },
+          "paragraphs": [
+            {
+              "en": "The Pacific Railway Act of July 1, 1862 authorized federal land grants and government bonds for the Union Pacific Railroad building westward from Nebraska and the Central Pacific Railroad building eastward from Sacramento, California. Facing acute labor shortages and high turnover among European American workers who frequently left for silver and gold mines, Central Pacific construction superintendent Charles Crocker began hiring Chinese immigrants in early 1864 and soon recruited directly from Guangdong Province in southern China.",
+              "zh": "1862 年 7 月 1 日签署的《太平洋铁路法案》通过联邦土地赠与和政府债券，授权联合太平洋铁路自内布拉斯加向西修筑、中央太平洋铁路自加州萨克拉门托向东修筑。由于欧裔劳工流动率高且常转往金银矿区，中央太平洋铁路工程主管查尔斯·克罗克（Charles Crocker）于 1864 年初开始雇用华裔移民，并很快直接从中国广东地区大规模招募劳工。",
+              "ko": "1862년 7월 1일 제정된 태평양철도법은 네브래스카에서 서쪽으로 선로를 놓는 유니언퍼시픽 철도와 캘리포니아 새크라멘토에서 동쪽으로 건설하는 센트럴퍼시픽 철도에 연방 토지와 채권을 지원했습니다. 유럽계 노동자들이 금·은광으로 이탈하면서 인력난이 심화되자, 센트럴퍼시픽 건설 책임자 찰스 크로커는 1864년 초 중국인 이민자를 고용하기 시작했고 곧 중국 광둥성에서 직접 인력을 모집했습니다.",
+              "citations": [1, 2]
+            },
+            {
+              "en": "Company payroll ledgers and archival reconstructions compiled by Stanford University indicate that between 12,000 and 15,000 Chinese laborers worked on the Central Pacific line over the course of construction, accounting for an estimated 80 to 90 percent of the construction workforce at peak buildout.",
+              "zh": "斯坦福大学整理的铁路公司薪资账册与档案研究显示，整个施工期间共有约 1.2 万至 1.5 万名华工参与中央太平洋铁路建设，在高峰期占筑路工人总数的约 80% 至 90%。",
+              "ko": "스탠퍼드 대학교가 정리한 회사 급여 장부와 기록 연구에 따르면, 공사 기간 전체에 걸쳐 약 1만 2,000명에서 1만 5,000명의 중국인 노동자가 센트럴퍼시픽 노선 건설에 투입됐으며, 정점기에는 전체 건설 인력의 80~90%를 차지했습니다.",
+              "citations": [1, 3]
+            }
+          ],
+          "marginNote": {
+            "label": {
+              "en": "Archival payroll records",
+              "zh": "档案薪资账册",
+              "ko": "급여 기록"
+            },
+            "text": {
+              "en": "Surviving Central Pacific payroll books typically recorded Chinese workers collectively under headmen rather than by individual full names, making exact casualty counts impossible to establish from company ledgers alone.",
+              "zh": "现存中央太平洋铁路薪资簿通常仅登记工头姓名而非每位华工的个人全名，因此仅凭公司账册无法精确统计全部伤亡人数。",
+              "ko": "현존하는 센트럴퍼시픽 급여 장부에는 개별 중국인 노동자의 성명이 아니라 작업반장 이름 아래 일괄 기재된 경우가 많아, 회사 장부만으로 정확한 희생자 수를 산출하기 어렵습니다."
+            }
+          }
+        },
+        {
+          "heading": {
+            "en": "Sierra Nevada Tunneling, Unequal Pay, and the 1867 Strike",
+            "zh": "内华达山脉凿隧道、同工不同酬与 1867 年罢工",
+            "ko": "시에라네바다 터널 굴착, 임금 차별, 1867년 파업"
+          },
+          "paragraphs": [
+            {
+              "en": "Chinese crews were assigned the most hazardous engineering stretches across the Sierra Nevada, including hand-drilling and blasting fifteen tunnels through solid granite—most notably the 1,659-foot Summit Tunnel at Donner Pass—and cutting roadbeds along sheer canyon faces during the severe winters of 1866–1867 and 1867–1868. Explosives accidents, rockslides, avalanches, and winter exposure killed hundreds of workers.",
+              "zh": "华工班组被指派承担内华达山脉最危险的工程段，包括在坚硬花岗岩中手工凿孔爆破 15 条隧道（其中唐纳山口的峰顶隧道长 1,659 英尺），以及在 1866—1867 年和 1867—1868 年的严冬于陡峭峡谷峭壁上开凿路基。爆破事故、落石、雪崩与严寒导致数百名华工丧生。",
+              "ko": "중국인 작업반은 시에라네바다 산맥에서 가장 위험한 구간을 맡았습니다. 도너 고개의 1,659피트 서밋 터널을 포함해 단단한 화강암을 수작업 착암과 폭파로 뚫는 15개 터널 공사와, 1866~1867년 및 1867~1868년 혹한기의 절벽 노반 개척이 대표적입니다. 폭약 사고, 낙석, 눈사태, 한파로 수백 명이 목숨을 잃었습니다.",
+              "citations": [1, 3]
+            },
+            {
+              "en": "Pay and living terms were stratified by race. While white laborers generally received about $35 per month plus company-provided food and lodging, Chinese workers earned roughly $30 to $35 per month and had to purchase their own food, tents, and cooking supplies. In late June 1867, an estimated 2,000 to 3,000 Chinese workers organized a weeklong strike demanding $40 per month, an eight-hour workday in tunnels, and an end to physical abuse by overseers. Central Pacific management broke the strike by cutting off food supplies and telegraphing eastern labor brokers, forcing workers back without granting their wage demands.",
+              "zh": "薪酬与生活待遇存在明确的种族差别：白人劳工通常月薪约 35 美元并由公司免费提供食宿，而华工月薪约 30 至 35 美元，且需自行负担食物、帐篷和炊具。1867 年 6 月下旬，约 2,000 至 3,000 名华工发起为期一周的罢工，要求月薪提至 40 美元、隧道作业每日 8 小时并禁止工头体罚。中央太平洋铁路管理层通过切断营地食物补给并电询东部劳工中介施压，迫使华工在未获加薪的情况下复工。",
+              "ko": "임금과 숙식 조건은 인종에 따라 차등 적용됐습니다. 백인 노동자는 대체로 월 35달러 안팎의 임금에 회사가 제공하는 식사와 숙소를 받았으나, 중국인 노동자는 월 30~35달러를 받으면서 식량과 천막, 취사도구를 스스로 부담해야 했습니다. 1867년 6월 말 약 2,000~3,000명의 중국인 노동자는 월 40달러 임금, 터널 8시간 노동, 감독관의 폭력 중단을 요구하며 일주일간 파업을 벌였습니다. 회사는 식량 공급을 차단하고 동부 인력 중개인에게 전보를 보내 압박했고, 결국 임금 인상 없이 파업이 종료됐습니다.",
+              "citations": [1, 3]
+            }
+          ]
+        },
+        {
+          "heading": {
+            "en": "Promontory Summit and Historical Omission",
+            "zh": "普罗蒙特里峰合拢仪式与历史记录缺席",
+            "ko": "프로몬토리 서밋 완공식과 역사 기록 누락"
+          },
+          "paragraphs": [
+            {
+              "en": "On April 28, 1869, a mixed crew composed largely of Chinese tracklayers laid ten miles of track in a single twelve-hour day, setting a construction record. Less than two weeks later, on May 10, 1869, the Union Pacific and Central Pacific lines met at Promontory Summit, Utah. Although Chinese workers laid the final rail on the Central Pacific side, Andrew J. Russell's widely circulated commemorative photograph, 'East and West Shaking Hands at Laying Last Rail,' omitted them from the framed foreground, and official speeches rarely acknowledged their role.",
+              "zh": "1869 年 4 月 28 日，以华工为主力的筑路队在 12 小时内铺设 10 英里铁轨，创下施工纪录。不到两周后的 1869 年 5 月 10 日，联合太平洋与中央太平洋铁路在犹他州普罗蒙特里峰合拢。尽管最后一段西侧铁轨由华工铺设，安德鲁·拉塞尔（Andrew J. Russell）广为流传的纪念照片《东西握手》画面前景却未纳入华工，官方致辞亦鲜少提及他们的贡献。",
+              "ko": "1869년 4월 28일 중국인 선로공이 주축이 된 작업반은 12시간 만에 10마일의 선로를 부설하는 기록을 세웠습니다. 그로부터 2주도 채 지나지 않은 1869년 5월 10일, 유타주 프로몬토리 서밋에서 양사 선로가 연결됐습니다. 중국인 노동자들이 서부 측 마지막 레일을 놓았음에도, 널리 알려진 앤드루 J. 러셀의 기념 사진('마지막 레일 부설에서의 동서 악수') 전경에서는 배제됐고 공식 연설에서도 이들의 역할은 거의 언급되지 않았습니다.",
+              "citations": [1, 3]
+            }
+          ],
+          "primaryExcerpt": {
+            "quote": {
+              "en": "An Act to aid in the Construction of a Railroad and Telegraph Line from the Missouri River to the Pacific Ocean, and to secure to the Government the Use of the same for Postal, Military, and Other Purposes.",
+              "zh": "“为协助修筑自密苏里河至太平洋之铁路与电报线路，并保障政府将其用于邮政、军事及其他目的之法案。”",
+              "ko": "“미주리강에서 태평양에 이르는 철도 및 전신선 건설을 지원하고, 우편·군사 및 기타 목적을 위한 정부의 이용을 보장하기 위한 법률.”"
+            },
+            "attribution": {
+              "en": "Pacific Railway Act, 37th U.S. Congress, July 1, 1862",
+              "zh": "《太平洋铁路法案》，美国第 37 届国会，1862 年 7 月 1 日",
+              "ko": "태평양철도법, 미국 제37대 의회, 1862년 7월 1일"
+            },
+            "sourceUrl": "https://www.archives.gov/milestone-documents/pacific-railway-act"
+          }
+        }
+      ],
+      "citations": [
+        {
+          "id": 1,
+          "label": "Chinese Railroad Workers in North America Project — Digital Exhibits & Payroll Records",
+          "sourceName": "Stanford University",
+          "url": "https://exhibits.stanford.edu/crrw",
+          "archiveUrl": "https://web.archive.org/web/*/https://exhibits.stanford.edu/crrw"
+        },
+        {
+          "id": 2,
+          "label": "Pacific Railway Act (1862) — Milestone Documents",
+          "sourceName": "U.S. National Archives",
+          "url": "https://www.archives.gov/milestone-documents/pacific-railway-act",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.archives.gov/milestone-documents/pacific-railway-act"
+        },
+        {
+          "id": 3,
+          "label": "Chinese: Immigration and Relocation in U.S. History",
+          "sourceName": "Library of Congress",
+          "url": "https://www.loc.gov/classroom-materials/immigration/chinese/",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.loc.gov/classroom-materials/immigration/chinese/"
+        }
+      ],
+      "relatedArchiveIds": [
+        "hr3525-museum"
+      ]
+    },
+    {
+      "id": "chinese-exclusion-act",
+      "period": "1882–1943",
+      "title": {
+        "en": "The Chinese Exclusion Act and Federal Immigration Restrictions",
+        "zh": "《排华法案》与联邦移民排斥体系",
+        "ko": "중국인 배척법과 연방 이민 제한 체제"
+      },
+      "subtitle": {
+        "en": "The 1882 statute, the 1892 Geary Act, Angel Island detentions, and 1943 repeal",
+        "zh": "1882 年立法、1892 年《吉尔里法案》、天使岛拘留审查与 1943 年废除",
+        "ko": "1882년 법 제정, 1892년 기어리법, 앤젤 아일랜드 구금 심사, 1943년 폐지"
+      },
+      "summary": {
+        "en": "Signed on May 6, 1882, the Chinese Exclusion Act was the first major U.S. federal statute restricting immigration on the basis of nationality and ethnicity. Renewed and expanded for six decades, the exclusion regime remained in force until the Magnuson Act of 1943.",
+        "zh": "1882 年 5 月 6 日签署的《排华法案》是美国首部明确以国籍和族裔为依据限制移民的主要联邦法律。该排斥体系经多次续期与扩大，持续运作六十余年，直至 1943 年《马格努森法案》将其废除。",
+        "ko": "1882년 5월 6일 서명된 중국인 배척법은 국적과 민족을 기준으로 이민을 제한한 미국 최초의 주요 연방법입니다. 여러 차례 연장과 확대를 거친 배척 체제는 1943년 매그너슨법으로 폐지될 때까지 60년 넘게 유지됐습니다."
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Enactment of the 1882 Statute",
+            "zh": "1882 年法案的颁布",
+            "ko": "1882년 법률 제정"
+          },
+          "paragraphs": [
+            {
+              "en": "Following the completion of the transcontinental railroad and the economic downturn of the 1870s, anti-Chinese political movements gained strength across western states. On May 6, 1882, President Chester A. Arthur signed 'An Act to execute certain treaty stipulations relating to Chinese,' known as the Chinese Exclusion Act. Section 1 suspended the immigration of skilled and unskilled Chinese laborers for ten years starting ninety days after passage, while Section 14 explicitly barred state and federal courts from admitting Chinese residents to U.S. citizenship.",
+              "zh": "横贯大陆铁路完工及 1870 年代经济衰退后，美国西部各州反华政治运动升温。1882 年 5 月 6 日，切斯特·阿瑟（Chester A. Arthur）总统签署《执行有关华人的若干条约规定法案》，即《排华法案》。法案第 1 条规定自通过 90 日后暂停技术与非技术华工入境十年，第 14 条明确禁止联邦及各州法院批准华人归化为美国公民。",
+              "ko": "대륙횡단철도 완공과 1870년대 경기 침체 이후 서부 주들을 중심으로 반중국인 정치 운동이 확산됐습니다. 1882년 5월 6일 체스터 A. 아서 대통령은 '중국인 관련 조약 규정 집행에 관한 법률'(중국인 배척법)에 서명했습니다. 제1조는 법 통과 90일 뒤부터 숙련·비숙련 중국인 노동자의 입국을 10년간 중단시켰고, 제14조는 연방 및 주 법원이 중국인에게 미국 시민권을 부여하는 것을 명시적으로 금지했습니다.",
+              "citations": [1, 2]
+            }
+          ],
+          "primaryExcerpt": {
+            "quote": {
+              "en": "Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled, That from and after the expiration of ninety days next after the passage of this act, and until the expiration of ten years next after the passage of this act, the coming of Chinese laborers to the United States be, and the same is hereby, suspended.",
+              "zh": "“经合众国参众两院在国会会议中制定：自本法通过满九十日起，至本法通过满十年之日止，暂停华工进入合众国。”",
+              "ko": "“미합중국 상·하원은 의회에서 다음과 같이 제정한다. 본 법 통과 후 90일이 경과한 날부터 본 법 통과 후 10년이 만료되는 날까지 중국인 노동자의 미합중국 입국을 중단한다.”"
+            },
+            "attribution": {
+              "en": "Chinese Exclusion Act, Section 1, 47th U.S. Congress, May 6, 1882",
+              "zh": "《排华法案》第 1 条，美国第 47 届国会，1882 年 5 月 6 日",
+              "ko": "중국인 배척법 제1조, 미국 제47대 의회, 1882년 5월 6일"
+            },
+            "sourceUrl": "https://www.archives.gov/milestone-documents/chinese-exclusion-act"
+          }
+        },
+        {
+          "heading": {
+            "en": "The Geary Act and Angel Island Detentions",
+            "zh": "《吉尔里法案》与天使岛拘留审查",
+            "ko": "기어리법과 앤젤 아일랜드 구금 심사"
+          },
+          "paragraphs": [
+            {
+              "en": "Congress renewed exclusion for another ten years through the Geary Act of 1892 and made it indefinite in 1902. The Geary Act required Chinese residents already in the United States to obtain and carry certificates of residence; failure to produce a certificate could result in arrest, hard labor, and deportation unless a white witness testified to the person's lawful residence.",
+              "zh": "1892 年，美国国会通过《吉尔里法案》（Geary Act）将排华条款再延长十年，并于 1902 年将其设为无限期有效。《吉尔里法案》要求在美华人必须申领并随身携带居留证明；无法出示证件者若无白人证人作证其合法居留，将面临逮捕、苦役及驱逐出境。",
+              "ko": "의회는 1892년 기어리법(Geary Act)으로 배척 기간을 10년 더 연장했고 1902년에는 무기한으로 확대했습니다. 기어리법은 이미 미국에 거주하던 중국인에게 거주 증명서 발급과 상시 휴대를 의무화했으며, 이를 제시하지 못하고 백인 증인의 입증도 받지 못하면 체포·노역·추방에 처하도록 했습니다.",
+              "citations": [1, 2]
+            },
+            {
+              "en": "Between 1910 and 1940, federal immigration officials operated the Angel Island Immigration Station in San Francisco Bay to enforce exclusion statutes. Unlike European immigrants processed relatively rapidly at Ellis Island, Chinese arrivals—including merchants, students, and U.S. citizens' family members exempt under the law—were routinely detained for weeks or months and subjected to lengthy interrogations designed to verify family histories.",
+              "zh": "1910 年至 1940 年间，联邦移民机构在旧金山湾运作天使岛移民站以执行排华法规。与欧洲移民在埃利斯岛通常较快通关不同，抵美的华人（包括依法享有豁免权的商人、学生以及美国公民家属）常被拘留数周甚至数月，并接受详尽盘问以核验家族背景。",
+              "ko": "1910년부터 1940년까지 연방 이민 당국은 배척법 집행을 위해 샌프란시스코만에 앤젤 아일랜드 이민수용소를 운영했습니다. 엘리스 아일랜드에서 비교적 신속히 입국 심사를 받은 유럽 이민자들과 달리, 법상 예외 대상인 상인·학생·미국 시민의 가족을 포함한 중국인 입국자들은 수주에서 수개월간 구금된 채 가족 관계를 검증하는 장시간 심문을 받았습니다.",
+              "citations": [2, 3]
+            }
+          ],
+          "marginNote": {
+            "label": {
+              "en": "1943 Magnuson Act",
+              "zh": "1943 年《马格努森法案》",
+              "ko": "1943년 매그너슨법"
+            },
+            "text": {
+              "en": "When Congress repealed the exclusion laws on December 17, 1943 during World War II, it granted Chinese residents eligibility for naturalization while setting an initial national-origin immigration quota of 105 visas per year.",
+              "zh": "1943 年 12 月 17 日，美国国会在二战期间废除排华法律，恢复华人归化入籍资格，但初期将年度国籍配额限定为 105 人。",
+              "ko": "1943년 12월 17일 제2차 세계대전 중 의회가 배척법을 폐지하면서 중국인의 귀화 자격을 허용했으나, 초기 연간 이민 쿼터는 105명으로 제한됐습니다."
+            }
+          }
+        },
+        {
+          "heading": {
+            "en": "Wartime Repeal and Subsequent Reform",
+            "zh": "战时废除与后续制度变革",
+            "ko": "전시 폐지와 이후의 이민법 개혁"
+          },
+          "paragraphs": [
+            {
+              "en": "During World War II, with China as a wartime ally of the United States, Congress passed the Chinese Exclusion Repeal Act (the Magnuson Act), signed by President Franklin D. Roosevelt on December 17, 1943. While repeal ended explicit statutory exclusion and restored naturalization rights, broad racial and national-origin quotas persisted until the Immigration and Nationality Act of 1965 abolished the national-origins quota system.",
+              "zh": "第二次世界大战期间，鉴于中国成为美国的战时盟国，国会通过《废除排华法案》（即《马格努森法案》），并于 1943 年 12 月 17 日由富兰克林·罗斯福总统签署生效。该法结束了成文排华条款并恢复归化权，但基于国籍来源的严格配额制度一直延续至 1965 年《移民与国籍法案》才彻底废止。",
+              "ko": "제2차 세계대전 중 중국이 미국의 연합국이 되자 의회는 중국인 배척법 폐지법(매그너슨법)을 통과시켰고, 프랭클린 D. 루스벨트 대통령이 1943년 12월 17일 서명했습니다. 이로써 명시적 배척 규정과 귀화 금지는 끝났으나, 출신국 쿼터 제도는 1965년 이민 및 국적법이 통과될 때까지 유지됐습니다.",
+              "citations": [1, 3]
+            }
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": 1,
+          "label": "Chinese Exclusion Act (1882) — Milestone Documents",
+          "sourceName": "U.S. National Archives",
+          "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.archives.gov/milestone-documents/chinese-exclusion-act"
+        },
+        {
+          "id": 2,
+          "label": "Chinese: Immigration and Relocation in U.S. History",
+          "sourceName": "Library of Congress",
+          "url": "https://www.loc.gov/classroom-materials/immigration/chinese/",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.loc.gov/classroom-materials/immigration/chinese/"
+        },
+        {
+          "id": 3,
+          "label": "Chinese Heritage and Exclusion Case Files Research Guide",
+          "sourceName": "U.S. National Archives",
+          "url": "https://www.archives.gov/research/chinese-americans/guide",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.archives.gov/research/chinese-americans/guide"
+        }
+      ],
+      "relatedArchiveIds": [
+        "hr3525-museum"
+      ]
+    },
+    {
+      "id": "executive-order-9066",
+      "period": "1942–1988",
+      "title": {
+        "en": "Executive Order 9066 and World War II Incarceration",
+        "zh": "第 9066 号行政令与二战时期日裔美国人强制拘禁",
+        "ko": "행정명령 제9066호와 제2차 세계대전 강제 수용"
+      },
+      "subtitle": {
+        "en": "Military exclusion zones, War Relocation Authority camps, and the Civil Liberties Act of 1988",
+        "zh": "军事禁区划定、战时迁徙管理局营地与 1988 年《公民自由法案》道歉赔偿",
+        "ko": "군사 배제 구역 지정, 전시이주국 수용소, 1988년 시민자유법 공식 사과 및 배상"
+      },
+      "summary": {
+        "en": "Signed by President Franklin D. Roosevelt on February 19, 1942, Executive Order 9066 authorized the forced removal and mass incarceration of roughly 120,000 Japanese Americans—nearly two-thirds of whom were U.S. citizens—without charges or hearings. In 1988, Congress enacted the Civil Liberties Act providing a formal federal apology and redress.",
+        "zh": "1942 年 2 月 19 日，富兰克林·罗斯福总统签署第 9066 号行政令，导致约 12 万名日裔美国人（其中近三分之二为美国公民）在未经起诉或听证的情况下被强制迁离并集中拘禁。1988 年，美国国会通过《公民自由法案》，作出正式联邦道歉并提供赔偿。",
+        "ko": "1942년 2월 19일 프랭클린 D. 루스벨트 대통령이 서명한 행정명령 제9066호는 기소나 청문 절차 없이 약 12만 명의 일본계 미국인(그중 약 3분의 2가 미국 시민권자)을 강제 이주·집단 수용하는 근거가 됐습니다. 1988년 미국 의회는 시민자유법을 제정해 연방 차원의 공식 사과와 배상을 실시했습니다."
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Military Exclusion Zones and Forced Removal",
+            "zh": "军事禁区与强制迁离",
+            "ko": "군사 배제 구역과 강제 이주"
+          },
+          "paragraphs": [
+            {
+              "en": "Two months after the December 7, 1941 attack on Pearl Harbor, President Franklin D. Roosevelt signed Executive Order 9066 on February 19, 1942. Although the text named no specific ethnic group, it empowered the Secretary of War and designated military commanders to prescribe military areas from which any or all persons could be excluded.",
+              "zh": "1941 年 12 月 7 日珍珠港事件两个月后，富兰克林·罗斯福总统于 1942 年 2 月 19 日签署第 9066 号行政令。尽管条文未直接点名特定族裔，但它授权陆军部长及指定军事指挥官划定军事区域，并将任意或全部人员排除出该区域。",
+              "ko": "1941년 12월 7일 진주만 공습 두 달 뒤인 1942년 2월 19일, 프랭클린 D. 루스벨트 대통령은 행정명령 제9066호에 서명했습니다. 조문에는 특정 민족이 명시되지 않았으나, 전쟁부 장관과 지정 군 지휘관이 군사 구역을 설정하고 원하는 모든 사람을 배제할 권한을 부여했습니다.",
+              "citations": [1]
+            },
+            {
+              "en": "Under Western Defense Command orders, roughly 120,000 persons of Japanese ancestry residing in California, western Oregon, western Washington, and southern Arizona were ordered to leave their homes, farms, and businesses with days' notice. Roughly two-thirds were American-born U.S. citizens (Nisei); the remaining one-third were Japanese-born residents (Issei) legally barred from naturalization at the time.",
+              "zh": "在西部防卫司令部指令下，居住在加利福尼亚州、俄勒冈州西部、华盛顿州西部及亚利桑那州南部的约 12 万名日裔居民在仅有数日通知的情况下被迫离开家园、农场与商铺。其中约三分之二是在美国出生的公民（二世），其余约三分之一为当时在法律上被禁止归化的日本出生居民（一世）。",
+              "ko": "서부방위사령부 명령에 따라 캘리포니아, 오리건 서부, 워싱턴 서부, 애리조나 남부에 거주하던 일본계 약 12만 명은 며칠 만의 통보로 집과 농장, 사업체를 떠나야 했습니다. 이들 중 약 3분의 2는 미국에서 태어난 시민권자(2세)였고, 나머지 약 3분의 1은 당시 법적으로 귀화가 금지된 일본 출생 거주자(1세)였습니다.",
+              "citations": [1, 2]
+            }
+          ],
+          "primaryExcerpt": {
+            "quote": {
+              "en": "I hereby authorize and direct the Secretary of War, and the Military Commanders whom he may from time to time designate, whenever he or any designated Commander deems such action necessary or desirable, to prescribe military areas in such places and of such extent as he or the appropriate Military Commander may determine, from which any or all persons may be excluded.",
+              "zh": "“兹授权并指示陆军部长及其随时指定之军事指挥官，在其认为必要或适当时，于其所确定之地点与范围内划定军事区域，并可将任何或全部人员排除于该区域之外。”",
+              "ko": "“본인은 전쟁부 장관과 그가 수시로 지정하는 군 지휘관이 필요하거나 바람직하다고 판단할 때, 적절하다고 결정하는 장소와 범위의 군사 구역을 지정하고 그 구역에서 일부 또는 모든 사람을 배제할 수 있도록 권한을 부여하고 지시한다.”"
+            },
+            "attribution": {
+              "en": "Executive Order 9066, President Franklin D. Roosevelt, February 19, 1942",
+              "zh": "第 9066 号行政令，富兰克林·罗斯福总统，1942 年 2 月 19 日",
+              "ko": "행정명령 제9066호, 프랭클린 D. 루스벨트 대통령, 1942년 2월 19일"
+            },
+            "sourceUrl": "https://www.archives.gov/milestone-documents/executive-order-9066"
+          }
+        },
+        {
+          "heading": {
+            "en": "War Relocation Authority Camps",
+            "zh": "战时迁徙管理局拘禁营",
+            "ko": "전시이주국(WRA) 수용소"
+          },
+          "paragraphs": [
+            {
+              "en": "Evacuees were first held in temporary assembly centers—often converted fairgrounds and racetracks—before being transferred to ten permanent War Relocation Authority (WRA) camps located in remote interior areas of California, Arizona, Idaho, Utah, Wyoming, Colorado, and Arkansas. Camps were surrounded by barbed wire and armed guard towers, and families lived in tar-paper barracks with communal mess halls and latrines until the last camp, Tule Lake, closed in March 1946.",
+              "zh": "被迁离者首先被关押在由展销场和赛马场改建的临时集合中心，随后被转送至分布在加州、亚利桑那、爱达荷、犹他、怀俄明、科罗拉多和阿肯色等偏远内陆地区的 10 座战时迁徙管理局（WRA）永久拘禁营。营地四周设有铁丝网与武装瞭望塔，家庭居住在油毡木板房内并共用食堂与卫生设施，直至最后一座营地图勒湖（Tule Lake）于 1946 年 3 月关闭。",
+              "ko": "이주 대상자들은 먼저 박람회장이나 경마장을 개조한 임시 집합소에 수용된 뒤, 캘리포니아·애리조나·아이다호·유타·와이오밍·콜로라도·아칸소 등 외딴 내륙에 설치된 10개의 전시이주국(WRA) 상설 수용소로 이송됐습니다. 수용소는 철조망과 무장 감시탑으로 둘러싸여 있었고, 가족들은 공동 식당과 화장실을 쓰는 판잣집 막사에서 생활했으며 마지막 수용소인 툴리 레이크는 1946년 3월에야 폐쇄됐습니다.",
+              "citations": [1, 2]
+            }
+          ],
+          "marginNote": {
+            "label": {
+              "en": "CWRIC finding (1983)",
+              "zh": "国会委员会调查结论（1983）",
+              "ko": "의회 조사위원회 결론 (1983)"
+            },
+            "text": {
+              "en": "The Commission on Wartime Relocation and Internment of Civilians concluded in its 1983 report 'Personal Justice Denied' that the incarceration was not justified by military necessity, but resulted from 'race prejudice, war hysteria, and a failure of political leadership.'",
+              "zh": "国会战时平民迁徙与拘禁调查委员会在 1983 年报告《被剥夺的个人正义》中指出，强制拘禁并非出于军事必要，而是源于“种族偏见、战争歇斯底里以及政治领导层的失职”。",
+              "ko": "미국 의회 전시 민간인 이주·수용 조사위원회(CWRIC)는 1983년 보고서 『부정된 개인의 정의』에서 강제 수용이 군사적 필요 때문이 아니라 “인종적 편견, 전시 히스테리, 정치적 리더십의 실패”에서 비롯됐다고 결론지었습니다."
+            }
+          }
+        },
+        {
+          "heading": {
+            "en": "The Civil Liberties Act of 1988",
+            "zh": "1988 年《公民自由法案》",
+            "ko": "1988년 시민자유법"
+          },
+          "paragraphs": [
+            {
+              "en": "Following decades of community advocacy and the 1983 congressional commission report, Congress enacted the Civil Liberties Act of 1988 (H.R. 442, Public Law 100-383), signed by President Ronald Reagan on August 10, 1988. The statute issued a formal federal apology, authorized $20,000 in individual redress payments to each surviving person who had been incarcerated or excluded, and established the Civil Liberties Public Education Fund to preserve public awareness of the constitutional violations.",
+              "zh": "经过数十年的社区倡议及 1983 年国会委员会调查报告的推动，美国国会通过了 1988 年《公民自由法案》（H.R. 442，第 100-383 号公法），由罗纳德·里根总统于 1988 年 8 月 10 日签署生效。该法代表联邦政府正式道歉，向每位仍在世的受拘禁或被驱离者提供 2 万美元个人赔偿，并设立公民自由公共教育基金以防止类似违宪行为重演。",
+              "ko": "수십 년간 이어진 지역사회 배상 운동과 1983년 의회 위원회 보고서를 바탕으로, 미국 의회는 1988년 시민자유법(H.R. 442, 공법 100-383호)을 통과시켰고 로널드 레이건 대통령이 1988년 8월 10일 서명했습니다. 이 법은 연방 정부의 공식 사과를 담았으며, 생존 피해자 1인당 2만 달러의 배상금을 지급하고 헌법 침해의 교훈을 기리기 위한 시민자유 공공교육기금을 설립했습니다.",
+              "citations": [2, 3]
+            }
+          ]
+        }
+      ],
+      "citations": [
+        {
+          "id": 1,
+          "label": "Executive Order 9066 (1942) — Milestone Documents",
+          "sourceName": "U.S. National Archives",
+          "url": "https://www.archives.gov/milestone-documents/executive-order-9066",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.archives.gov/milestone-documents/executive-order-9066"
+        },
+        {
+          "id": 2,
+          "label": "Civil Liberties Act of 1988 — Densho Encyclopedia",
+          "sourceName": "Densho",
+          "url": "https://encyclopedia.densho.org/Civil_Liberties_Act_of_1988/",
+          "archiveUrl": "https://web.archive.org/web/*/https://encyclopedia.densho.org/Civil_Liberties_Act_of_1988/"
+        },
+        {
+          "id": 3,
+          "label": "H.R. 442 — Civil Liberties Act of 1988 (Public Law 100-383)",
+          "sourceName": "Congress.gov",
+          "url": "https://www.congress.gov/bill/100th-congress/house-bill/442",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.congress.gov/bill/100th-congress/house-bill/442"
+        }
+      ],
+      "relatedArchiveIds": [
+        "hr3525-museum",
+        "densho"
+      ]
+    }
+  ]
+}

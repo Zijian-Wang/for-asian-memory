@@ -9,6 +9,19 @@
       "category": "person",
       "stance": "support",
       "featured": true,
+      "media": {
+        "src": "./media/daniel-dae-kim.jpg",
+        "kind": "portrait",
+        "alt": {
+          "en": "Daniel Dae Kim",
+          "zh": "金大贤",
+          "ko": "대니얼 대 킴"
+        },
+        "credit": "Philip Romano",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DanielDaeKim-byPhilipRomano.jpg"
+      },
       "names": {
         "en": "Daniel Dae Kim",
         "zh": "金大贤 (Daniel Dae Kim)",
@@ -110,6 +123,19 @@
       "category": "politician",
       "stance": "support",
       "featured": true,
+      "media": {
+        "src": "./media/grace-meng.jpg",
+        "kind": "portrait",
+        "alt": {
+          "en": "Rep. Grace Meng",
+          "zh": "孟昭文众议员",
+          "ko": "그레이스 멩 하원의원"
+        },
+        "credit": "U.S. House of Representatives",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grace_Meng_official_photo_(118th_Congress).jpg"
+      },
       "names": {
         "en": "Rep. Grace Meng & Sen. Mazie Hirono",
         "zh": "孟昭文 & 广野庆子（美国国会议员）",
@@ -509,6 +535,19 @@
       "category": "person",
       "stance": "support",
       "featured": false,
+      "media": {
+        "src": "./media/lisa-ling.jpg",
+        "kind": "portrait",
+        "alt": {
+          "en": "Lisa Ling",
+          "zh": "Lisa Ling（记者）",
+          "ko": "리사 링"
+        },
+        "credit": "Greg Hernandez",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lisa_Ling_2012.jpg"
+      },
       "names": {
         "en": "Lisa Ling",
         "zh": "Lisa Ling（记者）",
@@ -587,6 +626,309 @@
             "ko": "원문 보기"
           },
           "url": "https://taaf.org/news/taaf-launches"
+        }
+      ]
+    },
+    {
+      "id": "sandra-oh",
+      "category": "person",
+      "stance": "support",
+      "featured": true,
+      "media": {
+        "src": "./media/sandra-oh.jpg",
+        "kind": "portrait",
+        "alt": {
+          "en": "Sandra Oh",
+          "zh": "吴珊卓 (Sandra Oh)",
+          "ko": "산드라 오 (Sandra Oh)"
+        },
+        "credit": "Philip Romano",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandra_Oh_by_Philip_Romano.jpg"
+      },
+      "names": {
+        "en": "Sandra Oh",
+        "zh": "吴珊卓 (Sandra Oh)",
+        "ko": "산드라 오 (Sandra Oh)"
+      },
+      "roles": {
+        "en": "Actor & public speaker",
+        "zh": "演员 · 公共发言人",
+        "ko": "배우 · 대중 연설자"
+      },
+      "summary": {
+        "en": "At a Pittsburgh Stop Asian Hate rally in March 2021, Sandra Oh addressed the crowd with a megaphone, affirming pride in Asian identity and calling on communities to stand up for one another.",
+        "zh": "2021 年 3 月在匹兹堡“停止仇恨亚裔”集会上，吴珊卓手持扩音器发表演讲，表达身为亚裔的自豪，并呼吁社区彼此守望互助。",
+        "ko": "2021년 3월 피츠버그 ‘스톱 아시안 헤이트’ 집회에서 산드라 오는 확성기를 들고 아시아계 정체성에 대한 자부심을 밝히며 서로를 지켜줄 것을 호소했습니다."
+      },
+      "keywords": [
+        "Sandra Oh",
+        "Pittsburgh",
+        "Stop Asian Hate",
+        "rally",
+        "吴珊卓",
+        "산드라 오"
+      ],
+      "interestLinks": [
+        {
+          "type": "work",
+          "label": {
+            "en": "NPR coverage of Pittsburgh rally speech",
+            "zh": "NPR 匹兹堡集会演讲报道",
+            "ko": "NPR 피츠버그 집회 연설 보도"
+          },
+          "detail": {
+            "en": "Report and transcript excerpts from the March 20, 2021 rally",
+            "zh": "2021 年 3 月 20 日集会报道与演讲摘录",
+            "ko": "2021년 3월 20일 집회 기사 및 연설 발췌"
+          },
+          "url": "https://www.npr.org/2021/03/21/979772765/i-am-proud-to-be-asian-sandra-oh-gives-impassioned-speech-at-stop-asian-hate-ral"
+        }
+      ],
+      "records": [
+        {
+          "date": "2021-03-20",
+          "type": "statement",
+          "title": {
+            "en": "Pittsburgh Stop Asian Hate rally speech",
+            "zh": "在匹兹堡“停止仇恨亚裔”集会发表公开演讲",
+            "ko": "피츠버그 ‘스톱 아시안 헤이트’ 집회 공개 연설"
+          },
+          "fact": {
+            "en": "Speaking to demonstrators in Pittsburgh after the Atlanta-area shootings, Oh urged attendees to reach out to Asian American neighbors and led the crowd in chanting “I am proud to be Asian. I belong here.”",
+            "zh": "在亚特兰大枪击案后的匹兹堡集会上，吴珊卓呼吁民众关心身边的亚裔邻居，并带领现场人群齐声呼喊“我为身为亚裔感到自豪，我属于这里”。",
+            "ko": "애틀랜타 총격 사건 이후 열린 피츠버그 집회에서 산드라 오는 아시아계 이웃에게 손을 내밀어 달라고 요청하며 군중과 함께 “나는 아시아인임이 자랑스럽다, 나는 이곳에 속한다”고 외쳤습니다."
+          },
+          "sourceName": "NPR",
+          "sourceUrl": "https://www.npr.org/2021/03/21/979772765/i-am-proud-to-be-asian-sandra-oh-gives-impassioned-speech-at-stop-asian-hate-ral",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.npr.org/2021/03/21/979772765/i-am-proud-to-be-asian-sandra-oh-gives-impassioned-speech-at-stop-asian-hate-ral"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "copy_message",
+          "label": {
+            "en": "Copy a note of support",
+            "zh": "复制支持文案",
+            "ko": "응원 메시지 복사"
+          },
+          "template": {
+            "en": "I appreciate Sandra Oh speaking out at the Pittsburgh Stop Asian Hate rally. Read the NPR record here: https://www.npr.org/2021/03/21/979772765/i-am-proud-to-be-asian-sandra-oh-gives-impassioned-speech-at-stop-asian-hate-ral",
+            "zh": "感谢吴珊卓在匹兹堡“停止仇恨亚裔”集会上的公开声援。原始报道记录：https://www.npr.org/2021/03/21/979772765/i-am-proud-to-be-asian-sandra-oh-gives-impassioned-speech-at-stop-asian-hate-ral",
+            "ko": "피츠버그 ‘스톱 아시안 헤이트’ 집회에서 목소리를 낸 산드라 오의 연설을 기억합니다. NPR 보도 원문: https://www.npr.org/2021/03/21/979772765/i-am-proud-to-be-asian-sandra-oh-gives-impassioned-speech-at-stop-asian-hate-ral"
+          }
+        },
+        {
+          "kind": "external",
+          "label": {
+            "en": "Read the original",
+            "zh": "查阅原文",
+            "ko": "원문 보기"
+          },
+          "url": "https://www.npr.org/2021/03/21/979772765/i-am-proud-to-be-asian-sandra-oh-gives-impassioned-speech-at-stop-asian-hate-ral"
+        }
+      ]
+    },
+    {
+      "id": "bts",
+      "category": "person",
+      "stance": "support",
+      "featured": true,
+      "media": {
+        "src": "./media/bts.jpg",
+        "kind": "portrait",
+        "alt": {
+          "en": "BTS at the White House",
+          "zh": "防弹少年团 (BTS) 在白宫",
+          "ko": "백악관을 방문한 방탄소년단(BTS)"
+        },
+        "credit": "The White House",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BTS_at_the_White_House_2022.jpg"
+      },
+      "names": {
+        "en": "BTS",
+        "zh": "防弹少年团 (BTS)",
+        "ko": "방탄소년단 (BTS)"
+      },
+      "roles": {
+        "en": "South Korean music group · White House guests",
+        "zh": "韩国音乐团体 · 白宫受邀嘉宾",
+        "ko": "대한민국 음악 그룹 · 백악관 초청 인사"
+      },
+      "summary": {
+        "en": "BTS appeared at a May 2022 White House press briefing during AANHPI Heritage Month to speak out against anti-Asian hate crimes and call for mutual respect and inclusion.",
+        "zh": "防弹少年团于 2022 年 5 月亚太裔传统月期间出席白宫新闻简报会，公开反对针对亚裔的仇恨犯罪并呼吁相互尊重与包容。",
+        "ko": "방탄소년단은 2022년 5월 AANHPI 문화유산의 달을 맞아 백악관 브리핑에 참석해 반아시아 증오범죄 근절과 상호 존중·포용을 촉구했습니다."
+      },
+      "keywords": [
+        "BTS",
+        "White House",
+        "AANHPI",
+        "anti-Asian hate",
+        "防弹少年团",
+        "방탄소년단"
+      ],
+      "interestLinks": [
+        {
+          "type": "work",
+          "label": {
+            "en": "White House press briefing transcript",
+            "zh": "白宫新闻简报会文字实录",
+            "ko": "백악관 언론 브리핑 전문"
+          },
+          "detail": {
+            "en": "Archived remarks by all seven members on May 31, 2022",
+            "zh": "2022 年 5 月 31 日七位成员发言完整存档",
+            "ko": "2022년 5월 31일 멤버 7인의 발언 아카이브"
+          },
+          "url": "https://www.presidency.ucsb.edu/documents/press-briefing-press-secretary-karine-jean-pierre-members-bts-and-national-economic-council"
+        }
+      ],
+      "records": [
+        {
+          "date": "2022-05-31",
+          "type": "statement",
+          "title": {
+            "en": "White House press briefing remarks on anti-Asian hate crimes",
+            "zh": "在白宫新闻简报会就反亚裔仇恨犯罪发表讲话",
+            "ko": "백악관 브리핑에서 반아시아 증오범죄 대응 발언"
+          },
+          "fact": {
+            "en": "Addressing reporters from the White House briefing room podium, the seven members of BTS said they were devastated by the surge in anti-Asian hate crimes and urged people to embrace difference and equality.",
+            "zh": "在白宫新闻简报室讲台上，防弹少年团七位成员表示对反亚裔仇恨犯罪激增深感痛心，并呼吁公众接纳差异、坚持平等。",
+            "ko": "백악관 브리핑룸 연단에 선 방탄소년단 멤버 7인은 최근 반아시아 증오범죄 급증에 참담함을 느낀다며 다름을 인정하고 평등을 향해 나아가자고 말했습니다."
+          },
+          "sourceName": "The American Presidency Project (White House Transcript)",
+          "sourceUrl": "https://www.presidency.ucsb.edu/documents/press-briefing-press-secretary-karine-jean-pierre-members-bts-and-national-economic-council",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.presidency.ucsb.edu/documents/press-briefing-press-secretary-karine-jean-pierre-members-bts-and-national-economic-council"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "copy_message",
+          "label": {
+            "en": "Copy a note of support",
+            "zh": "复制支持文案",
+            "ko": "응원 메시지 복사"
+          },
+          "template": {
+            "en": "Remembering BTS’s May 31, 2022 White House remarks against anti-Asian hate crimes and for inclusion. Transcript: https://www.presidency.ucsb.edu/documents/press-briefing-press-secretary-karine-jean-pierre-members-bts-and-national-economic-council",
+            "zh": "重温防弹少年团（BTS）2022 年 5 月 31 日在白宫反对反亚裔仇恨犯罪、倡导包容的公开讲话。实录：https://www.presidency.ucsb.edu/documents/press-briefing-press-secretary-karine-jean-pierre-members-bts-and-national-economic-council",
+            "ko": "2022년 5월 31일 반아시아 증오범죄 근절과 포용을 촉구한 방탄소년단(BTS)의 백악관 발언을 기억합니다. 전문: https://www.presidency.ucsb.edu/documents/press-briefing-press-secretary-karine-jean-pierre-members-bts-and-national-economic-council"
+          }
+        },
+        {
+          "kind": "external",
+          "label": {
+            "en": "Read the original",
+            "zh": "查阅原文",
+            "ko": "원문 보기"
+          },
+          "url": "https://www.presidency.ucsb.edu/documents/press-briefing-press-secretary-karine-jean-pierre-members-bts-and-national-economic-council"
+        }
+      ]
+    },
+    {
+      "id": "jimmy-wong",
+      "category": "person",
+      "stance": "support",
+      "featured": false,
+      "media": {
+        "src": "./media/jimmy-wong.jpg",
+        "kind": "portrait",
+        "alt": {
+          "en": "Jimmy Wong",
+          "zh": "黄谷悦 (Jimmy Wong)",
+          "ko": "지미 웡 (Jimmy Wong)"
+        },
+        "credit": "Gage Skidmore",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jimmy_Wong_by_Gage_Skidmore.jpg"
+      },
+      "names": {
+        "en": "Jimmy Wong",
+        "zh": "黄谷悦 (Jimmy Wong)",
+        "ko": "지미 웡 (Jimmy Wong)"
+      },
+      "roles": {
+        "en": "Musician, actor & content creator",
+        "zh": "音乐人 · 演员 · 内容创作者",
+        "ko": "음악가 · 배우 · 콘텐츠 크리에이터"
+      },
+      "summary": {
+        "en": "In March 2011, musician Jimmy Wong answered a viral anti-Asian UCLA video with an acoustic love song (“Ching Chong! Asians in the Library Song”), turning racist mockery into widely covered counter-speech.",
+        "zh": "2011 年 3 月，音乐人黄谷悦以一首吉他情歌《Ching Chong! Asians in the Library Song》幽默回应引发公愤的加州大学洛杉矶分校（UCLA）反亚裔视频，以创意反制歧视并获主流媒体广泛报道。",
+        "ko": "2011년 3월 음악가 지미 웡은 UCLA 반아시아 혐오 영상에 어쿠스틱 러브송(‘Ching Chong! Asians in the Library Song’)으로 응수해 인종차별적 조롱을 창의적 대항 발언으로 전환했습니다."
+      },
+      "keywords": [
+        "Jimmy Wong",
+        "UCLA",
+        "counter-speech",
+        "music",
+        "黄谷悦",
+        "지미 웡"
+      ],
+      "interestLinks": [
+        {
+          "type": "work",
+          "label": {
+            "en": "NPR coverage of the viral response song",
+            "zh": "NPR 关于回应歌曲走红的报道",
+            "ko": "NPR 화제의 응수곡 보도"
+          },
+          "detail": {
+            "en": "March 17, 2011 report on Wong’s musical counter-speech",
+            "zh": "2011 年 3 月 17 日对黄谷悦音乐反歧视回应的报道",
+            "ko": "2011년 3월 17일 지미 웡의 음악적 대응 보도"
+          },
+          "url": "https://www.npr.org/sections/thetwo-way/2011/03/17/134625197/musicians-sweet-response-to-racist-ucla-rant-goes-viral"
+        }
+      ],
+      "records": [
+        {
+          "date": "2011-03-15",
+          "type": "statement",
+          "title": {
+            "en": "“Ching Chong! Asians in the Library Song” creative counter-speech",
+            "zh": "发布《Ching Chong! Asians in the Library Song》音乐回应反制歧视",
+            "ko": "‘Ching Chong! Asians in the Library Song’ 창의적 반차별 음악 대응"
+          },
+          "fact": {
+            "en": "Following a viral video mocking Asian students at UCLA’s library, Jimmy Wong posted a humorous acoustic response song that NPR reported drew millions of views as a peaceful counter-speech response.",
+            "zh": "针对一段嘲讽加州大学洛杉矶分校（UCLA）图书馆亚裔学生的病毒视频，黄谷悦创作并发布幽默温和的吉他回应歌曲；NPR 报道该视频迅速获得数百万播放，成为和平反制歧视的代表案例。",
+            "ko": "UCLA 도서관의 아시아계 학생들을 조롱한 영상이 확산되자 지미 웡은 유머러스한 어쿠스틱 응수곡을 공개했고, NPR은 이 영상이 수백만 조회수를 기록하며 평화로운 대항 발언으로 주목받았다고 보도했습니다."
+          },
+          "sourceName": "NPR",
+          "sourceUrl": "https://www.npr.org/sections/thetwo-way/2011/03/17/134625197/musicians-sweet-response-to-racist-ucla-rant-goes-viral",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.npr.org/sections/thetwo-way/2011/03/17/134625197/musicians-sweet-response-to-racist-ucla-rant-goes-viral"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "copy_message",
+          "label": {
+            "en": "Copy a note of support",
+            "zh": "复制支持文案",
+            "ko": "응원 메시지 복사"
+          },
+          "template": {
+            "en": "I appreciate Jimmy Wong’s 2011 creative counter-speech response to anti-Asian mockery at UCLA. Read NPR’s coverage: https://www.npr.org/sections/thetwo-way/2011/03/17/134625197/musicians-sweet-response-to-racist-ucla-rant-goes-viral",
+            "zh": "点赞黄谷悦（Jimmy Wong）在 2011 年用音乐温和而有力地回应 UCLA 反亚裔歧视事件。NPR 报道：https://www.npr.org/sections/thetwo-way/2011/03/17/134625197/musicians-sweet-response-to-racist-ucla-rant-goes-viral",
+            "ko": "2011년 UCLA 반아시아 조롱에 음악으로 재치 있게 맞선 지미 웡의 대응을 기억합니다. NPR 보도: https://www.npr.org/sections/thetwo-way/2011/03/17/134625197/musicians-sweet-response-to-racist-ucla-rant-goes-viral"
+          }
+        },
+        {
+          "kind": "external",
+          "label": {
+            "en": "Read the original",
+            "zh": "查阅原文",
+            "ko": "원문 보기"
+          },
+          "url": "https://www.npr.org/sections/thetwo-way/2011/03/17/134625197/musicians-sweet-response-to-racist-ucla-rant-goes-viral"
         }
       ]
     },
@@ -678,164 +1020,79 @@
       ]
     },
     {
-      "id": "chinese-exclusion-act",
-      "category": "politician",
-      "stance": "watch",
+      "id": "smithsonian-apac",
+      "category": "brand",
+      "stance": "support",
       "featured": false,
       "names": {
-        "en": "Chinese Exclusion Act",
-        "zh": "美国《排华法案》",
-        "ko": "중국인 배척법"
+        "en": "Smithsonian Asian Pacific American Center",
+        "zh": "史密森尼美国亚太裔中心",
+        "ko": "스미스소니언 아시아·태평양계 미국인 센터"
       },
       "roles": {
-        "en": "1882 · U.S. immigration law",
-        "zh": "1882 年 · 美国移民立法",
-        "ko": "1882년 미국 이민법"
+        "en": "National museum center · Public education",
+        "zh": "国家级博物馆中心 · 公共教育",
+        "ko": "국립 박물관 센터 · 공공 교육"
       },
       "summary": {
-        "en": "The 1882 law suspended the entry of Chinese laborers for ten years. Congress repealed the exclusion laws in 1943.",
-        "zh": "1882 年的法律规定暂停华工入境十年。美国国会于 1943 年废除排华法律。",
-        "ko": "1882년 법은 중국인 노동자의 입국을 10년간 중단했습니다. 미국 의회는 1943년 배척법을 폐지했습니다."
+        "en": "The Smithsonian center published its Standing Together hub to share art, classroom guides, and community resources addressing anti-Asian xenophobia.",
+        "zh": "史密森尼美国亚太裔中心推出“Standing Together”专题页面，汇集艺术项目、课堂指南与社区资源以应对反亚裔排外情绪。",
+        "ko": "스미스소니언 센터는 반아시아 외국인 혐오에 대응하기 위해 예술·교실 안내서·지역사회 자료를 모은 ‘Standing Together’ 허브를 공개했습니다."
       },
       "keywords": [
-        "Chinese laborers",
-        "1882",
-        "华工",
-        "이민"
-      ],
-      "interestLinks": [
-        {
-          "type": "bill",
-          "label": {
-            "en": "U.S. National Archives",
-            "zh": "美国国家档案馆",
-            "ko": "미국 국립문서기록관리청"
-          },
-          "detail": {
-            "en": "Document scan and transcript",
-            "zh": "原件影像与誊录文本",
-            "ko": "원문 이미지와 전사본"
-          },
-          "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act"
-        }
-      ],
-      "records": [
-        {
-          "date": "1882-05-06",
-          "type": "legislation",
-          "title": {
-            "en": "Ten-year restriction on Chinese laborers",
-            "zh": "限制华工入境十年",
-            "ko": "중국인 노동자 입국 10년 제한"
-          },
-          "fact": {
-            "en": "Section 1 suspended the entry of Chinese laborers starting 90 days after passage. Section 3 listed exceptions.",
-            "zh": "第一条规定，法案通过 90 天后暂停华工入境。第三条列出例外情形。",
-            "ko": "제1조는 법 통과 90일 뒤부터 중국인 노동자의 입국을 중단하도록 했습니다. 제3조에는 예외가 명시됐습니다."
-          },
-          "sourceName": "U.S. National Archives",
-          "sourceUrl": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
-          "archiveUrl": "https://web.archive.org/web/*/https://www.archives.gov/milestone-documents/chinese-exclusion-act"
-        }
-      ],
-      "actions": [
-        {
-          "kind": "copy_message",
-          "label": {
-            "en": "Copy a request for more information",
-            "zh": "复制查询模板",
-            "ko": "자료 요청문 복사"
-          },
-          "template": {
-            "en": "I’m reviewing “Ten-year restriction on Chinese laborers”. Could you share any follow-up documents or corrections? https://www.archives.gov/milestone-documents/chinese-exclusion-act",
-            "zh": "我正在核对《限制华工入境十年》。请问是否有后续文件或更正记录？https://www.archives.gov/milestone-documents/chinese-exclusion-act",
-            "ko": "‘중국인 노동자 입국 10년 제한’ 관련 기록을 확인하고 있습니다. 후속 자료나 정정 사항이 있으면 보내 주시겠어요? https://www.archives.gov/milestone-documents/chinese-exclusion-act"
-          }
-        },
-        {
-          "kind": "external",
-          "label": {
-            "en": "Read the original",
-            "zh": "查阅原文",
-            "ko": "원문 보기"
-          },
-          "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act"
-        }
-      ]
-    },
-    {
-      "id": "executive-order-9066",
-      "category": "politician",
-      "stance": "watch",
-      "featured": false,
-      "names": {
-        "en": "Executive Order 9066",
-        "zh": "美国第 9066 号行政令",
-        "ko": "미국 행정명령 제9066호"
-      },
-      "roles": {
-        "en": "1942 · U.S. presidential order",
-        "zh": "1942 年 · 美国总统行政令",
-        "ko": "1942년 미국 대통령 행정명령"
-      },
-      "summary": {
-        "en": "President Roosevelt authorized exclusion from designated military areas. The government used the order to forcibly remove Japanese Americans from the West Coast.",
-        "zh": "罗斯福总统授权军方禁止人员进入指定军事区域。美国政府据此强制迁离西海岸的日裔美国人。",
-        "ko": "루스벨트 대통령은 군 지정 구역에서 사람들을 배제할 권한을 부여했습니다. 정부는 이 명령으로 서부 해안의 일본계 미국인을 강제 이주시켰습니다."
-      },
-      "keywords": [
-        "FDR",
-        "Japanese American",
-        "日裔",
-        "강제 이주"
+        "Smithsonian",
+        "APAC",
+        "Standing Together",
+        "史密森尼",
+        "스미스소니언"
       ],
       "interestLinks": [
         {
           "type": "work",
           "label": {
-            "en": "U.S. National Archives",
-            "zh": "美国国家档案馆",
-            "ko": "미국 국립문서기록관리청"
+            "en": "Standing Together resource hub",
+            "zh": "Standing Together 资源专题页",
+            "ko": "Standing Together 자료 허브"
           },
           "detail": {
-            "en": "Document scan and transcript",
-            "zh": "原件影像与誊录文本",
-            "ko": "원문 이미지와 전사본"
+            "en": "Art, educator toolkits, and community reflection resources",
+            "zh": "艺术内容、教师工具包与社区讨论资料",
+            "ko": "예술 자료, 교사용 툴킷, 지역사회 성찰 자료"
           },
-          "url": "https://www.archives.gov/milestone-documents/executive-order-9066"
+          "url": "https://apa.si.edu/stand/"
         }
       ],
       "records": [
         {
-          "date": "1942-02-19",
+          "date": "2020-05-01",
           "type": "statement",
           "title": {
-            "en": "Roosevelt signs Executive Order 9066",
-            "zh": "罗斯福签署第 9066 号行政令",
-            "ko": "루스벨트 행정명령 제9066호 서명"
+            "en": "Standing Together art and community resources",
+            "zh": "发布 Standing Together 艺术与社区资源专题",
+            "ko": "Standing Together 예술·지역사회 자료 공개"
           },
           "fact": {
-            "en": "The order authorized the secretary of war and designated commanders to set military areas and exclude people from them. Its text named no ethnic group.",
-            "zh": "行政令授权陆军部长和指定指挥官划定军事区域，禁止人员进入。原文未指明特定族群。",
-            "ko": "명령은 전쟁부 장관과 지정 지휘관에게 군사 구역을 정하고 사람들의 출입을 제한할 권한을 줬습니다. 특정 민족을 명시하지는 않았습니다."
+            "en": "The Smithsonian Asian Pacific American Center published Standing Together as a public collection of educational guides and cultural resources addressing anti-Asian xenophobia.",
+            "zh": "史密森尼美国亚太裔中心推出 Standing Together 公开专题，汇集面向公众和教育者的反排外教育指南与文化资源。",
+            "ko": "스미스소니언 아시아·태평양계 미국인 센터는 반아시아 외국인 혐오에 대응하는 교육 안내서와 문화 자료를 모은 Standing Together 페이지를 공개했습니다."
           },
-          "sourceName": "U.S. National Archives",
-          "sourceUrl": "https://www.archives.gov/milestone-documents/executive-order-9066",
-          "archiveUrl": "https://web.archive.org/web/*/https://www.archives.gov/milestone-documents/executive-order-9066"
+          "sourceName": "Smithsonian Asian Pacific American Center",
+          "sourceUrl": "https://apa.si.edu/stand/",
+          "archiveUrl": "https://web.archive.org/web/*/https://apa.si.edu/stand/"
         }
       ],
       "actions": [
         {
           "kind": "copy_message",
           "label": {
-            "en": "Copy a request for more information",
-            "zh": "复制查询模板",
-            "ko": "자료 요청문 복사"
+            "en": "Copy a note of support",
+            "zh": "复制支持文案",
+            "ko": "응원 메시지 복사"
           },
           "template": {
-            "en": "I’m reviewing “Roosevelt signs Executive Order 9066”. Could you share any follow-up documents or corrections? https://www.archives.gov/milestone-documents/executive-order-9066",
-            "zh": "我正在核对《罗斯福签署第 9066 号行政令》。请问是否有后续文件或更正记录？https://www.archives.gov/milestone-documents/executive-order-9066",
-            "ko": "‘루스벨트 행정명령 제9066호 서명’ 관련 기록을 확인하고 있습니다. 후속 자료나 정정 사항이 있으면 보내 주시겠어요? https://www.archives.gov/milestone-documents/executive-order-9066"
+            "en": "I appreciate the Smithsonian Asian Pacific American Center’s Standing Together educational resources. https://apa.si.edu/stand/",
+            "zh": "感谢史密森尼美国亚太裔中心整理的 Standing Together 公共教育资源。https://apa.si.edu/stand/",
+            "ko": "스미스소니언 아시아·태평양계 미국인 센터의 Standing Together 교육 자료를 공유해 주셔서 감사합니다. https://apa.si.edu/stand/"
           }
         },
         {
@@ -845,7 +1102,196 @@
             "zh": "查阅原文",
             "ko": "원문 보기"
           },
-          "url": "https://www.archives.gov/milestone-documents/executive-order-9066"
+          "url": "https://apa.si.edu/stand/"
+        }
+      ]
+    },
+    {
+      "id": "advancing-justice-aajc",
+      "category": "brand",
+      "stance": "support",
+      "featured": false,
+      "names": {
+        "en": "Asian Americans Advancing Justice – AAJC",
+        "zh": "亚裔美国人促进正义协会 (AAJC)",
+        "ko": "아시아계 미국인 정의진흥협회 (AAJC)"
+      },
+      "roles": {
+        "en": "National civil rights organization",
+        "zh": "全美民权组织",
+        "ko": "전국 시민권 단체"
+      },
+      "summary": {
+        "en": "AAJC partnered with Right To Be to offer free bystander intervention trainings in multiple Asian languages to help community members respond safely to harassment.",
+        "zh": "AAJC 与 Right To Be 合作，以多种亚洲语言提供免费旁观者干预培训，帮助社区成员安全应对骚扰事件。",
+        "ko": "AAJC는 Right To Be와 협력해 지역사회 구성원이 괴롭힘에 안전하게 대응할 수 있도록 여러 아시아 언어로 무료 방관자 개입 교육을 제공했습니다."
+      },
+      "keywords": [
+        "AAJC",
+        "Right To Be",
+        "bystander intervention",
+        "旁观者干预",
+        "방관자 개입"
+      ],
+      "interestLinks": [
+        {
+          "type": "org",
+          "label": {
+            "en": "In-language training announcement",
+            "zh": "多语言培训公告",
+            "ko": "다국어 교육 발표문"
+          },
+          "detail": {
+            "en": "Press release detailing Cantonese, Mandarin, Korean, and Vietnamese sessions",
+            "zh": "公布粤语、普通话、韩语及越南语培训场次的新闻稿",
+            "ko": "광둥어·중국어·한국어·베트남어 교육 일정을 안내한 보도자료"
+          },
+          "url": "https://www.advancingjustice-aajc.org/press-release/advancing-justice-aajc-and-right-be-offer-bystander-intervention-training-asian"
+        }
+      ],
+      "records": [
+        {
+          "date": "2022-05-12",
+          "type": "statement",
+          "title": {
+            "en": "In-language bystander intervention training announced",
+            "zh": "宣布开设多语言旁观者干预培训",
+            "ko": "다국어 방관자 개입 교육 개설 발표"
+          },
+          "fact": {
+            "en": "Advancing Justice – AAJC and Right To Be announced free interactive bystander intervention trainings conducted in Asian languages including Cantonese, Mandarin, Korean, and Vietnamese.",
+            "zh": "亚裔美国人促进正义协会（AAJC）与 Right To Be 宣布合作推出免费互动式旁观者干预培训，提供粤语、普通话、韩语和越南语场次。",
+            "ko": "AAJC와 Right To Be는 광둥어, 중국어, 한국어, 베트남어 등 아시아 언어로 진행되는 무료 참여형 방관자 개입 교육을 공동 발표했습니다."
+          },
+          "sourceName": "Asian Americans Advancing Justice – AAJC",
+          "sourceUrl": "https://www.advancingjustice-aajc.org/press-release/advancing-justice-aajc-and-right-be-offer-bystander-intervention-training-asian",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.advancingjustice-aajc.org/press-release/advancing-justice-aajc-and-right-be-offer-bystander-intervention-training-asian"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "copy_message",
+          "label": {
+            "en": "Copy a note of support",
+            "zh": "复制支持文案",
+            "ko": "응원 메시지 복사"
+          },
+          "template": {
+            "en": "Thank you to Asian Americans Advancing Justice – AAJC for offering in-language bystander intervention trainings for community safety. https://www.advancingjustice-aajc.org/press-release/advancing-justice-aajc-and-right-be-offer-bystander-intervention-training-asian",
+            "zh": "感谢亚裔美国人促进正义协会（AAJC）推出多语言旁观者干预培训，助力社区安全。https://www.advancingjustice-aajc.org/press-release/advancing-justice-aajc-and-right-be-offer-bystander-intervention-training-asian",
+            "ko": "지역사회 안전을 위해 다국어 방관자 개입 교육을 제공해 주신 AAJC에 감사드립니다. https://www.advancingjustice-aajc.org/press-release/advancing-justice-aajc-and-right-be-offer-bystander-intervention-training-asian"
+          }
+        },
+        {
+          "kind": "external",
+          "label": {
+            "en": "Read the original",
+            "zh": "查阅原文",
+            "ko": "원문 보기"
+          },
+          "url": "https://www.advancingjustice-aajc.org/press-release/advancing-justice-aajc-and-right-be-offer-bystander-intervention-training-asian"
+        }
+      ]
+    },
+    {
+      "id": "densho",
+      "category": "brand",
+      "stance": "context",
+      "featured": false,
+      "names": {
+        "en": "Densho",
+        "zh": "Densho 历史档案机构",
+        "ko": "덴쇼 (Densho)"
+      },
+      "roles": {
+        "en": "Nonprofit digital archive & education organization",
+        "zh": "非营利数字档案与历史教育机构",
+        "ko": "비영리 디지털 아카이브 · 역사 교육 단체"
+      },
+      "summary": {
+        "en": "Densho preserves oral histories and primary records of World War II Japanese American incarceration and launched the Densho Education Framework for classrooms.",
+        "zh": "Densho 长期保存二战时期日裔美国人强制拘禁的口述史与原始档案，并推出面向课堂教学的 Densho 教育框架。",
+        "ko": "덴쇼는 제2차 세계대전 시기 일본계 미국인 강제 수용의 구술사와 1차 사료를 보존하며, 교실 수업을 위한 덴쇼 교육 프레임워크를 공개했습니다."
+      },
+      "keywords": [
+        "Densho",
+        "Japanese American",
+        "incarceration",
+        "education",
+        "口述史",
+        "강제 수용"
+      ],
+      "interestLinks": [
+        {
+          "type": "work",
+          "label": {
+            "en": "Densho Education Framework launch",
+            "zh": "Densho 教育框架发布活动",
+            "ko": "덴쇼 교육 프레임워크 공개 행사"
+          },
+          "detail": {
+            "en": "Launch event overview and curriculum scope",
+            "zh": "发布活动说明与课程框架范围",
+            "ko": "공개 행사 안내 및 교육과정 범위"
+          },
+          "url": "https://densho.org/events/densho-education-framework/"
+        },
+        {
+          "type": "work",
+          "label": {
+            "en": "2026 Education Recap",
+            "zh": "2026 年教育项目回顾",
+            "ko": "2026년 교육 사업 정리"
+          },
+          "detail": {
+            "en": "Year-end summary of Densho education programming",
+            "zh": "Densho 教育项目的年度总结",
+            "ko": "덴쇼 교육 프로그램의 연말 요약"
+          },
+          "url": "https://densho.org/catalyst/2026-education-recap/"
+        }
+      ],
+      "records": [
+        {
+          "date": "2026-09-08",
+          "type": "statement",
+          "title": {
+            "en": "Densho Education Framework launch event",
+            "zh": "举办 Densho 教育框架发布活动",
+            "ko": "덴쇼 교육 프레임워크 공개 행사 개최"
+          },
+          "fact": {
+            "en": "Densho hosted a launch event introducing the Densho Education Framework to support educators teaching Japanese American incarceration history with primary sources.",
+            "zh": "Densho 举办发布活动，正式推出面向教育工作者的 Densho 教育框架，协助课堂结合原始史料讲授日裔美国人拘禁史。",
+            "ko": "덴쇼는 교사들이 1차 사료를 활용해 일본계 미국인 강제 수용사를 가르칠 수 있도록 지원하는 덴쇼 교육 프레임워크 공개 행사를 열었습니다."
+          },
+          "sourceName": "Densho",
+          "sourceUrl": "https://densho.org/events/densho-education-framework/",
+          "archiveUrl": "https://web.archive.org/web/*/https://densho.org/events/densho-education-framework/"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "copy_message",
+          "label": {
+            "en": "Copy a note of support",
+            "zh": "复制支持文案",
+            "ko": "응원 메시지 복사"
+          },
+          "template": {
+            "en": "I value Densho’s work preserving Japanese American oral histories and primary-source education materials. https://densho.org/events/densho-education-framework/",
+            "zh": "感谢 Densho 持续保存日裔美国人口述历史与原始史料教育资源。https://densho.org/events/densho-education-framework/",
+            "ko": "일본계 미국인 구술사와 1차 사료 교육 자료를 보존하는 덴쇼의 활동을 응원합니다. https://densho.org/events/densho-education-framework/"
+          }
+        },
+        {
+          "kind": "external",
+          "label": {
+            "en": "Read the original",
+            "zh": "查阅原文",
+            "ko": "원문 보기"
+          },
+          "url": "https://densho.org/events/densho-education-framework/"
         }
       ]
     },
