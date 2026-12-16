@@ -1,0 +1,16 @@
+{
+  "name": "for-asian-memory",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-data.mjs",
+    "test": "npm run validate && node --test tests/*.test.mjs",
+    "dev": "wrangler pages dev ./public --ip 127.0.0.1",
+    "deploy": "npm test && wrangler pages deploy ./public --project-name for-asian-memory",
+    "test:browser": "node scripts/browser-check.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1",
+    "wrangler": "^4.168.0"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+.DS_Store
+research/
+*.sqlite*
+
+node_modules
+wrangler.prod.jsonc

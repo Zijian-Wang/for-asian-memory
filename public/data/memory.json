@@ -1,0 +1,940 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-16",
+  "project": "For Asian Memory",
+  "license": "CC-BY-4.0",
+  "entities": [
+    {
+      "id": "daniel-dae-kim",
+      "category": "person",
+      "stance": "support",
+      "featured": true,
+      "names": {
+        "en": "Daniel Dae Kim",
+        "zh": "金大贤 (Daniel Dae Kim)",
+        "ko": "대니얼 대 킴 (Daniel Dae Kim)"
+      },
+      "roles": {
+        "en": "Actor, Producer & AAPI Advocate",
+        "zh": "演员 · 制片人 · 亚裔权益倡导者",
+        "ko": "배우 · 프로듀서 · AAPI 권익 옹호자"
+      },
+      "summary": {
+        "en": "Kim testified before a U.S. House subcommittee on discrimination and violence against Asian Americans.",
+        "zh": "金大贤在美国众议院小组委员会作证，讨论亚裔美国人遭受的歧视和暴力。",
+        "ko": "대니얼 대 킴은 미국 하원 소위원회에서 아시아계 미국인이 겪는 차별과 폭력에 대해 증언했습니다."
+      },
+      "keywords": [
+        "Congress",
+        "testimony",
+        "TAAF",
+        "国会作证",
+        "청문회"
+      ],
+      "interestLinks": [
+        {
+          "type": "org",
+          "label": {
+            "en": "TAAF founding advisory council",
+            "zh": "美国亚裔基金会创始顾问委员会",
+            "ko": "미국 아시아계 재단 창립 자문위원회"
+          },
+          "detail": {
+            "en": "Members listed in the launch announcement",
+            "zh": "成立公告列出的首批顾问",
+            "ko": "재단 출범 발표문에 실린 명단"
+          },
+          "url": "https://taaf.org/news/taaf-launches"
+        },
+        {
+          "type": "work",
+          "label": {
+            "en": "House hearing",
+            "zh": "众议院听证会",
+            "ko": "하원 청문회"
+          },
+          "detail": {
+            "en": "Witness list and written statements",
+            "zh": "证人名单及书面证词",
+            "ko": "증인 명단과 서면 증언"
+          },
+          "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=111343"
+        }
+      ],
+      "records": [
+        {
+          "date": "2021-03-18",
+          "type": "testimony",
+          "title": {
+            "en": "Testified before U.S. House Judiciary Subcommittee",
+            "zh": "在美国国会众议院司法小组委员会公开作证",
+            "ko": "미국 하원 사법 소위원회 공개 증언"
+          },
+          "fact": {
+            "en": "In written testimony, Kim questioned why a House resolution condemning anti-Asian sentiment had drawn so little support from Republican members.",
+            "zh": "他在书面证词中问道，众议院谴责反亚裔情绪的决议为何只得到少数共和党议员的支持。",
+            "ko": "그는 서면 증언에서 반아시아 정서를 규탄하는 하원 결의안을 지지한 공화당 의원이 왜 그렇게 적었는지 물었습니다."
+          },
+          "sourceName": "U.S. House Judiciary Committee",
+          "sourceUrl": "https://docs.house.gov/meetings/JU/JU10/20210318/111343/HHRG-117-JU10-Wstate-DaeKimD-20210318-U26.pdf",
+          "archiveUrl": "https://web.archive.org/web/*/https://docs.house.gov/meetings/JU/JU10/20210318/111343/HHRG-117-JU10-Wstate-DaeKimD-20210318-U26.pdf"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "copy_message",
+          "label": {
+            "en": "Copy a note of support",
+            "zh": "复制支持文案",
+            "ko": "응원 메시지 복사"
+          },
+          "template": {
+            "en": "I support this work by Daniel Dae Kim. Please share the original record, “Testified before U.S. House Judiciary Subcommittee”. https://docs.house.gov/meetings/JU/JU10/20210318/111343/HHRG-117-JU10-Wstate-DaeKimD-20210318-U26.pdf",
+            "zh": "我支持金大贤 (Daniel Dae Kim)的这项行动。欢迎转发原始记录《在美国国会众议院司法小组委员会公开作证》。https://docs.house.gov/meetings/JU/JU10/20210318/111343/HHRG-117-JU10-Wstate-DaeKimD-20210318-U26.pdf",
+            "ko": "대니얼 대 킴 (Daniel Dae Kim)의 활동을 응원합니다. 원문 ‘미국 하원 사법 소위원회 공개 증언’도 함께 공유해 주세요. https://docs.house.gov/meetings/JU/JU10/20210318/111343/HHRG-117-JU10-Wstate-DaeKimD-20210318-U26.pdf"
+          }
+        },
+        {
+          "kind": "external",
+          "label": {
+            "en": "Read the original",
+            "zh": "查阅原文",
+            "ko": "원문 보기"
+          },
+          "url": "https://docs.house.gov/meetings/JU/JU10/20210318/111343/HHRG-117-JU10-Wstate-DaeKimD-20210318-U26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "meng-hirono-s937",
+      "category": "politician",
+      "stance": "support",
+      "featured": true,
+      "names": {
+        "en": "Rep. Grace Meng & Sen. Mazie Hirono",
+        "zh": "孟昭文 & 广野庆子（美国国会议员）",
+        "ko": "그레이스 멩 하원의원 & 메이지 히로노 상원의원"
+      },
+      "roles": {
+        "en": "U.S. House (D-NY) & U.S. Senate (D-HI)",
+        "zh": "美国众议员（纽约）· 美国参议员（夏威夷）",
+        "ko": "미국 하원의원(NY) · 미국 상원의원(HI)"
+      },
+      "summary": {
+        "en": "Hirono and Meng introduced hate crimes legislation in their respective chambers. The Senate bill, S.937, became Public Law 117-13.",
+        "zh": "广野庆子和孟昭文分别在参众两院提出仇恨犯罪法案。参议院版本 S.937 成为第 117-13 号公法。",
+        "ko": "히로노와 멩은 상원과 하원에서 각각 증오범죄 법안을 발의했습니다. 상원안 S.937이 공법 117-13호로 제정됐습니다."
+      },
+      "keywords": [
+        "S.937",
+        "COVID-19 Hate Crimes Act",
+        "bill",
+        "proposal",
+        "Grace Meng",
+        "Mazie Hirono",
+        "CAPAC",
+        "法案",
+        "법안"
+      ],
+      "interestLinks": [
+        {
+          "type": "bill",
+          "label": {
+            "en": "S.937 — COVID-19 Hate Crimes Act (Public Law 117-13)",
+            "zh": "S.937 —《COVID-19 仇恨犯罪法案》（公法第 117-13 号）",
+            "ko": "S.937 — COVID-19 증오범죄법 (연방법 117-13)"
+          },
+          "detail": {
+            "en": "Enacted text and legislative history",
+            "zh": "成文法与立法沿革",
+            "ko": "법률 원문과 입법 연혁"
+          },
+          "url": "https://www.govinfo.gov/app/details/PLAW-117publ13"
+        },
+        {
+          "type": "bill",
+          "label": {
+            "en": "The two sponsors",
+            "zh": "两院提案人",
+            "ko": "양원 발의자"
+          },
+          "detail": {
+            "en": "Hirono’s account of the two bills",
+            "zh": "广野庆子办公室对提案经过的说明",
+            "ko": "히로노 의원실이 설명한 발의 경위"
+          },
+          "url": "https://www.hirono.senate.gov/news/press-releases/hirono-statement-marking-two-year-anniversary-of-passage-of-covid-19-hate-crimes-act"
+        }
+      ],
+      "records": [
+        {
+          "date": "2021-05-20",
+          "type": "legislation",
+          "title": {
+            "en": "COVID-19 Hate Crimes Act (S.937) signed into law",
+            "zh": "《COVID-19 仇恨犯罪法案》（S.937）正式签署生效",
+            "ko": "COVID-19 증오범죄법(S.937) 대통령 서명·발효"
+          },
+          "fact": {
+            "en": "President Biden signed S.937. The law directs the Justice Department to designate someone to expedite review of hate crimes.",
+            "zh": "拜登总统签署 S.937。该法要求司法部指定专人加快审查仇恨犯罪案件。",
+            "ko": "바이든 대통령이 S.937에 서명했습니다. 이 법은 법무부가 증오범죄 검토를 앞당길 담당자를 지정하도록 했습니다."
+          },
+          "sourceName": "U.S. Government Publishing Office",
+          "sourceUrl": "https://www.govinfo.gov/app/details/PLAW-117publ13",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.govinfo.gov/app/details/PLAW-117publ13"
+        },
+        {
+          "date": "2021-05-18",
+          "type": "vote",
+          "title": {
+            "en": "House passage",
+            "zh": "众议院通过",
+            "ko": "하원 가결"
+          },
+          "fact": {
+            "en": "House roll call 145 recorded 364 votes in favor and 62 against S.937.",
+            "zh": "众议院第 145 号记名表决以 364 票赞成、62 票反对通过 S.937。",
+            "ko": "하원 제145호 표결에서 S.937이 찬성 364표, 반대 62표로 통과됐습니다."
+          },
+          "sourceName": "Clerk of the U.S. House",
+          "sourceUrl": "https://clerk.house.gov/Votes/2021145",
+          "archiveUrl": "https://web.archive.org/web/*/https://clerk.house.gov/Votes/2021145"
+        },
+        {
+          "date": "2021-04-22",
+          "type": "vote",
+          "title": {
+            "en": "Senate passage",
+            "zh": "参议院通过",
+            "ko": "상원 가결"
+          },
+          "fact": {
+            "en": "The Senate passed the amended bill by 94 votes to 1.",
+            "zh": "参议院以 94 票赞成、1 票反对通过修订案。",
+            "ko": "상원은 수정안을 찬성 94표, 반대 1표로 가결했습니다."
+          },
+          "sourceName": "U.S. Senate",
+          "sourceUrl": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00165.htm",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00165.htm"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "copy_message",
+          "label": {
+            "en": "Copy thank-you / constituent note",
+            "zh": "复制致议员感谢与跟进邮件模板",
+            "ko": "의원실 감사·후속 요청 이메일 복사"
+          },
+          "template": {
+            "en": "Dear Representative/Senator, thank you for supporting the COVID-19 Hate Crimes Act (Public Law 117-13). As a constituent, I urge continued federal funding for multilingual hate-crime reporting and community safety grants.",
+            "zh": "尊敬的议员：感谢您对《COVID-19 仇恨犯罪法案》（S.937）的支持。作为选民，我希望国会继续保障多语言仇恨犯罪举报热线与社区安全拨款的长期落实。",
+            "ko": "의원님께, COVID-19 증오범죄법(S.937) 지지에 감사드립니다. 유권자로서 다국어 신고 핫라인과 지역사회 안전 기금의 지속적인 예산 지원을 요청드립니다."
+          }
+        },
+        {
+          "kind": "external",
+          "label": {
+            "en": "Read the original",
+            "zh": "查阅原文",
+            "ko": "원문 보기"
+          },
+          "url": "https://www.govinfo.gov/app/details/PLAW-117publ13"
+        }
+      ]
+    },
+    {
+      "id": "taaf",
+      "category": "brand",
+      "stance": "support",
+      "featured": false,
+      "names": {
+        "en": "The Asian American Foundation (TAAF)",
+        "zh": "美国亚裔基金会 (TAAF)",
+        "ko": "아시아계 미국인 재단 (TAAF)"
+      },
+      "roles": {
+        "en": "Philanthropic foundation",
+        "zh": "公益基金会",
+        "ko": "공익 재단"
+      },
+      "summary": {
+        "en": "TAAF announced a five-year, $125 million commitment from its board to support Asian American and Pacific Islander communities.",
+        "zh": "基金会宣布，董事会成员承诺在五年内投入 1.25 亿美元，支持亚裔美国人和太平洋岛民社区。",
+        "ko": "재단은 이사진이 아시아계 미국인과 태평양 도서민 공동체를 위해 5년간 1억 2,500만 달러를 지원하기로 했다고 발표했습니다."
+      },
+      "keywords": [
+        "TAAF",
+        "基金会",
+        "AAPI Giving Challenge",
+        "기부"
+      ],
+      "interestLinks": [
+        {
+          "type": "org",
+          "label": {
+            "en": "TAAF founding advisory council",
+            "zh": "美国亚裔基金会创始顾问委员会",
+            "ko": "미국 아시아계 재단 창립 자문위원회"
+          },
+          "detail": {
+            "en": "Members listed in the launch announcement",
+            "zh": "成立公告列出的首批顾问",
+            "ko": "재단 출범 발표문에 실린 명단"
+          },
+          "url": "https://taaf.org/news/taaf-launches"
+        }
+      ],
+      "records": [
+        {
+          "date": "2021-05-03",
+          "type": "funding",
+          "title": {
+            "en": "Founding pledge",
+            "zh": "创始捐助承诺",
+            "ko": "출범 당시 기부 약정"
+          },
+          "fact": {
+            "en": "TAAF announced its launch and identified its board members as the source of the initial $125 million commitment.",
+            "zh": "基金会发布成立公告，说明首笔 1.25 亿美元的捐助承诺来自董事会成员。",
+            "ko": "재단은 출범 소식과 함께 이사진이 첫 기부금 1억 2,500만 달러를 약정했다고 밝혔습니다."
+          },
+          "sourceName": "TAAF",
+          "sourceUrl": "https://taaf.org/news/taaf-launches",
+          "archiveUrl": "https://web.archive.org/web/*/https://taaf.org/news/taaf-launches"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "copy_message",
+          "label": {
+            "en": "Copy a note of support",
+            "zh": "复制支持文案",
+            "ko": "응원 메시지 복사"
+          },
+          "template": {
+            "en": "I support this work by The Asian American Foundation (TAAF). Please share the original record, “Founding pledge”. https://taaf.org/news/taaf-launches",
+            "zh": "我支持美国亚裔基金会 (TAAF)的这项行动。欢迎转发原始记录《创始捐助承诺》。https://taaf.org/news/taaf-launches",
+            "ko": "아시아계 미국인 재단 (TAAF)의 활동을 응원합니다. 원문 ‘출범 당시 기부 약정’도 함께 공유해 주세요. https://taaf.org/news/taaf-launches"
+          }
+        },
+        {
+          "kind": "external",
+          "label": {
+            "en": "Read the original",
+            "zh": "查阅原文",
+            "ko": "원문 보기"
+          },
+          "url": "https://taaf.org/news/taaf-launches"
+        }
+      ]
+    },
+    {
+      "id": "chinese-for-affirmative-action",
+      "category": "brand",
+      "stance": "support",
+      "featured": false,
+      "names": {
+        "en": "Chinese for Affirmative Action",
+        "zh": "华人权益促进会",
+        "ko": "중국계 미국인 권익 단체 CAA"
+      },
+      "roles": {
+        "en": "San Francisco civil rights organization",
+        "zh": "旧金山民权组织",
+        "ko": "샌프란시스코 시민권 단체"
+      },
+      "summary": {
+        "en": "The San Francisco group helped start a reporting center for people facing anti-Asian harassment or discrimination.",
+        "zh": "这家旧金山机构参与创办通报中心，收集亚裔遭受骚扰或歧视的经历。",
+        "ko": "샌프란시스코의 이 단체는 아시아계에 대한 괴롭힘과 차별을 접수하는 센터를 공동 설립했습니다."
+      },
+      "keywords": [
+        "CAA",
+        "Stop AAPI Hate",
+        "San Francisco",
+        "旧金山",
+        "샌프란시스코"
+      ],
+      "interestLinks": [
+        {
+          "type": "org",
+          "label": {
+            "en": "Stop AAPI Hate",
+            "zh": "制止仇恨亚太裔联盟",
+            "ko": "아시아·태평양계 혐오 중단 연대"
+          },
+          "detail": {
+            "en": "CAA’s account of the partnership",
+            "zh": "华促会介绍合作经过",
+            "ko": "CAA가 설명한 협력 과정"
+          },
+          "url": "https://caasf.org/stop-aapi-hate/"
+        }
+      ],
+      "records": [
+        {
+          "date": "2020-03-20",
+          "type": "statement",
+          "title": {
+            "en": "Partners announce a reporting center",
+            "zh": "合作机构公布通报中心成立消息",
+            "ko": "협력 기관이 신고 센터 개설 발표"
+          },
+          "fact": {
+            "en": "CAA and its partners announced that the center would track incidents including discrimination, harassment and bullying of children.",
+            "zh": "华促会和合作方宣布，中心将记录歧视、骚扰以及儿童遭受霸凌等事件。",
+            "ko": "CAA와 협력 단체들은 센터가 차별과 괴롭힘, 아동 따돌림 등을 기록한다고 발표했습니다."
+          },
+          "sourceName": "Chinese for Affirmative Action",
+          "sourceUrl": "https://caasf.org/press-release/asian-american-pacific-islander-aapi-civil-rights-organizations-establish-stop-aapi-hate-reporting-center/",
+          "archiveUrl": "https://web.archive.org/web/*/https://caasf.org/press-release/asian-american-pacific-islander-aapi-civil-rights-organizations-establish-stop-aapi-hate-reporting-center/"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "copy_message",
+          "label": {
+            "en": "Copy a note of support",
+            "zh": "复制支持文案",
+            "ko": "응원 메시지 복사"
+          },
+          "template": {
+            "en": "I support this work by Chinese for Affirmative Action. Please share the original record, “Partners announce a reporting center”. https://caasf.org/press-release/asian-american-pacific-islander-aapi-civil-rights-organizations-establish-stop-aapi-hate-reporting-center/",
+            "zh": "我支持华人权益促进会的这项行动。欢迎转发原始记录《合作机构公布通报中心成立消息》。https://caasf.org/press-release/asian-american-pacific-islander-aapi-civil-rights-organizations-establish-stop-aapi-hate-reporting-center/",
+            "ko": "중국계 미국인 권익 단체 CAA의 활동을 응원합니다. 원문 ‘협력 기관이 신고 센터 개설 발표’도 함께 공유해 주세요. https://caasf.org/press-release/asian-american-pacific-islander-aapi-civil-rights-organizations-establish-stop-aapi-hate-reporting-center/"
+          }
+        },
+        {
+          "kind": "external",
+          "label": {
+            "en": "Read the original",
+            "zh": "查阅原文",
+            "ko": "원문 보기"
+          },
+          "url": "https://caasf.org/press-release/asian-american-pacific-islander-aapi-civil-rights-organizations-establish-stop-aapi-hate-reporting-center/"
+        }
+      ]
+    },
+    {
+      "id": "stop-aapi-hate",
+      "category": "brand",
+      "stance": "support",
+      "featured": false,
+      "names": {
+        "en": "Stop AAPI Hate",
+        "zh": "制止仇恨亚太裔联盟",
+        "ko": "아시아·태평양계 혐오 중단 연대"
+      },
+      "roles": {
+        "en": "National coalition · Survey research",
+        "zh": "全美联盟 · 社区调查",
+        "ko": "전국 연대 단체 · 설문 조사"
+      },
+      "summary": {
+        "en": "The coalition surveyed adults about their experiences of hate in 2025. The results describe self-reported experiences, including noncriminal acts.",
+        "zh": "联盟调查了成年受访者在 2025 年遭遇仇恨行为的情况。自述经历包括未构成犯罪的行为。",
+        "ko": "연대 단체는 성인들에게 2025년에 겪은 혐오 행위를 물었습니다. 응답에는 범죄에 해당하지 않는 경험도 포함됩니다."
+      },
+      "keywords": [
+        "AAPI",
+        "AA/PI",
+        "survey",
+        "调查",
+        "설문"
+      ],
+      "interestLinks": [
+        {
+          "type": "work",
+          "label": {
+            "en": "Executive summary",
+            "zh": "报告摘要",
+            "ko": "보고서 요약"
+          },
+          "detail": {
+            "en": "Survey methods and findings",
+            "zh": "调查方法与结果",
+            "ko": "설문 방법과 결과"
+          },
+          "url": "https://stopaapihate.org/wp-content/uploads/2026/04/26-StopAAPIHate-StateofHate2025-ClosingDoorsWideningHarm-ExecutiveSummary.pdf"
+        }
+      ],
+      "records": [
+        {
+          "date": "2026-05-01",
+          "type": "statement",
+          "title": {
+            "en": "2025 survey findings",
+            "zh": "2025 年调查结果",
+            "ko": "2025년 조사 결과"
+          },
+          "fact": {
+            "en": "Stop AAPI Hate reported that about half of the Asian American and Pacific Islander adults surveyed experienced a hate act in 2025.",
+            "zh": "据联盟发布的报告，约一半受访的亚裔美国人和太平洋岛民成年人表示在 2025 年经历过仇恨行为。",
+            "ko": "연대 단체는 설문에 응한 아시아계 미국인과 태평양 도서민 성인 중 약 절반이 2025년에 혐오 행위를 겪었다고 발표했습니다."
+          },
+          "sourceName": "Stop AAPI Hate",
+          "sourceUrl": "https://stopaapihate.org/2026/05/01/new-report-half-of-aapis-experienced-a-hate-act-in-2025/",
+          "archiveUrl": "https://web.archive.org/web/*/https://stopaapihate.org/2026/05/01/new-report-half-of-aapis-experienced-a-hate-act-in-2025/"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "copy_message",
+          "label": {
+            "en": "Copy a note of support",
+            "zh": "复制支持文案",
+            "ko": "응원 메시지 복사"
+          },
+          "template": {
+            "en": "Thank you for documenting anti-Asian hate. Please keep sharing survey methods alongside the results.",
+            "zh": "感谢你们记录反亚裔仇恨行为。希望你们继续在发布结果的同时公开调查方法。",
+            "ko": "반아시아 혐오를 기록해 주셔서 감사합니다. 앞으로도 조사 결과와 함께 연구 방법을 공개해 주세요."
+          }
+        },
+        {
+          "kind": "external",
+          "label": {
+            "en": "Read the original",
+            "zh": "查阅原文",
+            "ko": "원문 보기"
+          },
+          "url": "https://stopaapihate.org/2026/05/01/new-report-half-of-aapis-experienced-a-hate-act-in-2025/"
+        }
+      ]
+    },
+    {
+      "id": "lisa-ling",
+      "category": "person",
+      "stance": "support",
+      "featured": false,
+      "names": {
+        "en": "Lisa Ling",
+        "zh": "Lisa Ling（记者）",
+        "ko": "리사 링"
+      },
+      "roles": {
+        "en": "Journalist and television host",
+        "zh": "记者、电视主持人",
+        "ko": "기자 겸 방송 진행자"
+      },
+      "summary": {
+        "en": "TAAF named journalist Lisa Ling to its first advisory council, which brought together people from media, the arts and public policy.",
+        "zh": "美国亚裔基金会公布首届顾问名单，记者 Lisa Ling 与媒体、艺术和公共政策领域的成员一同入列。",
+        "ko": "미국 아시아계 재단은 언론과 예술, 공공 정책 분야 인사로 꾸린 첫 자문위원회에 기자 리사 링을 위촉했습니다."
+      },
+      "keywords": [
+        "CNN",
+        "TAAF",
+        "记者",
+        "기자"
+      ],
+      "interestLinks": [
+        {
+          "type": "org",
+          "label": {
+            "en": "TAAF founding advisory council",
+            "zh": "美国亚裔基金会创始顾问委员会",
+            "ko": "미국 아시아계 재단 창립 자문위원회"
+          },
+          "detail": {
+            "en": "Members listed in the launch announcement",
+            "zh": "成立公告列出的首批顾问",
+            "ko": "재단 출범 발표문에 실린 명단"
+          },
+          "url": "https://taaf.org/news/taaf-launches"
+        }
+      ],
+      "records": [
+        {
+          "date": "2021-05-03",
+          "type": "statement",
+          "title": {
+            "en": "Founding advisory role",
+            "zh": "出任创始顾问",
+            "ko": "창립 자문위원 참여"
+          },
+          "fact": {
+            "en": "TAAF listed Ling among the founding advisers it asked to represent the foundation and support its work.",
+            "zh": "基金会将 Ling 列为创始顾问之一，说明顾问将代表基金会并支持其工作。",
+            "ko": "재단은 링을 창립 자문위원으로 소개하고 위원들이 재단을 대표하며 활동을 지원한다고 설명했습니다."
+          },
+          "sourceName": "TAAF",
+          "sourceUrl": "https://taaf.org/news/taaf-launches",
+          "archiveUrl": "https://web.archive.org/web/*/https://taaf.org/news/taaf-launches"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "copy_message",
+          "label": {
+            "en": "Copy a note of support",
+            "zh": "复制支持文案",
+            "ko": "응원 메시지 복사"
+          },
+          "template": {
+            "en": "I support this work by Lisa Ling. Please share the original record, “Founding advisory role”. https://taaf.org/news/taaf-launches",
+            "zh": "我支持凌志慧 (Lisa Ling)的这项行动。欢迎转发原始记录《出任创始顾问》。https://taaf.org/news/taaf-launches",
+            "ko": "리사 링의 활동을 응원합니다. 원문 ‘창립 자문위원 참여’도 함께 공유해 주세요. https://taaf.org/news/taaf-launches"
+          }
+        },
+        {
+          "kind": "external",
+          "label": {
+            "en": "Read the original",
+            "zh": "查阅原文",
+            "ko": "원문 보기"
+          },
+          "url": "https://taaf.org/news/taaf-launches"
+        }
+      ]
+    },
+    {
+      "id": "hr3525-museum",
+      "category": "politician",
+      "stance": "support",
+      "featured": false,
+      "names": {
+        "en": "H.R. 3525 · Museum study",
+        "zh": "H.R. 3525 · 博物馆筹建研究",
+        "ko": "H.R. 3525 · 박물관 설립 연구"
+      },
+      "roles": {
+        "en": "Public Law 117-140",
+        "zh": "美国第 117-140 号公法",
+        "ko": "미국 공법 117-140호"
+      },
+      "summary": {
+        "en": "Congress established a commission to study a possible national museum of Asian Pacific American history and culture.",
+        "zh": "美国国会设立委员会，研究设立国家级亚太裔美国人历史文化博物馆的可行性。",
+        "ko": "미국 의회는 아시아·태평양계 미국인 역사문화 국립박물관의 설립 가능성을 검토할 위원회를 만들었습니다."
+      },
+      "keywords": [
+        "museum",
+        "H.R. 3525",
+        "history",
+        "亚太裔",
+        "박물관"
+      ],
+      "interestLinks": [
+        {
+          "type": "bill",
+          "label": {
+            "en": "Public Law 117-140",
+            "zh": "第 117-140 号公法",
+            "ko": "공법 117-140호"
+          },
+          "detail": {
+            "en": "Full text (PDF)",
+            "zh": "法律全文 (PDF)",
+            "ko": "법률 전문 (PDF)"
+          },
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-117publ140/pdf/PLAW-117publ140.pdf"
+        }
+      ],
+      "records": [
+        {
+          "date": "2022-06-13",
+          "type": "legislation",
+          "title": {
+            "en": "Museum study commission established",
+            "zh": "博物馆研究委员会成立",
+            "ko": "박물관 연구위원회 설립"
+          },
+          "fact": {
+            "en": "H.R. 3525 became law. It authorized a commission to study the proposal, leaving the decision on creating the museum for later.",
+            "zh": "H.R. 3525 签署成法，授权委员会开展研究。是否设馆仍需另行决定。",
+            "ko": "H.R. 3525가 법률로 제정돼 위원회가 설립안을 검토하게 됐습니다. 박물관 설립 결정은 별도 절차로 남았습니다."
+          },
+          "sourceName": "U.S. Government Publishing Office",
+          "sourceUrl": "https://www.govinfo.gov/app/details/PLAW-117publ140",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.govinfo.gov/app/details/PLAW-117publ140"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "external",
+          "label": {
+            "en": "Read the original",
+            "zh": "查阅原文",
+            "ko": "원문 보기"
+          },
+          "url": "https://www.govinfo.gov/app/details/PLAW-117publ140"
+        },
+        {
+          "kind": "copy_message",
+          "label": {
+            "en": "Copy a note of support",
+            "zh": "复制支持文案",
+            "ko": "응원 메시지 복사"
+          },
+          "template": {
+            "en": "Please share the commission’s findings on a national museum of Asian Pacific American history and culture. I support preserving these histories.",
+            "zh": "我支持保存亚太裔美国人的历史。请分享国家级历史文化博物馆研究委员会的研究成果。",
+            "ko": "아시아·태평양계 미국인의 역사 보존을 지지합니다. 국립박물관 설립 연구위원회의 결과를 공유해 주세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "chinese-exclusion-act",
+      "category": "politician",
+      "stance": "watch",
+      "featured": false,
+      "names": {
+        "en": "Chinese Exclusion Act",
+        "zh": "美国《排华法案》",
+        "ko": "중국인 배척법"
+      },
+      "roles": {
+        "en": "1882 · U.S. immigration law",
+        "zh": "1882 年 · 美国移民立法",
+        "ko": "1882년 미국 이민법"
+      },
+      "summary": {
+        "en": "The 1882 law suspended the entry of Chinese laborers for ten years. Congress repealed the exclusion laws in 1943.",
+        "zh": "1882 年的法律规定暂停华工入境十年。美国国会于 1943 年废除排华法律。",
+        "ko": "1882년 법은 중국인 노동자의 입국을 10년간 중단했습니다. 미국 의회는 1943년 배척법을 폐지했습니다."
+      },
+      "keywords": [
+        "Chinese laborers",
+        "1882",
+        "华工",
+        "이민"
+      ],
+      "interestLinks": [
+        {
+          "type": "bill",
+          "label": {
+            "en": "U.S. National Archives",
+            "zh": "美国国家档案馆",
+            "ko": "미국 국립문서기록관리청"
+          },
+          "detail": {
+            "en": "Document scan and transcript",
+            "zh": "原件影像与誊录文本",
+            "ko": "원문 이미지와 전사본"
+          },
+          "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act"
+        }
+      ],
+      "records": [
+        {
+          "date": "1882-05-06",
+          "type": "legislation",
+          "title": {
+            "en": "Ten-year restriction on Chinese laborers",
+            "zh": "限制华工入境十年",
+            "ko": "중국인 노동자 입국 10년 제한"
+          },
+          "fact": {
+            "en": "Section 1 suspended the entry of Chinese laborers starting 90 days after passage. Section 3 listed exceptions.",
+            "zh": "第一条规定，法案通过 90 天后暂停华工入境。第三条列出例外情形。",
+            "ko": "제1조는 법 통과 90일 뒤부터 중국인 노동자의 입국을 중단하도록 했습니다. 제3조에는 예외가 명시됐습니다."
+          },
+          "sourceName": "U.S. National Archives",
+          "sourceUrl": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.archives.gov/milestone-documents/chinese-exclusion-act"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "copy_message",
+          "label": {
+            "en": "Copy a request for more information",
+            "zh": "复制查询模板",
+            "ko": "자료 요청문 복사"
+          },
+          "template": {
+            "en": "I’m reviewing “Ten-year restriction on Chinese laborers”. Could you share any follow-up documents or corrections? https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+            "zh": "我正在核对《限制华工入境十年》。请问是否有后续文件或更正记录？https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+            "ko": "‘중국인 노동자 입국 10년 제한’ 관련 기록을 확인하고 있습니다. 후속 자료나 정정 사항이 있으면 보내 주시겠어요? https://www.archives.gov/milestone-documents/chinese-exclusion-act"
+          }
+        },
+        {
+          "kind": "external",
+          "label": {
+            "en": "Read the original",
+            "zh": "查阅原文",
+            "ko": "원문 보기"
+          },
+          "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act"
+        }
+      ]
+    },
+    {
+      "id": "executive-order-9066",
+      "category": "politician",
+      "stance": "watch",
+      "featured": false,
+      "names": {
+        "en": "Executive Order 9066",
+        "zh": "美国第 9066 号行政令",
+        "ko": "미국 행정명령 제9066호"
+      },
+      "roles": {
+        "en": "1942 · U.S. presidential order",
+        "zh": "1942 年 · 美国总统行政令",
+        "ko": "1942년 미국 대통령 행정명령"
+      },
+      "summary": {
+        "en": "President Roosevelt authorized exclusion from designated military areas. The government used the order to forcibly remove Japanese Americans from the West Coast.",
+        "zh": "罗斯福总统授权军方禁止人员进入指定军事区域。美国政府据此强制迁离西海岸的日裔美国人。",
+        "ko": "루스벨트 대통령은 군 지정 구역에서 사람들을 배제할 권한을 부여했습니다. 정부는 이 명령으로 서부 해안의 일본계 미국인을 강제 이주시켰습니다."
+      },
+      "keywords": [
+        "FDR",
+        "Japanese American",
+        "日裔",
+        "강제 이주"
+      ],
+      "interestLinks": [
+        {
+          "type": "work",
+          "label": {
+            "en": "U.S. National Archives",
+            "zh": "美国国家档案馆",
+            "ko": "미국 국립문서기록관리청"
+          },
+          "detail": {
+            "en": "Document scan and transcript",
+            "zh": "原件影像与誊录文本",
+            "ko": "원문 이미지와 전사본"
+          },
+          "url": "https://www.archives.gov/milestone-documents/executive-order-9066"
+        }
+      ],
+      "records": [
+        {
+          "date": "1942-02-19",
+          "type": "statement",
+          "title": {
+            "en": "Roosevelt signs Executive Order 9066",
+            "zh": "罗斯福签署第 9066 号行政令",
+            "ko": "루스벨트 행정명령 제9066호 서명"
+          },
+          "fact": {
+            "en": "The order authorized the secretary of war and designated commanders to set military areas and exclude people from them. Its text named no ethnic group.",
+            "zh": "行政令授权陆军部长和指定指挥官划定军事区域，禁止人员进入。原文未指明特定族群。",
+            "ko": "명령은 전쟁부 장관과 지정 지휘관에게 군사 구역을 정하고 사람들의 출입을 제한할 권한을 줬습니다. 특정 민족을 명시하지는 않았습니다."
+          },
+          "sourceName": "U.S. National Archives",
+          "sourceUrl": "https://www.archives.gov/milestone-documents/executive-order-9066",
+          "archiveUrl": "https://web.archive.org/web/*/https://www.archives.gov/milestone-documents/executive-order-9066"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "copy_message",
+          "label": {
+            "en": "Copy a request for more information",
+            "zh": "复制查询模板",
+            "ko": "자료 요청문 복사"
+          },
+          "template": {
+            "en": "I’m reviewing “Roosevelt signs Executive Order 9066”. Could you share any follow-up documents or corrections? https://www.archives.gov/milestone-documents/executive-order-9066",
+            "zh": "我正在核对《罗斯福签署第 9066 号行政令》。请问是否有后续文件或更正记录？https://www.archives.gov/milestone-documents/executive-order-9066",
+            "ko": "‘루스벨트 행정명령 제9066호 서명’ 관련 기록을 확인하고 있습니다. 후속 자료나 정정 사항이 있으면 보내 주시겠어요? https://www.archives.gov/milestone-documents/executive-order-9066"
+          }
+        },
+        {
+          "kind": "external",
+          "label": {
+            "en": "Read the original",
+            "zh": "查阅原文",
+            "ko": "원문 보기"
+          },
+          "url": "https://www.archives.gov/milestone-documents/executive-order-9066"
+        }
+      ]
+    },
+    {
+      "id": "hres908",
+      "category": "politician",
+      "stance": "watch",
+      "featured": false,
+      "names": {
+        "en": "H.Res. 908 · House vote",
+        "zh": "众议院第 908 号决议",
+        "ko": "미 하원 결의안 제908호"
+      },
+      "roles": {
+        "en": "116th Congress · Roll call 193",
+        "zh": "第 116 届国会 · 第 193 号表决",
+        "ko": "제116대 의회 · 제193호 표결"
+      },
+      "summary": {
+        "en": "The House voted 243 to 164 to condemn anti-Asian sentiment related to COVID-19. The clerk lists each member’s vote.",
+        "zh": "众议院以 243 票赞成、164 票反对通过决议，谴责与新冠疫情相关的反亚裔情绪。书记官公布了逐人投票记录。",
+        "ko": "미국 하원은 코로나19 관련 반아시아 정서를 규탄하는 결의안을 찬성 243표, 반대 164표로 통과시켰습니다. 의원별 표결도 공개됐습니다."
+      },
+      "keywords": [
+        "HR 908",
+        "House",
+        "vote",
+        "表决",
+        "결의안"
+      ],
+      "interestLinks": [
+        {
+          "type": "bill",
+          "label": {
+            "en": "Roll call 193",
+            "zh": "第 193 号记名表决",
+            "ko": "제193호 기명 표결"
+          },
+          "detail": {
+            "en": "Votes by party and member",
+            "zh": "各党及每位议员的投票",
+            "ko": "정당별 및 의원별 투표 기록"
+          },
+          "url": "https://clerk.house.gov/Votes/2020193?BillNum=908"
+        }
+      ],
+      "records": [
+        {
+          "date": "2020-09-17",
+          "type": "vote",
+          "title": {
+            "en": "Vote on anti-Asian sentiment resolution",
+            "zh": "谴责反亚裔情绪决议表决",
+            "ko": "반아시아 정서 규탄 결의안 표결"
+          },
+          "fact": {
+            "en": "The clerk recorded 243 yeas, 164 nays, one present and 23 not voting.",
+            "zh": "书记官记录为 243 票赞成、164 票反对、1 人投出席票、23 人未投票。",
+            "ko": "하원 서기는 찬성 243명, 반대 164명, 출석 표시 1명, 미투표 23명으로 기록했습니다."
+          },
+          "sourceName": "Clerk of the U.S. House",
+          "sourceUrl": "https://clerk.house.gov/Votes/2020193?BillNum=908",
+          "archiveUrl": "https://web.archive.org/web/*/https://clerk.house.gov/Votes/2020193?BillNum=908"
+        }
+      ],
+      "actions": [
+        {
+          "kind": "copy_message",
+          "label": {
+            "en": "Copy a request for more information",
+            "zh": "复制查询模板",
+            "ko": "자료 요청문 복사"
+          },
+          "template": {
+            "en": "I’m reviewing “Vote on anti-Asian sentiment resolution”. Could you share any follow-up documents or corrections? https://clerk.house.gov/Votes/2020193?BillNum=908",
+            "zh": "我正在核对《谴责反亚裔情绪决议表决》。请问是否有后续文件或更正记录？https://clerk.house.gov/Votes/2020193?BillNum=908",
+            "ko": "‘반아시아 정서 규탄 결의안 표결’ 관련 기록을 확인하고 있습니다. 후속 자료나 정정 사항이 있으면 보내 주시겠어요? https://clerk.house.gov/Votes/2020193?BillNum=908"
+          }
+        },
+        {
+          "kind": "external",
+          "label": {
+            "en": "Read the original",
+            "zh": "查阅原文",
+            "ko": "원문 보기"
+          },
+          "url": "https://clerk.house.gov/Votes/2020193?BillNum=908"
+        }
+      ]
+    }
+  ]
+}
