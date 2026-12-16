@@ -10,6 +10,8 @@
     "test:browser": "node scripts/browser-check.mjs"
   },
   "devDependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
     "playwright": "^1.65.1",
     "wrangler": "^4.168.0"
   }

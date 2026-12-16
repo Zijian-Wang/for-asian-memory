@@ -46,7 +46,8 @@ const httpServer = createServer(async (req,res)=>{
       res.writeHead(reply.status,Object.fromEntries(reply.headers))
       return res.end(Buffer.from(await reply.arrayBuffer()))
     }
-    const path = resolve(root,'.'+(url.pathname==='/'?'/index.html':decodeURIComponent(url.pathname)))
+    const pathname = decodeURIComponent(url.pathname)
+    const path = resolve(root, '.' + (pathname.endsWith('/') ? pathname + 'index.html' : pathname))
     if (!path.startsWith(root+sep)) return res.writeHead(404).end()
     const content = await readFile(path)
     res.writeHead(200,{'Content-Type':types[extname(path)]||'application/octet-stream'})
@@ -70,6 +71,37 @@ const out = resolve(process.env.OUTPUT_DIR || '.wrangler/screenshots')
 await mkdir(out,{recursive:true})
 const browser = await chromium.launch({channel:'chrome'})
 try {
+  const docs = await browser.newPage({baseURL, javaScriptEnabled: false})
+  await docs.route('**/*', route => new URL(route.request().url()).origin === baseURL
+    ? route.continue() : route.abort())
+  assert.equal((await docs.goto('/')).status(), 200)
+  await docs.getByRole('contentinfo').getByRole('link', {name: 'Research guide'}).click()
+  assert.equal(new URL(docs.url()).pathname, '/research/')
+  assert.equal(await docs.locator('main h1').textContent(), 'Research and corrections')
+
+  const promptResponse = await docs.goto('/contributor-prompt.txt')
+  assert.equal(promptResponse.status(), 200)
+  assert.match(promptResponse.headers()['content-type'], /^text\/plain\b/)
+  const promptText = (await promptResponse.text()).trimEnd()
+  const docsUrls = promptText.match(/^https:\/\/for-asian-memory\.pages\.dev\/\S*$/gm) ?? []
+  assert.deepEqual(docsUrls, [
+    'https://for-asian-memory.pages.dev/research/',
+    'https://for-asian-memory.pages.dev/llms.txt'
+  ])
+  for (const url of docsUrls) {
+    const {pathname} = new URL(url)
+    const response = await docs.goto(pathname)
+    assert.equal(response.status(), 200)
+    if (pathname === '/llms.txt') {
+      assert.match(response.headers()['content-type'], /^text\/plain\b/)
+      assert.match(await response.text(), /^# For Asian Memory\n/)
+    } else {
+      assert.equal(await docs.locator('main h1').textContent(), 'Research and corrections')
+    }
+  }
+  await docs.close()
+  console.log('Homepage and contributor prompt discovery passed without JavaScript')
+
   for (const width of [1440,390,320]) {
     const mobile = width < 600
     const p = await browser.newPage({baseURL, viewport:{width,height:mobile?844:960},isMobile:mobile,hasTouch:mobile,locale:'en-US'})
@@ -131,6 +163,16 @@ try {
     await p.click('[data-entity-id=daniel-dae-kim]')
     await p.click('#requestCorrectionBtn')
     await shot('submit')
+    if (!mobile) {
+      await p.evaluate(() => {
+        Object.defineProperty(navigator, 'clipboard', {
+          value: {writeText: async text => { window.copiedAgentPrompt = text }}
+        })
+      })
+      await p.click('#copyAgentPromptBtn')
+      assert.equal(await p.evaluate(() => window.copiedAgentPrompt), promptText)
+      console.log('Copied contributor prompt matches the static prompt')
+    }
     await p.fill('[name=fact]','Private local integration fixture '+width)
     await p.fill('[name=email]','private@example.org')
     await p.fill('[name=sourceUrl]','https://example.org/document')

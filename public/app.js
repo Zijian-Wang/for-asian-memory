@@ -27,7 +27,11 @@ Return your findings in this exact structure so I can verify and paste them into
 4. UNCONFIRMED / NOT SUPPORTED BY PRIMARY EVIDENCE:
    <Explicitly flag any detail, claim, donation amount, or attribution that is NOT directly confirmed by primary evidence—or write "None" if fully verified.>
 
-I will review every link and sentence before submitting for editorial verification.`;
+I will review every link and sentence before submitting for editorial verification.
+
+Use the public-source guide while researching this contribution. For review-only research batches, start with the agent discovery file.
+https://for-asian-memory.pages.dev/research/
+https://for-asian-memory.pages.dev/llms.txt`;
 
 const I18N = {
   en: {
@@ -59,6 +63,7 @@ const I18N = {
     footerMission: "Independent, ad-free, open-data public archive · CC-BY-4.0",
     footerOpenData: "Open Data (JSON)",
     footerCorrections: "Corrections",
+    footerResearchGuide: "Research guide",
     submitTag: "COMMUNITY SUBMISSION",
     submitTitle: "Record Who Spoke Up or Acted",
     submitSub: "All submissions require a primary source URL and go through factual verification before publishing.",
@@ -151,6 +156,7 @@ const I18N = {
     footerMission: "独立、无广告、开放数据公共档案 · CC-BY-4.0",
     footerOpenData: "开放数据 (JSON)",
     footerCorrections: "纠错与回应",
+    footerResearchGuide: "证据采集指南",
     submitTag: "社区共建记录",
     submitTitle: "记录谁发声了，或做了什么",
     submitSub: "所有投稿均需附带一手出处链接，经事实核验后才会公开显示。",
@@ -243,6 +249,7 @@ const I18N = {
     footerMission: "독립·무광고·오픈 데이터 공공 아카이브 · CC-BY-4.0",
     footerOpenData: "오픈 데이터 (JSON)",
     footerCorrections: "정정 요청",
+    footerResearchGuide: "자료 조사 안내",
     submitTag: "커뮤니티 제보",
     submitTitle: "누가 말하고 행동했는지 기록하기",
     submitSub: "모든 제보는 1차 출처 URL이 필요하며, 사실 확인을 거쳐 게시됩니다.",

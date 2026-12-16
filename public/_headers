@@ -1,3 +1,9 @@
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
+/research/evidence-batch-v1.schema.json
+  Content-Type: application/schema+json
+
 /media/*
   Cache-Control: public, max-age=31536000, immutable
 

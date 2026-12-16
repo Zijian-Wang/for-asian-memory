@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://for-asian-memory.pages.dev/research/evidence-batch-v1.schema.json",
+  "title": "For Asian Memory research evidence batch v1",
+  "description": "Review-only collection of public evidence. Validate date, date-time, and uri formats in addition to the structural rules. Editors verify public access, attribution, canonical links, and support for the action.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "candidates", "leads"],
+  "properties": {
+    "schema_version": { "const": "1" },
+    "candidates": {
+      "type": "array",
+      "description": "Concrete actions with directly viewable, attributable public evidence, ready for editorial review.",
+      "items": { "$ref": "#/$defs/candidate" }
+    },
+    "leads": {
+      "type": "array",
+      "description": "Unverified leads for separate review. Keep these out of the candidate queue.",
+      "items": { "$ref": "#/$defs/record" }
+    }
+  },
+  "$defs": {
+    "nonblank": { "type": "string", "pattern": "\\S" },
+    "httpsUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\\.)+[A-Za-z](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?(?:[/?#][^\\s\\\\]*)?$",
+      "description": "Canonical public HTTPS link using a public hostname. Exclude tracking and session parameters."
+    },
+    "date": { "type": "string", "format": "date" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "actor", "account", "action_type", "action_date", "source_published_at",
+        "checked_at", "source_url", "corroborating_urls", "evidence_excerpt",
+        "summary_zh", "limitations"
+      ],
+      "properties": {
+        "actor": {
+          "description": "Public name of the person or organization whose action is described.",
+          "$ref": "#/$defs/nonblank"
+        },
+        "account": {
+          "description": "Public handle or publisher of the direct source, if known and applicable.",
+          "anyOf": [{ "$ref": "#/$defs/nonblank" }, { "type": "null" }]
+        },
+        "action_type": {
+          "enum": ["public_statement", "repost", "attended", "spoke", "organized", "volunteered", "donation", "in_kind", "other"]
+        },
+        "action_date": {
+          "description": "Calendar date the action occurred, or null if unresolved.",
+          "anyOf": [{ "$ref": "#/$defs/date" }, { "type": "null" }]
+        },
+        "source_published_at": {
+          "description": "Date or timestamp the direct source was published, or null if unknown.",
+          "anyOf": [{ "$ref": "#/$defs/date" }, { "$ref": "#/$defs/timestamp" }, { "type": "null" }]
+        },
+        "checked_at": {
+          "description": "Actual time of the evidence check or attempt to verify the lead.",
+          "$ref": "#/$defs/timestamp"
+        },
+        "source_url": {
+          "description": "Direct public permalink. A lead may use null if no direct source is available.",
+          "anyOf": [{ "$ref": "#/$defs/httpsUrl" }, { "type": "null" }]
+        },
+        "corroborating_urls": {
+          "description": "Other checked sources for the same action or secondary pointers for a lead.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/httpsUrl" }
+        },
+        "evidence_excerpt": {
+          "description": "Short excerpt in the original language or a video timestamp. A lead may use null.",
+          "anyOf": [{ "$ref": "#/$defs/nonblank" }, { "type": "null" }]
+        },
+        "summary_zh": {
+          "description": "Neutral Chinese summary of the specific action and role, with appropriate qualification.",
+          "$ref": "#/$defs/nonblank"
+        },
+        "limitations": {
+          "description": "Unknowns, what was accessible while signed out, and gaps in attribution or evidence.",
+          "type": "array",
+          "items": { "$ref": "#/$defs/nonblank" }
+        }
+      }
+    },
+    "candidate": {
+      "$ref": "#/$defs/record",
+      "type": "object",
+      "properties": {
+        "source_url": { "$ref": "#/$defs/httpsUrl" },
+        "evidence_excerpt": { "$ref": "#/$defs/nonblank" }
+      }
+    }
+  }
+}
