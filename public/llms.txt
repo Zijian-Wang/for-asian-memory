@@ -1,0 +1,11 @@
+# For Asian Memory
+
+> An independent public archive of Asian American community memory, public records, and practical resources.
+
+Collect public evidence about one concrete action per record. Open the original source, verify who did what, and report the limits of what you could check. A candidate needs directly viewable, attributable evidence. Leads stay separate for further research. Return a review-only batch to the person who requested it. Keep research read-only unless they expressly authorize a separate action.
+
+## Research and corrections
+
+- [Public-source research guide](/research/): How to find, verify, and document a specific action.
+- [Evidence batch v1 JSON Schema](/research/evidence-batch-v1.schema.json): The format for candidates and leads.
+- [Request a correction](/research/#corrections): What to include and how to use the human contribution form.
