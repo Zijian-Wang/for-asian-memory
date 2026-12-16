@@ -24,3 +24,7 @@ Return your findings in this exact structure so I can verify and paste them into
    <Explicitly flag any detail, claim, donation amount, or attribution that is NOT directly confirmed by primary evidence—or write "None" if fully verified.>
 
 I will review every link and sentence before submitting for editorial verification.
+
+Use the public-source guide while researching this contribution. For review-only research batches, start with the agent discovery file.
+https://for-asian-memory.pages.dev/research/
+https://for-asian-memory.pages.dev/llms.txt
