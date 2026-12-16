@@ -75,19 +75,36 @@ try {
     const p = await browser.newPage({baseURL, viewport:{width,height:mobile?844:960},isMobile:mobile,hasTouch:mobile,locale:'en-US'})
     p.setDefaultTimeout(15000)
     await p.route(/https:\/\/fonts\.(googleapis|gstatic)\.com\//,r=>r.abort())
+    await p.route(/https:\/\/(platform\.twitter\.com|cdn\.syndication\.twimg\.com|www\.instagram\.com)\//,r=>r.abort())
     await p.route('https://challenges.cloudflare.com/**',allowTestChallenge)
     const errors = []
     p.on('pageerror',e=>errors.push(e.message))
     const shot = async name => {
       await p.evaluate(()=>document.fonts.ready)
       await p.screenshot({path:resolve(out,width+'-'+name+'.png'),animations:'disabled'})
-      const overflow = await p.evaluate(()=>Array.from(document.querySelectorAll('html,.drawer-body,.modal,.card,.topbar-actions,.search-shell')).filter(x=>x.clientWidth && x.scrollWidth>x.clientWidth+1).map(x=>x.className||x.tagName))
+      const overflow = await p.evaluate(()=>Array.from(document.querySelectorAll('html,.drawer-body,.modal,.card,.feed-card,.case-hero,.case-support-box,.topbar-actions,.search-shell')).filter(x=>x.clientWidth && x.scrollWidth>x.clientWidth+1).map(x=>x.className||x.tagName))
       assert.deepEqual(overflow,[])
     }
+    const casesJson = JSON.parse(await readFile('public/data/cases.json','utf8'))
+    const expectedResponses = (casesJson.cases.find(c=>c.id==='jacky-liang') || casesJson.cases[0]).responses.length
     await p.goto('/',{waitUntil:'domcontentloaded'})
+    await p.waitForSelector('.case-hero')
+    await p.waitForSelector('.feed-card')
+    const initialFeedCount = await p.locator('.feed-card').count()
+    assert.ok(initialFeedCount >= Math.min(6, expectedResponses) && initialFeedCount <= expectedResponses)
+    const loadMore = p.locator('[data-role=load-more]')
+    if (await loadMore.isVisible()) {
+      await loadMore.click()
+      assert.ok(await p.locator('.feed-card').count() > initialFeedCount)
+    }
+    await shot('home')
+    await p.click('[data-view=history]')
+    await p.waitForSelector('.history-chapter')
+    assert.equal(await p.locator('.history-chapter').count(), JSON.parse(await readFile('public/data/history.json','utf8')).chapters.length)
+    await shot('history')
+    await p.click('[data-view=archive]')
     await p.waitForSelector('.card')
     assert.equal(await p.locator('.card').count(), JSON.parse(await readFile('public/data/memory.json','utf8')).entities.length)
-    await shot('home')
     await p.keyboard.press('/')
     assert.equal(await p.evaluate(()=>document.activeElement.id),'searchInput')
     for (const [lang,q,id] of [['en','金大贤','daniel-dae-kim'],['zh','대니얼 대 킴','daniel-dae-kim'],['ko','Daniel Dae Kim','daniel-dae-kim']]) {
@@ -125,6 +142,7 @@ try {
     assert.equal(db.prepare('SELECT correction_for FROM intake_queue WHERE id=?').get(saved.id).correction_for,'daniel-dae-kim')
     assert.equal(db.prepare('SELECT email FROM intake_contact WHERE submission_id=?').get(saved.id).email,'private@example.org')
     await p.waitForSelector('#submitResult:not(.error)')
+    await shot('receipt')
     await p.click('#closeSubmitBtn')
     await p.click('#clearSearchBtn')
     await p.click('[data-stance=support]')
@@ -153,7 +171,7 @@ try {
       for (const lang of ['en','zh','ko']) {
         await p.click('[data-lang='+lang+']')
         for (const id of ids) {
-          await p.locator('[data-entity-id='+id+']').evaluate(el=>el.click())
+          await p.locator('.card[data-entity-id='+id+']').evaluate(el=>el.click())
           const image = await p.locator('#downloadCardBtn').evaluate(async el=>{
             el.click()
             await window.cardImage.decode()

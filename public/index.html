@@ -4,126 +4,152 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>For Asian Memory — Public Fact &amp; Action Archive</title>
-  <meta name="description" content="A calm, primary-source public archive remembering who stood up for Asian communities, tracking legislative and brand records, and lowering the friction to take action." />
+  <meta name="description" content="An independent, ad-free, open-data public archive documenting primary-source records, active case dossiers, public figures, and shared Asian American history." />
   <meta property="og:title" content="For Asian Memory — Public Fact &amp; Action Archive" />
-  <meta property="og:description" content="Remember who stood up. Know where your support goes. Search primary-source records across public figures, bills, and brands." />
+  <meta property="og:description" content="Remember who stood up. Know where your support goes. Search primary-source records across active cases, public figures, bills, brands, and history." />
   <meta property="og:type" content="website" />
+  <link rel="icon" href="./media/logo-plum-mark.jpg" />
+  <link rel="preload" href="./data/cases.json" as="fetch" crossorigin />
+  <link rel="preload" href="./media/logo-plum-mark.jpg" as="image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Noto+Serif+KR:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://platform.twitter.com" crossorigin />
+  <link rel="preconnect" href="https://syndication.twitter.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" /></noscript>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
-      <a href="#" class="brand" id="brandHome" aria-label="For Asian Memory">
-        <span class="brand-mark" aria-hidden="true"></span>
+      <a href="#cases" class="brand" id="brandHome" aria-label="For Asian Memory">
+        <img src="./media/logo-plum-mark.jpg" alt="" class="brand-emblem" width="34" height="34" />
         <span class="brand-text">
           <span class="brand-name">For Asian Memory</span>
           <span class="brand-sub" data-i18n="brandSub">Public Archive</span>
         </span>
       </a>
 
-      <nav class="topbar-actions" aria-label="Primary">
+      <nav class="topbar-nav" aria-label="Primary">
+        <button type="button" class="nav-link active" data-view="cases" aria-current="page" data-i18n="navCases">Cases</button>
+        <button type="button" class="nav-link" data-view="history" data-i18n="navHistory">History</button>
+        <button type="button" class="nav-link" data-view="archive" data-i18n="navArchive">Archive</button>
+        <button type="button" class="nav-link" id="openDonateBtn" data-i18n="navAbout">About</button>
+      </nav>
+
+      <div class="topbar-actions">
         <div class="lang-switch" role="group" aria-label="Language">
           <button type="button" class="lang-btn" data-lang="en" lang="en" aria-label="English">EN</button>
-          <button type="button" class="lang-btn" data-lang="zh" lang="zh" aria-label="简体中文">CN</button>
-          <button type="button" class="lang-btn" data-lang="ko" lang="ko" aria-label="한국어">KR</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="zh" lang="zh" aria-label="简体中文">中</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="ko" lang="ko" aria-label="한국어">한</button>
         </div>
-        <button type="button" class="btn btn-ghost btn-sm" id="openDonateBtn" data-i18n="navDonate">Support</button>
-      </nav>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container hero-inner">
-        <p class="eyebrow" data-i18n="eyebrow">INDEPENDENT PUBLIC ARCHIVE · PRIMARY SOURCES ONLY</p>
-        <h1 class="hero-title" data-i18n="heroTitle">Remember who stood up.<br />Know where your support goes.</h1>
-        <p class="hero-lead" data-i18n="heroLead">Search verified public statements, legislative votes, and brand links—built to uplift allies and keep public memory clear.</p>
+    <!-- Cases View (Default Active View) -->
+    <div id="casesView" class="cases-shell"></div>
 
-        <div class="search-shell">
-          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-            <circle cx="11" cy="11" r="7"></circle>
-            <path d="M20 20l-3.5-3.5"></path>
-          </svg>
-          <input
-            type="search"
-            id="searchInput"
-            class="search-input"
-            autocomplete="off"
-            spellcheck="false"
-            aria-label="Search archive"
-          />
-          <button type="button" class="search-clear" id="clearSearchBtn" hidden aria-label="Clear search">&times;</button>
-          <kbd class="search-kbd" aria-hidden="true">/</kbd>
-        </div>
+    <!-- History View -->
+    <div id="historyView" class="history-shell" hidden></div>
 
+    <!-- Archive View -->
+    <div id="archiveView" hidden>
+      <section class="hero">
+        <div class="container hero-inner">
+          <p class="eyebrow" data-i18n="eyebrow">INDEPENDENT PUBLIC ARCHIVE · PRIMARY SOURCES ONLY</p>
+          <h1 class="hero-title" data-i18n="heroTitle">Remember who stood up.<br />Know where your support goes.</h1>
+          <p class="hero-lead" data-i18n="heroLead">Search public statements, votes and company records in English, Chinese or Korean. Open a profile to check the source.</p>
 
-        <div class="filter-bar">
-          <div class="filter-group" role="group" aria-label="Filter by stance">
-            <button type="button" class="pill active" data-stance="all" data-i18n="filterAll">All</button>
-            <button type="button" class="pill pill-support" data-stance="support" data-i18n="filterSupport">Standing Up &amp; Allies</button>
-            <button type="button" class="pill pill-context" data-stance="context" data-i18n="filterContext">Community Context</button>
-            <button type="button" class="pill pill-watch" data-stance="watch" data-i18n="filterWatch">Accountability &amp; Bills</button>
-          </div>
-          <div class="filter-group filter-cat" role="group" aria-label="Filter by category">
-            <button type="button" class="cat-btn active" data-cat="all" data-i18n="catAll">Everything</button>
-            <button type="button" class="cat-btn" data-cat="person" data-i18n="catPerson">People</button>
-            <button type="button" class="cat-btn" data-cat="politician" data-i18n="catPolitician">Lawmakers &amp; Bills</button>
-            <button type="button" class="cat-btn" data-cat="brand" data-i18n="catBrand">Brands &amp; Orgs</button>
+          <div class="search-shell">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M20 20l-3.5-3.5"></path>
+            </svg>
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              autocomplete="off"
+              spellcheck="false"
+              aria-label="Search archive"
+            />
+            <button type="button" class="search-clear" id="clearSearchBtn" hidden aria-label="Clear search">&times;</button>
+            <kbd class="search-kbd" aria-hidden="true">/</kbd>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="archive-section">
-      <div class="container">
-        <div class="section-meta">
-          <span id="resultCount" class="mono-meta"></span>
-          <span class="mono-meta" id="archiveUpdated"></span>
-        </div>
+      <section class="archive-section">
+        <div class="container">
+          <a href="#history" class="history-banner" id="historyBanner">
+            <span class="history-banner-tag" data-i18n="historyBannerTag">HISTORY</span>
+            <span class="history-banner-text" data-i18n="historyBannerText">New to this history? Read the factual background on the Transcontinental Railroad, Chinese Exclusion Act, and Executive Order 9066 &rarr;</span>
+          </a>
 
-        <div id="entityGrid" class="entity-grid" aria-live="polite"></div>
+          <div class="index-bar">
+            <div class="index-tabs" role="group" aria-label="Filter by stance">
+              <button type="button" class="index-tab active" data-stance="all" data-i18n="filterAll">All</button>
+              <button type="button" class="index-tab tab-support" data-stance="support" data-i18n="filterSupport">Standing Up &amp; Allies</button>
+              <button type="button" class="index-tab tab-context" data-stance="context" data-i18n="filterContext">Community Context</button>
+              <button type="button" class="index-tab tab-watch" data-stance="watch" data-i18n="filterWatch">Accountability &amp; Bills</button>
+            </div>
+            <div class="index-cats" role="group" aria-label="Filter by category">
+              <button type="button" class="cat-btn active" data-cat="all" data-i18n="catAll">Everything</button>
+              <button type="button" class="cat-btn" data-cat="person" data-i18n="catPerson">People</button>
+              <button type="button" class="cat-btn" data-cat="politician" data-i18n="catPolitician">Lawmakers &amp; Bills</button>
+              <button type="button" class="cat-btn" data-cat="brand" data-i18n="catBrand">Brands &amp; Orgs</button>
+            </div>
+          </div>
 
-        <div id="emptyState" class="empty-state" hidden>
-          <p class="empty-title" data-i18n="emptyTitle">No matching records yet.</p>
-          <p class="empty-desc" data-i18n="emptyDesc">Public memory grows with community contributions. If you have a primary source, you can submit it for verification.</p>
-          <button type="button" class="btn btn-primary" id="emptySubmitBtn" data-i18n="emptySubmit">+ Submit a Record</button>
-        </div>
-      </div>
-    </section>
+          <div class="section-meta">
+            <span id="resultCount" class="mono-meta"></span>
+            <span class="mono-meta" id="archiveUpdated"></span>
+          </div>
 
-    <section class="principles-section">
-      <div class="container principles-grid">
-        <div class="principle-card">
-          <span class="mono-tag" data-i18n="standard">01 · STANDARD</span>
-          <h3 data-i18n="p1Title">Facts &amp; Primary Sources Only</h3>
-          <p data-i18n="p1Body">Every entry links directly to official votes, public statements, court filings, or archived journalism—no sensational labels, just verifiable public record.</p>
+          <div id="entityGrid" class="entity-grid" aria-live="polite"></div>
+
+          <div id="emptyState" class="empty-state" hidden>
+            <p class="empty-title" data-i18n="emptyTitle">No matching records yet.</p>
+            <p class="empty-desc" data-i18n="emptyDesc">Public memory grows with community contributions. If you have a primary source, you can submit it for verification.</p>
+            <button type="button" class="btn btn-primary" id="emptySubmitBtn" data-i18n="emptySubmit">+ Submit a Record</button>
+          </div>
         </div>
-        <div class="principle-card">
-          <span class="mono-tag" data-i18n="extension">02 · CHROME EXTENSION READY</span>
-          <h3 data-i18n="p2Title">Open Data for Future Shopping Extension</h3>
-          <p data-i18n="p2Body">This archive publishes an open, structured JSON feed so a lightweight Chrome extension can quietly surface verified brand &amp; endorsement context while you browse.</p>
-          <a href="./data/memory.json" target="_blank" rel="noopener" class="inline-link mono-meta">/data/memory.json &rarr;</a>
-        </div>
-        <div class="principle-card">
-          <span class="mono-tag" data-i18n="independent">03 · INDEPENDENT</span>
-          <h3 data-i18n="p3Title">Community-Sustained Memory</h3>
-          <p data-i18n="p3Body">An independent archive. You can help by sharing a primary source or requesting a correction.</p>
-          <button type="button" class="inline-link btn-link" id="footerDonateBtn" data-i18n="p3Action">Support the archive &rarr;</button>
-        </div>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p class="footer-note" data-i18n="footerNote">For Asian Memory — Open factual archive. Spot an error? Every profile includes a correction &amp; right-of-reply link.</p>
-      <p class="mono-meta">Open-source code · Cloudflare Pages</p>
+  <footer class="site-footer">
+    <div class="container site-footer-inner">
+      <div class="footer-brand-block">
+        <a href="#cases" class="footer-lockup" data-footer-view="cases">
+          <img src="./media/logo-plum-mark.jpg" alt="" class="footer-emblem" width="26" height="26" />
+          <span class="footer-brand-name">For Asian Memory</span>
+        </a>
+        <p class="footer-mission" data-i18n="footerMission">Independent, ad-free, open-data public archive · CC-BY-4.0</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#cases" class="footer-link" data-footer-view="cases" data-i18n="navCases">Cases</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="#history" class="footer-link" data-footer-view="history" data-i18n="navHistory">History</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="#archive" class="footer-link" data-footer-view="archive" data-i18n="navArchive">Archive</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="./data/cases.json" target="_blank" rel="noopener" class="footer-link" data-i18n="footerOpenData">Open Data (JSON)</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <button type="button" class="footer-link btn-link" id="footerCorrectionBtn" data-i18n="footerCorrections">Corrections</button>
+      </nav>
     </div>
   </footer>
-  <button type="button" class="btn btn-primary floating-submit" id="openSubmitBtn" data-i18n="navSubmit">+ Submit Record</button>
+
+  <!-- Bottom-Right Floating Contribute Button -->
+  <button type="button" class="floating-contribute" id="openSubmitBtn" aria-label="Contribute a record">
+    <span class="floating-contribute-plus" aria-hidden="true">+</span>
+    <span data-i18n="floatingContribute">Contribute</span>
+  </button>
 
   <!-- Entity Detail Drawer -->
   <div class="overlay" id="detailOverlay" hidden>
@@ -146,23 +172,52 @@
         </div>
         <button type="button" class="icon-btn" id="closeSubmitBtn" aria-label="Close">&times;</button>
       </div>
-      <p class="modal-sub" data-i18n="submitSub">All submissions require a primary source URL and go through factual verification before publishing.</p>
+      <p class="modal-sub" id="submitModalSub" data-i18n="submitSub">All submissions require a primary source URL and go through factual verification before publishing.</p>
 
-      <form id="submitForm" class="submit-form">
+      <div class="submit-type-tabs" id="submitTypeTabs" role="tablist" aria-label="Submission type">
+        <button type="button" class="submit-type-tab active" role="tab" aria-selected="true" data-submit-type="new" data-i18n="submitTypeNew">New Record</button>
+        <button type="button" class="submit-type-tab" role="tab" aria-selected="false" data-submit-type="correction" data-i18n="submitTypeCorrection">Correction</button>
+        <button type="button" class="submit-type-tab" role="tab" aria-selected="false" data-submit-type="history" data-i18n="submitTypeHistory">History Suggestion</button>
+      </div>
+
+      <!-- Prominent AI Agent Verification Prompt Box -->
+      <section class="agent-prompt-box" id="agentPromptBox" aria-labelledby="agentPromptTitle">
+        <div class="agent-prompt-head">
+          <span class="agent-prompt-eyebrow" data-i18n="agentPromptTag">AI AGENT VERIFICATION WORKFLOW</span>
+          <h3 class="agent-prompt-title" id="agentPromptTitle" data-i18n="agentPromptTitle">Research with Your AI Agent (Grok · Claude · ChatGPT · Muse)</h3>
+        </div>
+        <p class="agent-prompt-desc" data-i18n="agentPromptDesc">Paste our structured prompt into Grok, Claude, ChatGPT, or Muse to verify primary sources, dates, and independent third-party corroboration—then paste the verified result below.</p>
+        <div class="agent-prompt-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="copyAgentPromptBtn" data-i18n="copyAgentPrompt">Copy Agent Prompt</button>
+          <a class="agent-prompt-link" href="./contributor-prompt.txt" target="_blank" rel="noopener" data-i18n="viewRawPrompt">View full prompt &nearr;</a>
+        </div>
+      </section>
+
+      <form id="submitForm" class="submit-form" data-submit-type="new">
         <label class="field">
           <span data-i18n="fieldSource">Primary Source URL</span>
           <input type="url" name="sourceUrl" maxlength="2048" required placeholder="https://…" />
+          <span id="sourceDomainHint" class="source-domain-hint" hidden></span>
         </label>
         <label class="field">
-          <span data-i18n="leadFact">Who did what?</span>
-          <textarea name="fact" maxlength="2000" rows="3" required></textarea>
+          <span data-i18n="fieldCorroboration">Third-Party Verification URL (Recommended)</span>
+          <input type="url" name="corroborationUrl" maxlength="2048" placeholder="https://…" />
+          <span class="field-hint" data-i18n="corroborationHint">News report, official release, or organization confirming the identity, event, or fundraiser</span>
+        </label>
+        <label class="field">
+          <span data-i18n="leadFact">Who did what? (Paste facts or Agent output)</span>
+          <textarea name="fact" maxlength="2000" rows="4" required></textarea>
         </label>
         <label class="field">
           <span data-i18n="leadEmail">Contact email (optional, private)</span>
           <input type="email" name="email" maxlength="254" autocomplete="email" />
         </label>
 
-        <a class="portrait-credit" href="./contributor-prompt.txt" target="_blank" rel="noopener" data-i18n="contributorBrief">Research brief</a>
+        <div class="submit-meta-links">
+          <a class="portrait-credit" href="./contributor-prompt.txt" target="_blank" rel="noopener" data-i18n="contributorBrief">Research brief</a>
+          <span class="submit-meta-sep" aria-hidden="true">·</span>
+          <span class="portrait-credit" data-i18n="openSchemaNote">Open schema: CC-BY-4.0 public archive</span>
+        </div>
         <div id="challenge"></div>
         <div class="form-footer">
           <span class="mono-meta" data-i18n="submitGuard">Reviewed before publishing · Primary source required</span>
@@ -174,7 +229,7 @@
     </div>
   </div>
 
-  <!-- Donate / Support Modal -->
+  <!-- Donate / About Modal -->
   <div class="overlay" id="donateOverlay" hidden>
     <div class="modal modal-sm" role="dialog" aria-modal="true" aria-labelledby="donateTitle">
       <div class="modal-header">
