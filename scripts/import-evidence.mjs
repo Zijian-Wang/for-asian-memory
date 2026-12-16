@@ -1,14 +1,15 @@
-import { closeSync, openSync, readFileSync, readSync } from 'node:fs'
+import { closeSync, existsSync, openSync, readFileSync, readSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 import { parseArgs } from 'node:util'
 import { validateBatch } from './evidence-batch.mjs'
+import { plan, readDecisions } from './evidence-import-plan.mjs'
 
-const usage = 'Usage: node scripts/import-evidence.mjs <batch.json|-> [--db local.sqlite] [--apply]'
+const usage = 'Usage: node scripts/import-evidence.mjs <batch.json|-> [--db local.sqlite] [--reconcile decisions.json] [--apply]'
 const maxInput = 1024 * 1024
 const migrations = ['0001_submissions.sql', '0002_intake.sql', '0003_research_intake.sql']
 
-function readBatch(input) {
+function readJson(input, label) {
   let file
   let raw
   try {
@@ -23,42 +24,30 @@ function readBatch(input) {
     if (end > maxInput) throw new RangeError()
     raw = new TextDecoder('utf-8', { fatal: true }).decode(bytes.subarray(0, end))
   } catch (error) {
-    if (error instanceof RangeError) throw Error('Batch file exceeds 1 MiB')
-    throw Error('Could not read batch as UTF-8')
+    if (error instanceof RangeError) throw Error(label + ' exceeds 1 MiB')
+    throw Error('Could not read ' + label.toLowerCase() + ' as UTF-8')
   } finally {
     if (file !== undefined && input !== '-') closeSync(file)
   }
   try {
     return JSON.parse(raw)
   } catch {
-    throw Error('Batch is not valid JSON')
+    throw Error(label + ' is not valid JSON')
   }
 }
 
-function plan(db, records) {
-  const stored = db?.prepare(
-    'SELECT 1 FROM sqlite_schema WHERE type = ? AND name = ?'
-  ).get('table', 'research_intake_evidence')
-  const revisions = stored && db.prepare('SELECT revision_id FROM research_intake_evidence WHERE record_id = ?')
-  const seen = new Map()
-  return records.map(record => {
-    const { recordId, revisionId } = record
-    if (!seen.has(recordId)) {
-      seen.set(recordId, new Set(revisions ? revisions.all(recordId).map(row => row.revision_id) : []))
-    }
-    const known = seen.get(recordId)
-    const disposition = known.has(revisionId) ? 'duplicate' : known.size ? 'append' : 'insert'
-    known.add(revisionId)
-    return { ...record, disposition }
-  })
-}
+const needsReconciliation = changes => changes.some(change => change.disposition === 'reconcile')
 
-function apply(db, records) {
+function apply(db, records, decisions) {
   db.exec('PRAGMA busy_timeout = 5000')
   db.exec('BEGIN IMMEDIATE')
   try {
+    const changes = plan(db, records, decisions)
+    if (needsReconciliation(changes)) {
+      db.exec('ROLLBACK')
+      return changes
+    }
     for (const name of migrations) db.exec(readFileSync(new URL('../migrations/' + name, import.meta.url), 'utf8'))
-    const changes = plan(db, records)
     const queue = db.prepare(`
       INSERT INTO intake_queue (id, status, source_url, fact, lang, dedupe_key, submitted_at)
       VALUES (?, 'pending_review', ?, ?, 'zh', ?, ?)
@@ -101,15 +90,19 @@ function previewable(path) {
   return true
 }
 
-function processBatch(records, path, shouldApply) {
-  if (!path || records.length === 0 || (!shouldApply && !previewable(path))) return plan(null, records)
+function processBatch(records, decisions, path, shouldApply) {
+  if (!path || records.length === 0 || (!shouldApply && !previewable(path))) return plan(null, records, decisions)
+  if (shouldApply && !existsSync(path)) {
+    const changes = plan(null, records, decisions)
+    if (needsReconciliation(changes)) return changes
+  }
   let db
   try {
     if (shouldApply) process.umask(0o077)
     db = new DatabaseSync(path, { readOnly: !shouldApply })
-    if (shouldApply) return apply(db, records)
+    if (shouldApply) return apply(db, records, decisions)
     db.exec('BEGIN')
-    return plan(db, records)
+    return plan(db, records, decisions)
   } catch {
     throw Error('Could not process the local SQLite database')
   } finally {
@@ -121,7 +114,9 @@ try {
   let args
   try {
     args = parseArgs({
-      options: { db: { type: 'string' }, apply: { type: 'boolean' }, help: { type: 'boolean' } },
+      options: {
+        db: { type: 'string' }, reconcile: { type: 'string' }, apply: { type: 'boolean' }, help: { type: 'boolean' }
+      },
       allowPositionals: true
     })
   } catch {
@@ -131,15 +126,18 @@ try {
   if (values.help) {
     console.log(usage)
   } else {
-    if (positionals.length !== 1 || (values.apply && !values.db)) throw Error(usage)
-    const records = validateBatch(readBatch(positionals[0]))
-    const changes = processBatch(records, values.db && resolve(values.db), !!values.apply)
+    if (positionals.length !== 1 || (values.apply && !values.db) || values.reconcile === '-') throw Error(usage)
+    const records = validateBatch(readJson(positionals[0], 'Batch'))
+    const decisions = values.reconcile ? readDecisions(readJson(values.reconcile, 'Reconciliation file'), records) : new Map()
+    const changes = processBatch(records, decisions, values.db && resolve(values.db), !!values.apply)
+    const blocked = values.apply && needsReconciliation(changes)
     console.log(JSON.stringify({
-      mode: values.apply ? 'apply' : 'dry_run',
-      records: changes.map(({ kind, recordId, revisionId, disposition }) => ({
-        kind, record_id: recordId, revision_id: revisionId, disposition
+      mode: blocked ? 'blocked' : values.apply ? 'apply' : 'dry_run',
+      records: changes.map(({ kind, recordId, revisionId, disposition, matches, reason }) => ({
+        kind, record_id: recordId, revision_id: revisionId, disposition, matches, reason
       }))
     }, null, 2))
+    if (blocked) process.exitCode = 1
   }
 } catch (error) {
   console.error(error.message)

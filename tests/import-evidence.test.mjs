@@ -41,16 +41,24 @@ function setup(t) {
   t.after(() => rmSync(directory, { recursive: true, force: true }))
   const path = join(directory, 'queue.sqlite')
   const batchPath = join(directory, 'batch.json')
+  const decisionsPath = join(directory, 'decisions.json')
+  const argsFor = decisions => {
+    if (!decisions) return []
+    writeFileSync(decisionsPath, JSON.stringify(decisions))
+    return ['--reconcile', decisionsPath]
+  }
   const run = (input, ...args) => spawnSync(process.execPath, [cli, '-', ...args], {
     input: typeof input === 'string' ? input : JSON.stringify(input),
     encoding: 'utf8',
     timeout: 5000
   })
-  const preview = input => {
+  const preview = (input, decisions) => {
     writeFileSync(batchPath, JSON.stringify(input))
-    return spawnSync(process.execPath, [cli, batchPath, '--db', path], { encoding: 'utf8', timeout: 5000 })
+    return spawnSync(process.execPath, [cli, batchPath, '--db', path, ...argsFor(decisions)], {
+      encoding: 'utf8', timeout: 5000
+    })
   }
-  const apply = input => run(input, '--db', path, '--apply')
+  const apply = (input, decisions) => run(input, '--db', path, '--apply', ...argsFor(decisions))
   const open = () => {
     const database = new DatabaseSync(path)
     t.after(() => database.close())
@@ -121,8 +129,8 @@ test('dry-run leaves a WAL-mode file and its directory untouched', t => {
 
 test('apply records pending candidates and separate leads, then deduplicates reimport', t => {
   const { path, preview, apply, open } = setup(t)
-  const newAction = { ...candidate, summary_zh: '该团体组织了另一场论坛。' }
-  const undated = { ...candidate, action_date: null }
+  const newAction = { ...candidate, action_date: '2024-03-01', source_url: 'https://example.org/report', corroborating_urls: [] }
+  const undated = { ...candidate, actor: 'Another Example Group', action_date: null }
   const input = batch([candidate, newAction, undated, candidate])
   const original = success(preview(input)).records
   assert.deepEqual(original.map(row => row.disposition), ['insert', 'insert', 'insert', 'duplicate', 'insert'])
@@ -133,8 +141,8 @@ test('apply records pending candidates and separate leads, then deduplicates rei
   assert.deepEqual(queued.map(row => row.id), original.slice(0, 3).map(row => row.record_id).sort())
   for (const row of queued) {
     assert.equal(row.status, 'pending_review')
-    assert.ok([candidate.summary_zh, newAction.summary_zh].includes(row.fact))
-    assert.equal(row.source_url, candidate.source_url)
+    assert.equal(row.fact, candidate.summary_zh)
+    assert.ok([candidate.source_url, newAction.source_url].includes(row.source_url))
     assert.equal(row.lang, 'zh')
   }
   const provenance = database.prepare('SELECT * FROM research_intake_evidence ORDER BY kind, intake_id').all()
@@ -170,16 +178,30 @@ test('new provenance appends while the existing reviewer decision and human subm
   database.prepare("UPDATE intake_queue SET status = 'approved' WHERE id = ?").run(id)
   database.prepare("UPDATE research_intake_evidence SET status = 'approved' WHERE record_id = ?").run(id)
   const queue = database.prepare('SELECT * FROM intake_queue ORDER BY id').all()
+  const paraphrase = { ...candidate, summary_zh: '该团体是本次论坛的主办方。' }
+  const [paraphrased] = success(preview(batch([paraphrase], []))).records
+  assert.equal(paraphrased.disposition, 'reconcile')
+  assert.deepEqual(paraphrased.matches, [id])
   const revised = {
-    ...candidate,
+    ...paraphrase,
     checked_at: '2024-03-06T10:00:00Z',
     corroborating_urls: ['https://example.com/report/42', ...candidate.corroborating_urls],
     limitations: ['论坛增加了独立佐证。']
   }
   const input = batch([revised, { ...revised, corroborating_urls: [...revised.corroborating_urls].reverse() }], [])
-  const planned = success(preview(input)).records
+  const [unresolved] = success(preview(input)).records
+  assert.equal(unresolved.disposition, 'reconcile')
+  assert.deepEqual(unresolved.matches, [id])
+  const beforeReconciliation = readFileSync(path)
+  const blocked = apply(input)
+  assert.equal(blocked.status, 1)
+  assert.equal(JSON.parse(blocked.stdout).mode, 'blocked')
+  assert.deepEqual(readFileSync(path), beforeReconciliation)
+  const decisions = { [unresolved.revision_id]: id }
+  const planned = success(preview(input, decisions)).records
   assert.deepEqual(planned.map(row => [row.record_id, row.disposition]), [[id, 'append'], [id, 'duplicate']])
-  assert.deepEqual(success(apply(input)).records, planned)
+  assert.deepEqual(success(apply(input, decisions)).records, planned)
+  assert.ok(success(apply(input)).records.every(row => row.disposition === 'duplicate' && row.record_id === id))
   assert.deepEqual(database.prepare('SELECT * FROM intake_queue ORDER BY id').all(), queue)
   assert.equal(database.prepare('SELECT email FROM intake_contact WHERE submission_id = ?').get('human').email, 'review@example.org')
   const stored = database.prepare('SELECT status, payload_json FROM research_intake_evidence WHERE record_id = ?')
@@ -189,7 +211,89 @@ test('new provenance appends while the existing reviewer decision and human subm
   assert.equal(stored.length, 2)
   assert.equal(approved.payload.checked_at, candidate.checked_at)
   assert.equal(pending.payload.checked_at, revised.checked_at)
+  assert.equal(pending.payload.summary_zh, revised.summary_zh)
   assert.equal(pending.payload.corroborating_urls.length, 2)
+})
+
+test('different primary platforms require explicit attachment and preserve both sources', t => {
+  const { apply, preview, open, path } = setup(t)
+  const original = { ...candidate, source_url: 'https://x.com/example/status/42', corroborating_urls: [] }
+  const alternate = {
+    ...original,
+    source_url: 'https://www.instagram.com/p/abc42/',
+    evidence_excerpt: 'We held the community forum on Thursday.',
+    summary_zh: '该团体周四举办了社区论坛。'
+  }
+  const id = success(apply(batch([original], []))).records[0].record_id
+  const input = batch([alternate])
+  const before = readFileSync(path)
+  const [unresolved] = success(preview(input)).records
+  assert.equal(unresolved.disposition, 'reconcile')
+  assert.deepEqual(unresolved.matches, [id])
+  assert.equal(apply(input).status, 1)
+  const stale = apply(input, { [unresolved.revision_id]: 'candidate-' + '0'.repeat(64) })
+  assert.equal(stale.status, 1)
+  assert.equal(JSON.parse(stale.stdout).records[0].reason, 'unknown_candidate')
+  assert.deepEqual(readFileSync(path), before)
+  const attached = success(apply(input, { [unresolved.revision_id]: id })).records[0]
+  assert.equal(attached.record_id, id)
+  assert.equal(attached.disposition, 'append')
+  const shared = batch([
+    { ...original, source_url: original.source_url + '?s=20&t=example' },
+    { ...alternate, source_url: alternate.source_url + '?igsh=example' }
+  ], [])
+  assert.ok(success(apply(shared)).records.every(row => row.disposition === 'duplicate' && row.record_id === id))
+  const db = open()
+  assert.equal(db.prepare('SELECT count(*) AS n FROM intake_queue').get().n, 1)
+  const links = db.prepare("SELECT json_extract(payload_json, '$.source_url') AS url FROM research_intake_evidence WHERE record_id = ?")
+    .all(id).map(row => row.url)
+  assert.deepEqual(links.sort(), [original.source_url, alternate.source_url].sort())
+})
+
+test('operators can confirm two distinct same-day actions in an otherwise blocked batch', t => {
+  const { apply, preview, open, path } = setup(t)
+  const second = {
+    ...candidate,
+    source_url: 'https://example.org/archive?record=43',
+    corroborating_urls: [],
+    evidence_excerpt: 'The group organized the afternoon food distribution.',
+    summary_zh: '该团体组织了下午的食物发放。'
+  }
+  const input = batch([candidate, second], [])
+  const [first, unresolved] = success(preview(input)).records
+  assert.equal(first.disposition, 'insert')
+  assert.equal(unresolved.disposition, 'reconcile')
+  assert.deepEqual(unresolved.matches, [first.record_id])
+  assert.equal(apply(input).status, 1)
+  assert.equal(existsSync(path), false)
+  const decisions = { [unresolved.revision_id]: 'new' }
+  const inserted = success(apply(input, decisions)).records
+  assert.deepEqual(inserted.map(row => row.disposition), ['insert', 'insert'])
+  assert.notEqual(inserted[0].record_id, inserted[1].record_id)
+  assert.ok(success(apply(input, decisions)).records.every(row => row.disposition === 'duplicate'))
+  const database = open()
+  assert.equal(database.prepare('SELECT count(*) AS n FROM intake_queue').get().n, 2)
+  const [followUp] = success(preview(batch([{ ...second, checked_at: '2024-03-06T10:00:00Z' }], []))).records
+  assert.equal(followUp.disposition, 'reconcile')
+  assert.deepEqual(followUp.matches, inserted.map(row => row.record_id).sort())
+})
+
+test('tracking parameters and fragments do not create another action or discard identifying queries', t => {
+  const { apply, preview, open } = setup(t)
+  const original = { ...candidate, source_url: candidate.source_url + '&utm_source=share#first' }
+  const seeded = success(apply(batch([original], []))).records[0]
+  const variant = { ...original, source_url: candidate.source_url + '&fbclid=example#second' }
+  const repeated = success(apply(batch([variant], []))).records[0]
+  assert.equal(repeated.disposition, 'duplicate')
+  assert.equal(repeated.record_id, seeded.record_id)
+  assert.equal(repeated.revision_id, seeded.revision_id)
+  const otherItem = { ...variant, source_url: variant.source_url.replace('record=42', 'record=43') }
+  const changed = success(preview(batch([otherItem], []))).records[0]
+  assert.equal(changed.disposition, 'reconcile')
+  assert.deepEqual(changed.matches, [seeded.record_id])
+  const database = open()
+  const rows = database.prepare('SELECT payload_json FROM research_intake_evidence').all()
+  assert.deepEqual(rows.map(row => JSON.parse(row.payload_json).source_url), [original.source_url])
 })
 
 test('a database write error rolls back all earlier candidate and provenance writes', t => {
@@ -200,8 +304,11 @@ test('a database write error rolls back all earlier candidate and provenance wri
     CREATE TRIGGER reject_lead BEFORE INSERT ON research_intake_evidence
     WHEN NEW.kind = 'lead' BEGIN SELECT RAISE(ABORT, 'test failure'); END;
   `)
-  const failed = apply(batch([{ ...candidate, action_type: 'spoke' }]))
+  const failed = apply(batch([{
+    ...candidate, action_type: 'spoke', source_url: 'https://example.org/archive?record=44', corroborating_urls: []
+  }]))
   assert.equal(failed.status, 1)
+  assert.match(failed.stderr, /Could not process the local SQLite database/)
   assert.equal(database.prepare('SELECT COUNT(*) AS n FROM intake_queue').get().n, 1)
   assert.equal(database.prepare('SELECT COUNT(*) AS n FROM research_intake_evidence').get().n, 1)
 })
