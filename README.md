@@ -21,4 +21,4 @@ The public directory is `public/`; Cloudflare Pages Functions are under `functio
 
 The optional local research helper is a bounded public-source discovery step. Never give it raw submissions, email, or credentials. Do not automatically publish model results.
 
-Code: MIT. The portrait of Daniel Dae Kim is by Philip Romano, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://commons.wikimedia.org/wiki/File:DanielDaeKim-byPhilipRomano.jpg), resized for the site; it and other third-party material are not covered by the MIT license.
+Only the original project code is covered by [MIT + NO CLAUDE 1.0](LICENSE). Data, documentation, media and third-party materials retain their own terms. The portrait of Daniel Dae Kim is by Philip Romano, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://commons.wikimedia.org/wiki/File:DanielDaeKim-byPhilipRomano.jpg), resized for the site; it and other third-party material are not covered by the code license.
